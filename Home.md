@@ -1,4 +1,4 @@
-# Galaxy chemical evolution models
+# Galaxy chemical evolution codes
 
 ## Overview
 
