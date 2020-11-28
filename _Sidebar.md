@@ -1,1 +1,5 @@
-Made by [Yan Zhiqiang (闫智强)](https://sirrah.troja.mff.cuni.cz/~zhiqiang/yan.html).
+This page is made by [Yan Zhiqiang (闫智强)](https://sirrah.troja.mff.cuni.cz/~zhiqiang/yan.html).
+
+You are welcome to contribute, comment, and freely distribute this page.
+
+Contact me via beijingjuzikong@gmail.com
