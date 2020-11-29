@@ -46,7 +46,7 @@ Single-zone, closed-box model. Variable IMF ([Yan et al. 2019](https://ui.adsabs
 
 The computational time of GalIMF is proportional to the square of the number of the timestep (the number of stellar populations with different ages).
 
-> **Time structure:** The yield of a stellar population depends on its metallicity which depends on the yield of each previous stellar population (this is different from the binning simplification [L-GALAXIES](https://github.com/juzikong/galchemicodes/wiki#l-galaxies) and [GAEA](https://github.com/juzikong/galchemicodes/wiki#GAEA) applied). Due to the possible significant variation of the galaxy-wide stellar initial mass function (gwIMF), GalIMF applies a timestep of 10 Myr. The total number of timestep depends on the star-formation timescale, can be 100 to 1000, making the code significantly **slower and more accurate** than other models.
+> **Time structure:** The yield of a stellar population depends on its metallicity which depends on the yield of each previous stellar population (this is different from the binning simplification [L-GALAXIES](https://github.com/juzikong/galchemicodes/wiki#l-galaxies) and [GAEA](https://github.com/juzikong/galchemicodes/wiki#galaxy-evolution-and-assembly-gaea) applied). Due to the possible significant variation of the galaxy-wide stellar initial mass function (gwIMF), GalIMF applies a timestep of 10 Myr. The total number of timestep depends on the star-formation timescale, can be 100 to 1000, making the code significantly **slower and more accurate** than other models.
 
 ## Hierarchical Mixing-zone models
 
