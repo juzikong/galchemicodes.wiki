@@ -22,7 +22,7 @@ The main differentiations are:
 
 * _Hierarchical models_ consider galaxy evolution in a cosmological context. This includes possible interaction, disruption, and merging events between galaxies.
 
-> **Summary:** The most simple and widely applied model is the monolithic mixing-zone model. Its interaction with the intergalactic medium (IGM) (inflow/outflow rule) is prior defined. There are also hydrodynamical-monolithic models such as RAMSES which can run with a chemical evolution code. On the other hand, hierarchical models study cosmology with hydrodynamical code do not simulate every single galaxy hydrodynamically but use mixing-zone approximation.
+> **Summary:** The most simple and widely applied model is the monolithic mixing-zone model. Its interaction with the intergalactic medium (IGM) (inflow/outflow rule) is prior defined. There are also hydrodynamical-monolithic models such as FIRE which can run with a chemical evolution code. On the other hand, hierarchical models study cosmology with hydrodynamical code do not simulate every single galaxy hydrodynamically but use mixing-zone approximation.
 
 ## Mixing-zone models
 
@@ -81,5 +81,7 @@ Schaye et al. 2015
 Griffen et al. 2016
 
 ## Galaxy hydrodynamical models
+
+### FIRE
 
 ### RAMSES
