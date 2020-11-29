@@ -112,7 +112,7 @@ Griffen et al. 2016
 
 ### Romulus25
 
-## Galaxy hydrodynamical models
+## Galaxcitc hydrodynamical models
 
 ### Feedback In Realistic Environments (FIRE)
 
