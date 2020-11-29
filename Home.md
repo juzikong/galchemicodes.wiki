@@ -84,4 +84,10 @@ Griffen et al. 2016
 
 ### FIRE
 
-### RAMSES
+### Eris
+
+### NIHAO
+
+### Auriga
+
+### APOSTLE
