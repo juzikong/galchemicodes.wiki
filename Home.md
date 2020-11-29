@@ -29,7 +29,7 @@ The main differentiations are:
 ### Matteucci et al.
 Private code
 
-### Nomoto et al.
+### Nomoto, Kobayashi et al.
 Private code
 
 ### NuPyCEE
