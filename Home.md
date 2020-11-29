@@ -16,15 +16,15 @@ The main differentiations are:
 
 > The more "realistic" model considering more physic processes between the zones or the mass-particles is not necessarily realistic if these processes are not effectively constrained by independent observation but acting as a free parameter in the model. Similar to comparing the number of the data point with the power of polynomial regression, it is important to discuss the number of free parameters in a model and the number of observational constraints to be fitted to have a feeling of the ability of the model in making predictions. We note that not all the free parameters have a significant effect on the chemical evolution results thus can be considered as effectively constrained. On the other hand, many observation degenerates under low resolution. See [Côté et al. (2017) The Impact of Modeling Assumptions in Galactic Chemical Evolution Models](https://iopscience.iop.org/article/10.3847/1538-4357/835/2/128) as an example.
 
-**Monolithic/Hierarchical**
+**Galactic-/Cosmological-scale simulation**
 
-* _Monolithic models_ simulate a single galaxy within a given environment;
+* _Galactic-scale_ simulate a single galaxy within a given environment;
 
-* _Hierarchical models_ consider galaxy evolution in a cosmological context. This includes possible interaction, disruption, and merging events between galaxies and SFH given by the merging history.
+* _Cosmological-scale_ models consider galaxy evolution in a cosmological context. This includes possible interaction, disruption, and merging events between galaxies and SFH given by the merging history.
 
-> **Summary:** The most simple and widely applied model is the monolithic mixing-zone model. Its interaction with the intergalactic medium (IGM) (inflow/outflow rule) is prior defined. There are also hydrodynamical-monolithic models such as FIRE which can run with a chemical evolution code. On the other hand, hierarchical models study cosmology with hydrodynamical code do not simulate every single galaxy hydrodynamically but use mixing-zone approximation.
+> **Summary:** The most simple and widely applied model is the Galactic-scale mixing-zone model. Its interaction with the intergalactic medium (IGM) (inflow/outflow rule) is prior defined. There are also hydrodynamical-galactic-scale models such as FIRE which can run with a chemical evolution code. On the other hand, cosmological-scale models study cosmology with hydrodynamical code do not simulate every single galaxy hydrodynamically but use mixing-zone approximation.
 
-## Monolithic Mixing-zone models
+## Galactic-scale Mixing-zone models
 
 ### Matteucci et al.
 Private code
@@ -36,7 +36,7 @@ Private code
 
 Open-source code. [Repository of NuPyCEE](https://github.com/NuGrid/NuPyCEE)
 
-Monolithic model, single-zone, comprehensive physics processes (including the mass evolution of galactic dark matter halo)
+Galactic-scale model, single-zone, comprehensive physics processes (including the mass evolution of galactic dark matter halo)
 
 ### GalIMF
 
@@ -48,7 +48,7 @@ The computational time of GalIMF is proportional to the square of the number of 
 
 > **Time structure:** The yield of a stellar population depends on its metallicity which depends on the yield of each previous stellar population (this is different from the binning simplification [L-GALAXIES](https://github.com/juzikong/galchemicodes/wiki#l-galaxies) and [GAEA](https://github.com/juzikong/galchemicodes/wiki#galaxy-evolution-and-assembly-gaea) applied). Due to the possible significant variation of the galaxy-wide stellar initial mass function (gwIMF), GalIMF applies a timestep of 10 Myr. The total number of timestep depends on the star-formation timescale, can be 100 to 1000, making the code significantly **slower and more accurate** than other models, optimized for galaxies with a short starburst formation history.
 
-## Hierarchical Mixing-zone models
+## Cosmological-scale Mixing-zone models
 
 ### L-GALAXIES
 Open-source code, well documented. [Homepage](https://lgalaxiespublicrelease.github.io/)
@@ -65,7 +65,7 @@ Private code
 
 Arrigoni et al. (2010)
 
-> **Comment on time structure:** The rebinning of the past SFH of each galaxy in a number of steps smaller than the actual number of time-steps used in the galaxy formation model is extremely valuable in reducing computational cost and is applied in all the hierarchical mixing-zone models. However, **one shall not apply this time structure for all galaxies**. For example, the star formation and chemical enrichment of the massive elliptical galaxy is more violent at an earlier time with most of its population formed in the first few Gyr of the Universe. It is known that the element yield (ratio) of massive stars depends sensitively on the stellar initial metallicity (e.g. [Yan et al. 2019](https://ui.adsabs.harvard.edu/abs/2019A%26A...629A..93Y/abstract) their figure 4 lower panel). Therefore, the high-redshift starburst galaxies certainly require a higher time resolution at the high redshift. This is an important point, especially when considering that the stellar IMF is a function of the metallicity and SFR. The time structure of the code can be improved by requiring a minimum number of metallicity bin and IMF shape bin (in addition to the 20 time bins) where stellar populations belong to different metallicity/IMF bins cannot be binned together, therefore, depending on the SFH and chemo-evolution history of each individual galaxies. Such an improvement may be intrinsically difficult (expensive) for chemical evolution codes designed for cosmological simulations because they apply the same time structure for all galaxies which allows the preparation of a look-up table that greatly reduce the computational time for the parallel simulations of many millions of galaxies.
+> **Comment on time structure:** The rebinning of the past SFH of each galaxy in a number of steps smaller than the actual number of time-steps used in the galaxy formation model is extremely valuable in reducing computational cost and is applied in all the cosmological-scale mixing-zone models. However, **one shall not apply this time structure for all galaxies**. For example, the star formation and chemical enrichment of the massive elliptical galaxy is more violent at an earlier time with most of its population formed in the first few Gyr of the Universe. It is known that the element yield (ratio) of massive stars depends sensitively on the stellar initial metallicity (e.g. [Yan et al. 2019](https://ui.adsabs.harvard.edu/abs/2019A%26A...629A..93Y/abstract) their figure 4 lower panel). Therefore, the high-redshift starburst galaxies certainly require a higher time resolution at the high redshift. This is an important point, especially when considering that the stellar IMF is a function of the metallicity and SFR. The time structure of the code can be improved by requiring a minimum number of metallicity bin and IMF shape bin (in addition to the 20 time bins) where stellar populations belong to different metallicity/IMF bins cannot be binned together, therefore, depending on the SFH and chemo-evolution history of each individual galaxies. Such an improvement may be intrinsically difficult (expensive) for chemical evolution codes designed for cosmological simulations because they apply the same time structure for all galaxies which allows the preparation of a look-up table that greatly reduce the computational time for the parallel simulations of many millions of galaxies.
 
 ### GAlaxy Evolution and Assembly (GAEA)
 Private code
@@ -80,9 +80,9 @@ Variable IMF is available ([Fontanot et al. 2017](http://adsabs.harvard.edu/abs/
 
 > **Time structure:** As a solution of binning the past SFH, GAEA projecting metal restitution rates into the future, assuming that the ejected metals are distributed uniformly in the corresponding time bins in the future. Each SSP is attached with an array recording about 30 time-bins extend to 14 Gyr in the future, each contains the same number of SN events. Reference: ([De Lucia et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.445..970D/abstract))
 
-> **Comment:** This is possibly the best chemical evolution time structure for hierarchical simulations. But not necessarily for the simulation of a single galaxy with a short star formation timescale since the projected metal restitution in the future would not be useful. In such cases, integrate (binned) past stellar population (e.g. [GalIMF](https://github.com/juzikong/galchemicodes/wiki#galimf) and [L-GALAXIES](https://github.com/juzikong/galchemicodes/wiki#l-galaxies)) would be more efficient. Thus, one should choose the time structure (code) depending on the situation.
+> **Comment:** This is possibly the best chemical evolution time structure for cosmological-scale simulations. But not necessarily for the simulation of a single galaxy with a short star formation timescale since the projected metal restitution in the future would not be useful. In such cases, integrate (binned) past stellar population (e.g. [GalIMF](https://github.com/juzikong/galchemicodes/wiki#galimf) and [L-GALAXIES](https://github.com/juzikong/galchemicodes/wiki#l-galaxies)) would be more efficient. Thus, one should choose the time structure (code) depending on the situation.
 
-## Hierarchical simulations
+## Cosmological-scale simulations
 
 ### Millennium
 
