@@ -72,6 +72,8 @@ Klypin et al. 2011
 
 Vogelsberger et al. 2014
 
+### IllustrisTNG
+
 ### EAGLE
 
 Schaye et al. 2015
@@ -79,6 +81,12 @@ Schaye et al. 2015
 ### Caterpillar
 
 Griffen et al. 2016
+
+### Simba
+
+### Horizon-AGN
+
+### Romulus25
 
 ## Galaxy hydrodynamical models
 
