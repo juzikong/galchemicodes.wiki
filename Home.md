@@ -36,7 +36,7 @@ Private code
 
 Open-source code. [Repository of NuPyCEE](https://github.com/NuGrid/NuPyCEE)
 
-Monolithic model, single-zone, comprehensive physics processes (including the evolution of galactic dark matter halo)
+Monolithic model, single-zone, comprehensive physics processes (including the mass evolution of galactic dark matter halo)
 
 ### GalIMF
 
@@ -68,7 +68,7 @@ Features the stellar feedback scheme based on results from FIRE hydrodynamical s
 
 Coupled to the Millennium Simulation.
 
-Variable IMF ([Fontanot et al. 2017](http://adsabs.harvard.edu/abs/2017MNRAS.464.3812F))
+Variable IMF ([Fontanot et al. 2017](http://adsabs.harvard.edu/abs/2017MNRAS.464.3812F)) with an incorrect analytical formulation for the SnIa rate (equation 5 of [De Lucia et al. (2014)](https://ui.adsabs.harvard.edu/abs/2014MNRAS.445..970D/abstract) is only correct for canonical invariant IMF, which is not updated in [Fontanot et al. (2017)](http://adsabs.harvard.edu/abs/2017MNRAS.464.3812F))
 
 ## Hierarchical simulations
 
@@ -102,7 +102,7 @@ Griffen et al. 2016
 
 ## Galaxy hydrodynamical models
 
-### FIRE
+### Feedback In Realistic Environments (FIRE)
 
 ### Eris
 
