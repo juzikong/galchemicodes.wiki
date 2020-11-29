@@ -24,14 +24,7 @@ The main differentiations are:
 
 > **Summary:** The most simple and widely applied model is the monolithic mixing-zone model. Its interaction with the intergalactic medium (IGM) (inflow/outflow rule) is prior defined. There are also hydrodynamical-monolithic models such as FIRE which can run with a chemical evolution code. On the other hand, hierarchical models study cosmology with hydrodynamical code do not simulate every single galaxy hydrodynamically but use mixing-zone approximation.
 
-## Mixing-zone models
-
-### Arrigoni et al.
-Private code
-
-Arrigoni et al. (2010)
-
-Hierarchical model
+## Monolithic Mixing-zone models
 
 ### Matteucci et al.
 Private code
@@ -55,10 +48,12 @@ The computational time of GalIMF is proportional to the square of the number of 
 
 > **Time structure:** The yield of a stellar population depends on its metallicity which depends on the yield of each previous stellar population (this is different from the binning simplification [L-GALAXIES](https://github.com/juzikong/galchemicodes/wiki/Home/_edit#l-galaxies-the-millennium-simulation) applied). Due to the possible significant variation of the galaxy-wide stellar initial mass function (gwIMF), GalIMF applies a timestep of 10 Myr. The total number of timestep depends on the star-formation timescale, can be 100 to 1000, making the code significantly **slower and more accurate** than other models.
 
+## Hierarchical Mixing-zone models
+
 ### L-GALAXIES (the Millennium simulation)
 Open-source code, well documented. [Homepage](https://lgalaxiespublicrelease.github.io/)
 
-Hierarchical model, multi-zone for each galaxy, comprehensive physics processes 
+Multi-zone for each galaxy, comprehensive physics processes 
 
 The computational time of L-GALAXIES is linearly related to the number of timesteps.
 
@@ -70,8 +65,6 @@ Reference: ([Yates et al. 2013](https://ui.adsabs.harvard.edu/abs/2013MNRAS.435.
 ### GAlaxy Evolution and Assembly (GAEA)
 Private code
 
-Hierarchical model
-
 Hirschmann, De Lucia & Fontanot (2016)
 
 Features the stellar feedback scheme based on results from FIRE hydrodynamical simulations.
@@ -79,6 +72,13 @@ Features the stellar feedback scheme based on results from FIRE hydrodynamical s
 Coupled to the Millennium Simulation.
 
 Variable IMF is available ([Fontanot et al. 2017](http://adsabs.harvard.edu/abs/2017MNRAS.464.3812F)) but with an incorrect analytical formulation for the SnIa rate (equation 5 of [De Lucia et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.445..970D/abstract) is only correct for canonical invariant IMF, which is not updated in [Fontanot et al. 2017](http://adsabs.harvard.edu/abs/2017MNRAS.464.3812F))
+
+### Arrigoni et al.
+Private code
+
+Arrigoni et al. (2010)
+
+
 
 ## Hierarchical simulations
 
