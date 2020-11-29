@@ -20,11 +20,18 @@ The main differentiations are:
 
 * _Monolithic models_ simulate a single galaxy within a given environment;
 
-* _Hierarchical models_ consider galaxy evolution in a cosmological context. This includes possible interaction, disruption, and merging events between galaxies.
+* _Hierarchical models_ consider galaxy evolution in a cosmological context. This includes possible interaction, disruption, and merging events between galaxies and SFH given by the merging history.
 
 > **Summary:** The most simple and widely applied model is the monolithic mixing-zone model. Its interaction with the intergalactic medium (IGM) (inflow/outflow rule) is prior defined. There are also hydrodynamical-monolithic models such as FIRE which can run with a chemical evolution code. On the other hand, hierarchical models study cosmology with hydrodynamical code do not simulate every single galaxy hydrodynamically but use mixing-zone approximation.
 
 ## Mixing-zone models
+
+### Arrigoni et al.
+Private code
+
+Arrigoni et al. (2010)
+
+Hierarchical model
 
 ### Matteucci et al.
 Private code
@@ -61,6 +68,9 @@ Reference: ([Yates et al. 2013](https://ui.adsabs.harvard.edu/abs/2013MNRAS.435.
 > **Comment on time structure:** The dynamic time structure is extremely valuable in reducing the computational cost. However, **one shall not apply this time structure for all galaxies**. For example, the star formation and chemical enrichment of the massive elliptical galaxy is more violent at an earlier time with most of its population formed in the first few Gyr of the Universe. It is known that the element yield (ratio) of massive stars depends sensitively on the stellar initial metallicity (e.g. [Yan et al. 2019](https://ui.adsabs.harvard.edu/abs/2019A%26A...629A..93Y/abstract) their figure 4 lower panel). Therefore, the high-redshift starburst galaxies certainly require a higher time resolution at the high redshift. The time structure of the code can be improved by requiring a minimum number of metallicity bin (in addition to the 20 time bins) where stellar populations belong to different metallicity bins cannot be binned together, therefore, depending on the chemo-evolution history of each individual galaxies. Such an improvement may be intrinsically difficult for chemical evolution codes designed for cosmological simulations such as L-GALAXIES because it applies the same time structure for all galaxies which allows the preparation of a look-up table that greatly reduce the computational time for the parallel simulations of many millions of galaxies.
 
 ### GAlaxy Evolution and Assembly (GAEA)
+Private code
+
+Hierarchical model
 
 Hirschmann, De Lucia & Fontanot (2016)
 
@@ -68,7 +78,7 @@ Features the stellar feedback scheme based on results from FIRE hydrodynamical s
 
 Coupled to the Millennium Simulation.
 
-Variable IMF ([Fontanot et al. 2017](http://adsabs.harvard.edu/abs/2017MNRAS.464.3812F)) with an incorrect analytical formulation for the SnIa rate (equation 5 of [De Lucia et al. (2014)](https://ui.adsabs.harvard.edu/abs/2014MNRAS.445..970D/abstract) is only correct for canonical invariant IMF, which is not updated in [Fontanot et al. (2017)](http://adsabs.harvard.edu/abs/2017MNRAS.464.3812F))
+Variable IMF is available ([Fontanot et al. 2017](http://adsabs.harvard.edu/abs/2017MNRAS.464.3812F)) but with an incorrect analytical formulation for the SnIa rate (equation 5 of [De Lucia et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.445..970D/abstract) is only correct for canonical invariant IMF, which is not updated in [Fontanot et al. 2017](http://adsabs.harvard.edu/abs/2017MNRAS.464.3812F))
 
 ## Hierarchical simulations
 
