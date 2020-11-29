@@ -50,10 +50,10 @@ The computational time of GalIMF is proportional to the square of the number of 
 
 ## Hierarchical Mixing-zone models
 
-### L-GALAXIES (the Millennium simulation)
+### L-GALAXIES
 Open-source code, well documented. [Homepage](https://lgalaxiespublicrelease.github.io/)
 
-Multi-zone for each galaxy, comprehensive physics processes 
+Coupled to the [Millennium](https://github.com/juzikong/galchemicodes/wiki/Home/_edit#millennium) Simulation. Multi-zone for each galaxy, comprehensive physics processes 
 
 The computational time of L-GALAXIES is linearly related to the number of timesteps.
 
@@ -67,7 +67,7 @@ Hirschmann, De Lucia & Fontanot (2016)
 
 Features the stellar feedback scheme based on results from FIRE hydrodynamical simulations.
 
-Coupled to the Millennium Simulation.
+Coupled to the [Millennium](https://github.com/juzikong/galchemicodes/wiki/Home/_edit#millennium) Simulation.
 
 Variable IMF is available ([Fontanot et al. 2017](http://adsabs.harvard.edu/abs/2017MNRAS.464.3812F)) but with an incorrect analytical formulation for the SnIa rate (equation 5 of [De Lucia et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.445..970D/abstract) is only correct for canonical invariant IMF, which is not updated in [Fontanot et al. 2017](http://adsabs.harvard.edu/abs/2017MNRAS.464.3812F))
 
