@@ -42,6 +42,8 @@ Monolithic model, single-zone, comprehensive physics processes (including the ev
 
 Open-source code. [Repository of GalIMF](https://github.com/Azeret/galIMF)
 
+Single-zone, closed-box model. Variable IMF ([Yan et al. 2019](https://ui.adsabs.harvard.edu/abs/2019A%26A...629A..93Y/abstract))
+
 The computational time of GalIMF is proportional to the square of the number of the timestep (the number of stellar populations with different ages).
 
 > **Time structure:** The yield of a stellar population depends on its metallicity which depends on the yield of each previous stellar population (this is different from the binning simplification [L-GALAXIES](https://github.com/juzikong/galchemicodes/wiki/Home/_edit#l-galaxies-the-millennium-simulation) applied). Due to the possible significant variation of the galaxy-wide stellar initial mass function (gwIMF), GalIMF applies a timestep of 10 Myr. The total number of timestep depends on the star-formation timescale, can be 100 to 1000, making the code significantly **slower and more accurate** than other models.
@@ -66,7 +68,7 @@ Features the stellar feedback scheme based on results from FIRE hydrodynamical s
 
 Coupled to the Millennium Simulation.
 
-Variable IMF [Fontanot et al. 2017](http://adsabs.harvard.edu/abs/2017MNRAS.464.3812F)
+Variable IMF ([Fontanot et al. 2017](http://adsabs.harvard.edu/abs/2017MNRAS.464.3812F))
 
 ## Hierarchical simulations
 
