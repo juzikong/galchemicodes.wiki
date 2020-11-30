@@ -68,15 +68,17 @@ Arrigoni et al. (2010)
 > **Comment on time structure:** The rebinning of the past SFH of each galaxy in a number of steps smaller than the actual number of time-steps used in the galaxy formation model is extremely valuable in reducing computational cost and is applied in all the cosmological mixing-zone models. However, **one shall not apply this time structure for all galaxies**. For example, the star formation and chemical enrichment of the massive elliptical galaxy is more violent at an earlier time with most of its population formed in the first few Gyr of the Universe. It is known that the element yield (ratio) of massive stars depends sensitively on the stellar initial metallicity (e.g. [Yan et al. 2019](https://ui.adsabs.harvard.edu/abs/2019A%26A...629A..93Y/abstract) their figure 4 lower panel). Therefore, the high-redshift starburst galaxies certainly require a higher time resolution at the high redshift. This is an important point, especially when considering that the stellar IMF is a function of the metallicity and SFR. The time structure of the code can be improved by requiring a minimum number of metallicity bin and IMF shape bin (in addition to the 20 time bins) where stellar populations belong to different metallicity/IMF bins cannot be binned together, therefore, depending on the SFH and chemo-evolution history of each individual galaxies. Such an improvement may be intrinsically difficult (expensive) for chemical evolution codes designed for cosmological simulations because they apply the same time structure for all galaxies which allows the preparation of a look-up table that greatly reduce the computational time for the parallel simulations of many millions of galaxies.
 
 ### GAlaxy Evolution and Assembly (GAEA)
-Private code
+Private code. [Homepage](http://adlibitum.oats.inaf.it/delucia/GAEA/)
 
-Hirschmann, De Lucia & Fontanot (2016)
+GAEA features:
 
-Features the stellar feedback scheme based on results from FIRE hydrodynamical simulations.
+* coupled to the [Millennium](https://github.com/juzikong/galchemicodes/wiki#millennium) simulation;
 
-Coupled to the [Millennium](https://github.com/juzikong/galchemicodes/wiki#millennium) Simulation.
+* the stellar feedback scheme based on results from FIRE hydrodynamical simulations. (Hirschmann et al. 2016);
 
-Variable IMF is available ([Fontanot et al. 2017](http://adsabs.harvard.edu/abs/2017MNRAS.464.3812F)) but with an incorrect analytical formulation for the SnIa rate (equation 5 of [De Lucia et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.445..970D/abstract) is only correct for canonical invariant IMF, which is not updated in [Fontanot et al. 2017](http://adsabs.harvard.edu/abs/2017MNRAS.464.3812F))
+* treatment for angular momentum exchanges between galactic components, and prescriptions for the cold gas, molecular (star-forming), and atomic components (Xie et al. 2017);
+
+* variations of the stellar IMF ([Fontanot et al. 2017](http://adsabs.harvard.edu/abs/2017MNRAS.464.3812F)) but with an incorrect analytical formulation for the SnIa rate (equation 5 of [De Lucia et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.445..970D/abstract) is only correct for canonical invariant IMF, which is not updated in [Fontanot et al. 2017](http://adsabs.harvard.edu/abs/2017MNRAS.464.3812F))
 
 > **Time structure:** As a solution of binning the past SFH, GAEA projecting metal restitution rates into the future, assuming that the ejected metals are distributed uniformly in the corresponding time bins in the future. Each SSP is attached with an array recording about 30 time-bins extend to 14 Gyr in the future, each contains the same number of SN events. Reference: ([De Lucia et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.445..970D/abstract))
 
