@@ -78,7 +78,7 @@ GAEA features:
 
 * treatment for angular momentum exchanges between galactic components, and prescriptions for the cold gas, molecular (star-forming), and atomic components (Xie et al. 2017);
 
-* variations of the stellar IMF ([Fontanot et al. 2017](http://adsabs.harvard.edu/abs/2017MNRAS.464.3812F)) but with an incorrect analytical formulation for the SnIa rate (equation 5 of [De Lucia et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.445..970D/abstract) is only correct for canonical invariant IMF, which is not updated in [Fontanot et al. 2017](http://adsabs.harvard.edu/abs/2017MNRAS.464.3812F))
+* variations of the stellar IMF ([Fontanot et al. 2017](http://adsabs.harvard.edu/abs/2017MNRAS.464.3812F)) but its analytical formulation for the SnIa rate is likely to be incorrect because equation 5 of [De Lucia et al. (2014)](https://ui.adsabs.harvard.edu/abs/2014MNRAS.445..970D/abstract) is only correct for canonical invariant IMF, which is not updated in [Fontanot et al. (2017)](http://adsabs.harvard.edu/abs/2017MNRAS.464.3812F).
 
 > **Time structure:** As a solution of binning the past SFH, GAEA projecting metal restitution rates into the future, assuming that the ejected metals are distributed uniformly in the corresponding time bins in the future. Each SSP is attached with an array recording about 30 time-bins extend to 14 Gyr in the future, each contains the same number of SN events. Reference: ([De Lucia et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.445..970D/abstract))
 
