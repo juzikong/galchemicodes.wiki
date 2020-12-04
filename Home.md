@@ -34,6 +34,13 @@ Some study adjusts certain metal yields given by the stellar model and claims a 
 
 The correct approach, however, would be to first show straightforwardly that the assumed galaxy+stellar model could not fit the observation then suggest modifications on the fiducial model where the possible options include an adjustment on the stellar metal yields.
 
+**Variable IMF?**
+
+Recent developments of the chemical evolution models have started to adopt non-canonical variable IMF assumptions. For example, [Fontanot et al. 2017](http://adsabs.harvard.edu/abs/2017MNRAS.464.3812F), [2018](https://ui.adsabs.harvard.edu/abs/2018MNRAS.479.5678F/abstract), [Yan et al. 2019](https://ui.adsabs.harvard.edu/abs/2019A%26A...629A..93Y/abstract), [2020](https://ui.adsabs.harvard.edu/abs/2020arXiv200311029Y/abstract), [Lacchin et al. 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.495.3276L/abstract).
+
+
+
+
 ## Galactic Mixing-zone models
 
 ### Matteucci et al.
