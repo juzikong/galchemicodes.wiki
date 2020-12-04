@@ -65,6 +65,17 @@ The computational time of GalIMF is proportional to the square of the number of 
 
 > **Time structure:** The yield of a stellar population depends on its metallicity which depends on the yield of each previous stellar population (this is different from the binning simplification [L-GALAXIES](https://github.com/juzikong/galchemicodes/wiki#l-galaxies) and [GAEA](https://github.com/juzikong/galchemicodes/wiki#galaxy-evolution-and-assembly-gaea) applied). Due to the possible significant variation of the galaxy-wide stellar initial mass function (gwIMF), GalIMF applies a timestep of 10 Myr. The total number of timestep depends on the star-formation timescale, can be 100 to 1000, making the code significantly **slower and more accurate** than other models, optimized for galaxies with a short starburst formation history.
 
+### Recchi et al.
+
+[Ploeckinger et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.437.3980P/abstract)
+
+[Recchi et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.4168R/abstract)
+
+### Bekki et al.
+
+[Bekki 2013](https://ui.adsabs.harvard.edu/abs/2013ApJ...779....9B/abstract)
+
+
 ## Cosmological Mixing-zone models
 
 ### L-GALAXIES
