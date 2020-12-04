@@ -82,7 +82,7 @@ GAEA features:
 
 > **Time structure:** As a solution of binning the past SFH, GAEA projecting metal restitution rates into the future, assuming that the ejected metals are distributed uniformly in the corresponding time bins in the future. Each SSP is attached with an array recording about 30 time-bins extend to 14 Gyr in the future, each contains the same number of SN events. Reference: ([De Lucia et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.445..970D/abstract))
 
-> **Comment:** This is possibly the best chemical evolution time structure for cosmological simulations. But not necessarily for the simulation of a single galaxy with a short star formation timescale since the projected metal restitution in the future would not be useful. In such cases, integrate (binned) past stellar population (e.g. [GalIMF](https://github.com/juzikong/galchemicodes/wiki#galimf) and [L-GALAXIES](https://github.com/juzikong/galchemicodes/wiki#l-galaxies)) would be more efficient. Thus, one should choose the time structure (code) depending on the situation.
+> **Comment:** This is possibly the best chemical evolution time structure for cosmological simulations. But not necessarily for the simulation of a single galaxy with a short star formation timescale since the projected metal restitution for the far future would not be useful. In such cases, integrate (binned) past stellar population (e.g. [GalIMF](https://github.com/juzikong/galchemicodes/wiki#galimf) and [L-GALAXIES](https://github.com/juzikong/galchemicodes/wiki#l-galaxies)) could be more efficient. Thus, one should choose the time structure (code) depending on the situation.
 
 ## Cosmological simulations
 
