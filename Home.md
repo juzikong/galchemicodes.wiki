@@ -6,7 +6,7 @@ The galaxy chemical evolution models consider different amount/choices of physic
 
 The main differentiations are:
 
-**Mixing-zone/Hydrodynamical**
+* **Mixing-zone/Hydrodynamical**
 
 * _Mixing-zone model_ assume the gas in each zone is well/stochastically-mixed, useful for fast computational tests; 
 
@@ -16,13 +16,23 @@ The main differentiations are:
 
 > The more "realistic" model considering more physic processes between the zones or the mass-particles is not necessarily realistic if these processes are not effectively constrained by independent observation but acting as a free parameter in the model. Similar to comparing the number of the data point with the power of polynomial regression, it is important to discuss the number of free parameters in a model and the number of observational constraints to be fitted to have a feeling of the ability of the model in making predictions. We note that not all the free parameters have a significant effect on the chemical evolution results thus can be considered as effectively constrained. On the other hand, many observation degenerates under low resolution. See [Côté et al. (2017) The Impact of Modeling Assumptions in Galactic Chemical Evolution Models](https://iopscience.iop.org/article/10.3847/1538-4357/835/2/128) as an example.
 
-**Galactic/Cosmological simulation**
+* **Galactic/Co* smological simulation**
 
 * _Galactic_ models simulate a single galaxy within a given environment;
 
 * _Cosmological_ models consider galaxy evolution in a cosmological context. This includes possible interaction, disruption, and merging events between galaxies and SFH given by the merging history.
 
 > **Summary:** The most simple and widely applied model is the Galactic mixing-zone model. Its interaction with the intergalactic medium (IGM) (inflow/outflow rule) is prior defined. There are also hydrodynamical-galactic models such as FIRE which can run with a chemical evolution code. On the other hand, cosmological models study cosmology with hydrodynamical code do not simulate every single galaxy hydrodynamically but use mixing-zone approximation.
+
+* **Instantaneous Recycling Approximation (IRA)?**
+
+Most models before about the year 2010 assume an instantaneous recycling approximation, i.e. they neglect the dependence of stellar lifetimes on stellar mass, and assume that gas recycling and chemical enrichment occur ‘instantaneously’. This approximation has been abandoned in the recent decade.
+
+* **Free adjustable metal yield?**
+
+Some study adjusts certain metal yields given by the stellar model and claims a successful reproduction of the observed abundance pattern.
+
+The correct approach, however, would be to first show straightforwardly that the assumed galaxy+stellar model could not fit the observation then suggest modifications on the fiducial model where the possible options include an adjustment on the stellar metal yields.
 
 ## Galactic Mixing-zone models
 
