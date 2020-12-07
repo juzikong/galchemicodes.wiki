@@ -46,7 +46,7 @@ Recent developments of the chemical evolution models have started to adopt non-c
 ### Matteucci et al.
 Private code
 
-The earlier study of this group applies instantaneous recycling approximation. With this simple model (i.e. IRA), some explore the effects of variable IMF. For example, [Recchi et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.4168R/abstract) and [Spitoni et al. 2010](https://ui.adsabs.harvard.edu/abs/2010A%26A...514A..73S/abstract).
+The earlier study of this group applies instantaneous recycling approximation. With this simple model (i.e. IRA), some explore the effects of variable IMF. For example, [Recchi et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.4168R/abstract), [Spitoni et al. 2010](https://ui.adsabs.harvard.edu/abs/2010A%26A...514A..73S/abstract), [Recchi et al. 2009](https://ui.adsabs.harvard.edu/abs/2009A%26A...499..711R/abstract) (variable m_max).
 
 ### Nomoto, Kobayashi et al.
 Private code
