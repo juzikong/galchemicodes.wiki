@@ -44,9 +44,17 @@ Recent developments of the chemical evolution models have started to adopt non-c
 ## Galactic Mixing-zone models
 
 ### Matteucci et al.
-Private code
+Private code. Therefore, I summarize the method feature from individual publications which, however, evolves over time.
 
-The earlier study of this group applies instantaneous recycling approximation. With this simple model (i.e. IRA), some explore the effects of variable IMF. For example, [Recchi et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.4168R/abstract), [Spitoni et al. 2010](https://ui.adsabs.harvard.edu/abs/2010A%26A...514A..73S/abstract), [Recchi et al. 2009](https://ui.adsabs.harvard.edu/abs/2009A%26A...499..711R/abstract) (variable m_max).
+The earlier studies apply instantaneous recycling approximation (IRA). Some explore the effects of variable IMF. For example, 
+
+[Recchi et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.4168R/abstract) IRA, variable IMF, 
+
+[Spitoni et al. 2010](https://ui.adsabs.harvard.edu/abs/2010A%26A...514A..73S/abstract) IRA, with inflow, outflow, and differential winds.
+
+[Recchi et al. 2009](https://ui.adsabs.harvard.edu/abs/2009A%26A...499..711R/abstract) provides an analytical solution (i.e. no previous time-step involed to calculate the result for a given time) for the average chemical yield of a stellar population with a given variable IMF. 
+
+> The analytical solution is achieved by neglecting the metallicity dependence on the IMF and stellar yield as well as by providing an SFH as a presumption. Noteworthy for this paper is that it emphasizes and demonstrate specifically, for the first time, that the SNIa rate depends on the shape of the IMF. The Single Degenerate Scenario of SNIa formation is able to account for the IMF variation automatically which is not the case, however, when a functional form DTD is assumed.
 
 ### Nomoto, Kobayashi et al.
 Private code
