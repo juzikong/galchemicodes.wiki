@@ -30,7 +30,7 @@ Most models before about the year 2010 assume an instantaneous recycling approxi
 
 **Free adjustable metal yield?**
 
-Some study adjusts certain metal yields given by the stellar model and claims a successful reproduction of the observed abundance pattern.
+Some study adjusts certain metal yields given by the stellar model or the total number of SNIa and claims a successful reproduction of the observed abundance pattern.
 
 The correct approach, however, would be to first show straightforwardly that the assumed galaxy+stellar model could not fit the observation then suggest modifications on the fiducial model where the possible options include an adjustment on the stellar metal yields.
 
