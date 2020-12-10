@@ -56,6 +56,8 @@ The earlier studies apply instantaneous recycling approximation (IRA). Some expl
 
 > The analytical solution is achieved by neglecting the metallicity dependence on the IMF and stellar yield as well as by providing an SFH as a presumption. Noteworthy for this paper is that it emphasizes and demonstrate specifically, for the first time, that the SNIa rate depends on the shape of the IMF. The Single Degenerate Scenario of SNIa formation is able to account for the IMF variation automatically which is not the case, however, when a functional form DTD is assumed.
 
+[Ballero et al. 2006](https://ui.adsabs.harvard.edu/abs/2006NewA...11..306B/abstract)
+
 ### Nomoto, Kobayashi et al.
 Private code
 
@@ -170,3 +172,7 @@ Griffen et al. 2016
 Open-source, upon request. [Homepage](http://flash.uchicago.edu/)
 
 [Ploeckinger et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.437.3980P/abstract) variable IMF (upper-mass limit)
+
+### Others
+
+[Saleh 2006](https://ui.adsabs.harvard.edu/abs/2006JPhG...32..681S/abstract)
