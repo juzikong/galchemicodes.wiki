@@ -36,7 +36,16 @@ The correct approach, however, would be to first show straightforwardly that the
 
 **Variable IMF?**
 
-Recent developments of the chemical evolution models have started to adopt non-canonical variable IMF assumptions. For example, [Fontanot et al. 2017](http://adsabs.harvard.edu/abs/2017MNRAS.464.3812F), [2018](https://ui.adsabs.harvard.edu/abs/2018MNRAS.479.5678F/abstract), [Yan et al. 2019](https://ui.adsabs.harvard.edu/abs/2019A%26A...629A..93Y/abstract), [2020](https://ui.adsabs.harvard.edu/abs/2020arXiv200311029Y/abstract), [Lacchin et al. 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.495.3276L/abstract).
+Recent developments of the chemical evolution models have started to adopt non-canonical variable IMF assumptions. For example, 
+[Recchi et al. 2009](https://ui.adsabs.harvard.edu/abs/2009A%26A...499..711R/abstract),
+[Ploeckinger et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.437.3980P/abstract)
+[Recchi et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.4168R/abstract),
+[Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract),
+[Fontanot et al. 2017](http://adsabs.harvard.edu/abs/2017MNRAS.464.3812F), 
+[2018](https://ui.adsabs.harvard.edu/abs/2018MNRAS.479.5678F/abstract), 
+[Yan et al. 2019](https://ui.adsabs.harvard.edu/abs/2019A%26A...629A..93Y/abstract), 
+[2020](https://ui.adsabs.harvard.edu/abs/2020arXiv200311029Y/abstract), 
+[Lacchin et al. 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.495.3276L/abstract).
 
 
 
