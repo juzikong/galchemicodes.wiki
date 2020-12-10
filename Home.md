@@ -196,7 +196,7 @@ Open source cosmological N-body/SPH simulation code. [Homepage](https://wwwmpa.m
 
 ### Auriga
 
-### APOSTLE
+### EAGLE -- APOSTLE
 
 ### RAMSES
 
