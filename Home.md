@@ -122,6 +122,11 @@ GAEA features:
 
 [Tescari et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.438.3490T/abstract)
 
+### Springel et al. (2001)
+
+A semi-analytic model of galaxy formation described in the works of Cora (2006), Lagos et al. (2008), and Tecce et al. (2010).
+
+[Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract) combines a dissipationless cosmological N-body simulation, [GADGET-2](https://wwwmpa.mpa-garching.mpg.de/gadget/), with a semi-analytic model of galaxy formation and evolution adopting variable IMF.
 
 ## Cosmological simulations
 
@@ -152,6 +157,12 @@ Griffen et al. 2016
 ### Horizon-AGN
 
 ### Romulus25
+
+### GADGET-2
+
+Open source cosmological N-body/SPH simulation code. [Homepage](https://wwwmpa.mpa-garching.mpg.de/gadget/)
+
+[Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract) combine it with a semi-analytic model of galaxy formation and evolution adopting variable IMF.
 
 ## Galaxcitc hydrodynamical models
 
