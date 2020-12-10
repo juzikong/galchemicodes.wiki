@@ -38,6 +38,7 @@ The correct approach, however, would be to first show straightforwardly that the
 
 Recent developments of the chemical evolution models have started to adopt non-canonical variable IMF assumptions. For example, 
 [Recchi et al. 2009](https://ui.adsabs.harvard.edu/abs/2009A%26A...499..711R/abstract),
+[Haas & Anders 2010](https://ui.adsabs.harvard.edu/abs/2010A%26A...512A..79H/abstract)
 [Ploeckinger et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.437.3980P/abstract)
 [Recchi et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.4168R/abstract),
 [Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract),
