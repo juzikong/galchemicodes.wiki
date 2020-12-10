@@ -168,9 +168,11 @@ Open source cosmological N-body/SPH simulation code. [Homepage](https://wwwmpa.m
 
 ## Galaxcitc hydrodynamical models
 
-### [Lia et al. (2002)](https://ui.adsabs.harvard.edu/abs/2002MNRAS.330..821L/abstract)
+### Lia et al. (2002)
 
-[Lia et al. (2002)](https://ui.adsabs.harvard.edu/abs/2002MNRAS.330..821L/abstract) reduce the computational load of chemical evolution calculation in their hydrodynamical code by applying a probabilistic approach where each particle in the simulation can either be a gas particle or star particle and they turn to each other according to a certain probability. That is, an SSP always has its IMF weighted chemical yield while massive stars and low-mass stars yield at the same time. Therefore, the model has a limited application on galaxy chemical evolution studies.
+[Lia et al. (2002)](https://ui.adsabs.harvard.edu/abs/2002MNRAS.330..821L/abstract) presents a hydrodynamical chemical evolution code which can be applied for a single galaxy or to the Tree–SPH cosmological simulations of galaxy clusters. 
+
+> A downside of this code is that it reduces the computational load by applying a probabilistic approach where each mass particle in the simulation can either be a gas particle or star particle and they turn to each other according to a certain probability. That is, an SSP always has its IMF weighted chemical yield while massive stars and low-mass stars yield at the same time even though the stars with different mass have exceedingly different lifetime and metal yield.
 
 ### Feedback In Realistic Environments (FIRE)
 
