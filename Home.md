@@ -24,6 +24,10 @@ The main differentiations are:
 
 > **Summary:** The most simple and widely applied model is the Galactic mixing-zone model. Its interaction with the intergalactic medium (IGM) (inflow/outflow rule) is prior defined. There are also hydrodynamical-galactic models such as FIRE which can run with a chemical evolution code. On the other hand, cosmological models study cosmology with hydrodynamical code do not simulate every single galaxy hydrodynamically but use mixing-zone approximation.
 
+**Time structure**
+
+Galaxy chemical evolution is all about time. Stars with different mass results in different chemical yields at a different rate. Therefore, the time structure of a chemical evolution code is of crucial importance and a critical property of the code. How large is a timestep? What simplifications of the gas metal abundance for a given timestep (at a given location) is applied? etc. These most basic information needs to be revealed. It is not only the theoretical formalism a code intends to simulate but also the actual implication of the formalism in the code that matters.
+
 **Instantaneous Recycling Approximation (IRA)?**
 
 Most models before about the year 2010 assume an instantaneous recycling approximation, i.e. they neglect the dependence of stellar lifetimes on stellar mass, and assume that gas recycling and chemical enrichment occur ‘instantaneously’. This approximation has been abandoned in the recent decade.
