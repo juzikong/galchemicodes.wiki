@@ -60,9 +60,7 @@ Most of these chemical evolution model is developed first for invariant IMF assu
 ### Matteucci et al.
 Private code. Fast and efficient. But the time structure is unknown from the publications. [Yan et al. 2020](https://ui.adsabs.harvard.edu/abs/2020arXiv200311029Y/abstract) compare the stellar yield with the galaxy chemical evolution result of the code by Matteucci et al. and argue that their time step might be too large to represent the early (metal-poor stage) evolution of a galaxy.
 
-Therefore, I summarize the method feature from individual publications which, however, evolves over time.
-
-The earlier studies apply instantaneous recycling approximation (IRA). Some explore the effects of variable IMF. For example, 
+The earlier studies from Matteucci et al. apply instantaneous recycling approximation (IRA). Some explore the effects of variable IMF. For example, 
 
 [Recchi et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.4168R/abstract) IRA, variable IMF, 
 
