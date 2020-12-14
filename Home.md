@@ -58,7 +58,9 @@ Most of these chemical evolution model is developed first for invariant IMF assu
 ## Galactic Mixing-zone models
 
 ### Matteucci et al.
-Private code. Fast and efficient. But the time structure is unknown from the publications. [Yan et al. 2020](https://ui.adsabs.harvard.edu/abs/2020arXiv200311029Y/abstract) compare the stellar yield with the galaxy chemical evolution result of the code by Matteucci et al. and argue that their time step might be too large to represent the early (metal-poor stage) evolution of a galaxy.
+Private code. Fast and efficient. But the time structure is unknown from the publications. 
+
+> [Yan et al. 2020](https://ui.adsabs.harvard.edu/abs/2020arXiv200311029Y/abstract) compare the stellar yield with the galaxy chemical evolution result of the code by Matteucci et al. and argue that their time step might be too large to represent the early (metal-poor stage) evolution of a galaxy.
 
 The earlier studies from Matteucci et al. apply instantaneous recycling approximation (IRA). Some explore the effects of variable IMF. For example, 
 
