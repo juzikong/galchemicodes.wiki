@@ -191,6 +191,8 @@ The [**EAGLE**](http://icc.dur.ac.uk/Eagle/) (Evolution and Assembly of GaLaxies
 
 [Barber et al. (2018,2019)](https://ui.adsabs.harvard.edu/abs/2018MNRAS.479.5448B/abstract) apply variable IMF on top of EAGLE.
 
+The **APOSTLE** project (A Project Of Simulating The Local Environment) is a suite of hydrodynamical resimulations at various numerical resolution levels that use the subgrid physics developed for the **EAGLE** project (i.e. Gadget-3). These simulations reproduce, by construction, the main kinematics of the MW-M31 pair, and produce satellite populations whose overall number, luminosities, and kinematics are in good agreement with observations of the MW and M31 companions. The APOSTLE candidate systems thus provide an excellent testbed to confront directly many of the predictions of the ΛCDM cosmology with observations of our local Universe.
+
 ### AREPO
 
 Arepo is a multi-purpose gravitation and finite-volume magnetohydrodynamics (MHD) code descended from the smoothed-particle hydrodynamics (SPH) code [Gadget](https://github.com/juzikong/galchemicodes/wiki#gadget).
@@ -233,10 +235,6 @@ Primordial metal-line coo* ling with self-shielding corrections.
 **Eris**
 
 **NIHAO**
-
-**APOSTLE**
-
-The **APOSTLE** project (A Project Of Simulating The Local Environment) is a suite of hydrodynamical resimulations at various numerical resolution levels that use the subgrid physics developed for the [EAGLE](https://github.com/juzikong/galchemicodes/wiki#gadget) project (i.e. [Gadget-3](https://github.com/juzikong/galchemicodes/wiki#gadget)). These simulations reproduce, by construction, the main kinematics of the MW-M31 pair, and produce satellite populations whose overall number, luminosities, and kinematics are in good agreement with observations of the MW and M31 companions. The APOSTLE candidate systems thus provide an excellent testbed to confront directly many of the predictions of the ΛCDM cosmology with observations of our local Universe.
 
 ### ENZO
 
