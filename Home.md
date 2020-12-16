@@ -199,7 +199,7 @@ The [**Illustris**](https://www.illustris-project.org/) and its successor [**Ill
 
 * Microphysical gas radiative mechanisms, including primordial and metal-line cooling and heating with an evolving background radiation field.
 * Star formation in the dense interstellar medium.
-* Stellar population evolution and chemical enrichment following supernovae Ia, II, and AGB stars, individually tracking elements: H, He, C, N, O, Ne, Mg, Si, and Fe.
+* Stellar population evolution and chemical enrichment following supernovae Ia, II, and AGB stars, individually tracking elements: H, He, C, N, O, Ne, Mg, Si, and Fe (see [Naiman et al. (2017)](https://ui.adsabs.harvard.edu/abs/2018MNRAS.477.1206N/abstract)).
 * Stellar feedback-driven galactic-scale outflows.
 * The formation, merging, and accretion of nearby gas by supermassive black holes.
 * Multi-mode blackhole feedback operating in a thermal 'quasar' mode at high accretion states, and a kinetic 'wind' mode at low accretion states.
