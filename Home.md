@@ -246,7 +246,7 @@ Phantom of Ramses ([Lüghausen et al. 2015](https://ui.adsabs.harvard.edu/abs/20
 
 ### FLASH
 
-Open-source, upon request. [Homepage](http://flash.uchicago.edu/)
+[FLASH](http://flash.uchicago.edu/) is an open (upon request) radiation MHD simulation code for plasma physics and astrophysics
 
 [Ploeckinger et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.437.3980P/abstract) variable IMF (upper-mass limit)
 
