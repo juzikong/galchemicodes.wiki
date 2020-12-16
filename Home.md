@@ -178,12 +178,19 @@ Griffen et al. 2016
 
 ### GADGET
 
-Open source cosmological N-body/SPH simulation code. A modified version of the Tree-PM [Homepage](https://wwwmpa.mpa-garching.mpg.de/gadget/)
+Open source cosmological N-body/SPH simulation code. A modified version of the Tree-PM
+
+[GADGET-2](https://wwwmpa.mpa-garching.mpg.de/gadget/), [GADGET-4](https://wwwmpa.mpa-garching.mpg.de/gadget4/)
 
 [Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract) combines GADGET-2 with a semi-analytic model of galaxy formation and evolution adopting variable IMF.
 
 [Okamoto et al. 2017](https://ui.adsabs.harvard.edu/abs/2017MNRAS.464.4866O/abstract) GADGET-3: The mass of gas-particles can change by star formation and feedback but artificially avoid being too small.
 
+### Arepo
+
+Arepo is a massively parallel gravity and magnetohydrodynamics code for astrophysics, designed for problems of large dynamic range. It employs a finite-volume approach to discretize the equations of hydrodynamics on a moving Voronoi mesh, and a tree-particle-mesh method for gravitational interactions. Arepo is originally optimized for cosmological simulations of structure formation, but has also been used in many other applications in astrophysics.
+
+[Homepage](https://arepo-code.org/)
 
 ## Galaxcitc hydrodynamical models
 
