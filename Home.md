@@ -193,6 +193,14 @@ The [**EAGLE**](http://icc.dur.ac.uk/Eagle/) (Evolution and Assembly of GaLaxies
 
 The **APOSTLE** project (A Project Of Simulating The Local Environment) is a suite of hydrodynamical resimulations at various numerical resolution levels that use the subgrid physics developed for the **EAGLE** project (i.e. Gadget-3). These simulations reproduce, by construction, the main kinematics of the MW-M31 pair, and produce satellite populations whose overall number, luminosities, and kinematics are in good agreement with observations of the MW and M31 companions. The APOSTLE candidate systems thus provide an excellent testbed to confront directly many of the predictions of the ΛCDM cosmology with observations of our local Universe.
 
+### GIZMO 
+
+[GIZMO](http://www.tapir.caltech.edu/~phopkins/Site/GIZMO.html) is a publicly-available code descended from [GADGET](https://github.com/juzikong/galchemicodes/wiki#gadget).
+
+The gravity solver of GIZMO is a heavily modified version of the GADGET-3 including improvements in the artificial viscosity, entropy diffusion, adaptive time-stepping, smoothing kernel, and gravitational softening algorithm.
+
+The [FIRE](https://fire.northwestern.edu/) (Feedback In Realistic Environments) cosmological simulations of galaxy formation directly resolve the interstellar medium of individual galaxies while capturing their cosmological environment, implementing sub-resolution processes with explicit small-scale models, thus reducing the reliance on adjustable model parameters. FIRE addresses the regulation of galaxy growth by “feedback”, the properties of galactic inflows and outflows, the morphological transformation of galaxies, the quenching of star formation in massive galaxies and the need for active galactic nucleus feedback, the escape fraction of ionizing photons from galaxies, and the effects of stellar feedback on dark matter halos.
+
 ### AREPO
 
 Arepo is a multi-purpose gravitation and finite-volume magnetohydrodynamics (MHD) code descended from the smoothed-particle hydrodynamics (SPH) code [Gadget](https://github.com/juzikong/galchemicodes/wiki#gadget).
@@ -230,7 +238,6 @@ Primordial metal-line coo* ling with self-shielding corrections.
 
 > A downside of this code is that it reduces the computational load by applying a probabilistic approach where the gas and star particles in the simulation can turn to each other according to a certain probability but cannot change their mass. That is, an SSP always has its IMF weighted chemical yield while massive stars and low-mass stars yield at the same time even though the stars with different mass have exceedingly different lifetime and metal yield. Other hydrodynamical models, such as GADGET, can change the mass of particles.
 
-**FIRE** (Feedback In Realistic Environments)
 
 **Eris**
 
