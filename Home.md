@@ -137,14 +137,13 @@ GAEA features:
 
 ### based on [GADGET](https://github.com/juzikong/galchemicodes/wiki#gadget)
 
-[Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract) combines GADGET-2 with a semi-analytic model of galaxy formation and evolution adopting variable IMF.
+[Tescari et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.438.3490T/abstract): ANGUS (AustraliaN GADGET-3 early Universe Simulations)
 
-[Okamoto et al. 2017](https://ui.adsabs.harvard.edu/abs/2017MNRAS.464.4866O/abstract) applies GADGET-3 to study the abundance scaling relation of galaxies.
+[Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract): combines GADGET-2 with a semi-analytic model of galaxy formation and evolution adopting variable IMF.
+
+[Okamoto et al. 2017](https://ui.adsabs.harvard.edu/abs/2017MNRAS.464.4866O/abstract): applies GADGET-3 to study the abundance scaling relation of galaxies.
 
 > The mass of GADGET gas-particles can change by star formation and feedback but artificially avoid being too small.
-
-ANGUS (AustraliaN GADGET-3 early Universe Simulations)
-[Tescari et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.438.3490T/abstract)
 
 ### Springel et al. (2001)
 
