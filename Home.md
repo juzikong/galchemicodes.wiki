@@ -211,7 +211,10 @@ Arepo is a massively parallel gravity and magnetohydrodynamics code for astrophy
 
 ### Auriga
 
-### EAGLE -- APOSTLE (Gadget-3)
+### APOSTLE
+
+The APOSTLE project (A Project Of Simulating The Local Environment) is a suite of hydrodynamical resimulations at various numerical resolution levels that use the subgrid physics developed for the EAGLE project (see [Gadget-3]()). These simulations reproduce, by construction, the main kinematics of the MW-M31 pair, and produce satellite populations whose overall number, luminosities, and kinematics are in good agreement with observations of the MW and M31 companions. The APOSTLE candidate systems thus provide an excellent testbed to confront directly many of the predictions of the ΛCDM cosmology with observations of our local Universe.
+
 
 ### RAMSES
 
