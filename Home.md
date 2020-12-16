@@ -231,7 +231,7 @@ Primordial metal-line coo* ling with self-shielding corrections.
 * Magnetic fields are seeded homogeneously at the beginning of the simulations (z=127) at a strength of 10^-14 Gauss. A divergence scheme is implemented to ensure ∇⋅B ≈ 0.
 
 
-[Gutcke & Springel (2019)](https://ui.adsabs.harvard.edu/abs/2019MNRAS.482..118G/abstract) apply the local metallicity-dependent IMF to numerical simulations of 6 MW-analogues drawn from the **Auriga** zoom-in simulation project.
+[Gutcke & Springel (2019)](https://ui.adsabs.harvard.edu/abs/2019MNRAS.482..118G/abstract) apply the local metallicity-dependent IMF to numerical simulations of 6 MW-analogues drawn from the **Auriga** zoom-in simulation project, assuming that the SNIa rate is independent of the IMF.
 
 ### Tree-PM
 
