@@ -185,6 +185,8 @@ The code's origin as a tool for studying galaxy collisions, meant for simulation
 
 The [**EAGLE**](http://icc.dur.ac.uk/Eagle/) (Evolution and Assembly of GaLaxies and their Environments) simulation ([Schaye et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446..521S/abstract)), one of the largest cosmological hydrodynamical simulations ever, using nearly 7 billion particles to model the physics, was performed with a heavily modified version of the public GADGET-2 simulation code.
 
+[Barber et al. (2018,2019)](https://ui.adsabs.harvard.edu/abs/2018MNRAS.479.5448B/abstract) apply variable IMF on top of EAGLE.
+
 ### AREPO
 
 Arepo is a multi-purpose gravitation and finite-volume magnetohydrodynamics (MHD) code descended from the smoothed-particle hydrodynamics (SPH) code [Gadget](https://github.com/juzikong/galchemicodes/wiki#gadget).
