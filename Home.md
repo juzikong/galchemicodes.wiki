@@ -139,9 +139,9 @@ GAEA features:
 
 [Tescari et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.438.3490T/abstract): ANGUS (AustraliaN GADGET-3 early Universe Simulations)
 
-[Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract): combines GADGET-2 with a semi-analytic model of galaxy formation and evolution adopting variable IMF.
+[Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract): combines [GADGET-2](https://github.com/juzikong/galchemicodes/wiki#gadget) with a semi-analytic model of galaxy formation and evolution adopting variable IMF.
 
-[Okamoto et al. 2017](https://ui.adsabs.harvard.edu/abs/2017MNRAS.464.4866O/abstract): applies GADGET-3 to study the abundance scaling relation of galaxies.
+[Okamoto et al. 2017](https://ui.adsabs.harvard.edu/abs/2017MNRAS.464.4866O/abstract): applies [GADGET-3](https://github.com/juzikong/galchemicodes/wiki#gadget) to study the abundance scaling relation of galaxies.
 
 > The mass of GADGET gas-particles can change by star formation and feedback but artificially avoid being too small.
 
@@ -149,7 +149,7 @@ GAEA features:
 
 A semi-analytic model of galaxy formation described in the works of Cora (2006), Lagos et al. (2008), and Tecce et al. (2010).
 
-[Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract) combines a dissipationless cosmological N-body simulation, [GADGET-2](https://wwwmpa.mpa-garching.mpg.de/gadget/), with a semi-analytic model of galaxy formation and evolution adopting variable IMF. 
+[Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract) combines a dissipationless cosmological N-body simulation, [GADGET-2](https://github.com/juzikong/galchemicodes/wiki#gadget), with a semi-analytic model of galaxy formation and evolution adopting variable IMF. 
 
 > [Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract) implements the SNIa rate formalism presented by [Lia et al. (2002)](https://ui.adsabs.harvard.edu/abs/2002MNRAS.330..821L/abstract) which simplifies the calculation by providing an analytical fit to the numerical SNIa rate for a given invariant IMF. However, it is not mentioned in [Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract) whether they applied the same simplification. If yes, how they calculate the analytical fit for all (a selected collection of) possible IMF shapes in order to implement the variable IMF. If no, how they manage to implement their galaxy model in cosmological simulations with a reasonable computational time.
 
