@@ -155,6 +155,8 @@ A semi-analytic model of galaxy formation described in the works of Cora (2006),
 
 ## Cosmological simulations
 
+![Comparison of different simulations](https://www.tng-project.org/static/tng/images/figure_sim_comparison_illustristng.png)
+
 ### Bolshoi
 
 Klypin et al. 2011
@@ -195,7 +197,7 @@ Arepo is a multi-purpose gravitation and finite-volume magnetohydrodynamics (MHD
 
 AREPO is a massively parallel gravity and magnetohydrodynamics code designed for problems of large dynamic range. It employs a finite-volume approach to discretize the equations of hydrodynamics on a moving Voronoi mesh and a tree-particle-mesh method for gravitational interactions. Arepo is originally optimized for cosmological simulations of structure formation but has also been used in many other applications in astrophysics.
 
-The [**Illustris**](https://www.illustris-project.org/) and its successor [**IllustrisTNG**](https://www.tng-project.org/) is a large cosmological simulation of galaxy formation calculating the coupled dynamics of DM and gas with the AREPO code [(Vogelsberger et al. 2014)](). On top of the numerical AREPO framework, the IllustrisTNG galaxy formation model includes the key physical processes needed to study the formation and evolution of galaxies, using individual particle timestepping:
+The [**Illustris**](https://www.illustris-project.org/) and its successor [**IllustrisTNG**](https://www.tng-project.org/) is a large cosmological simulation of galaxy formation calculating the coupled dynamics of DM and gas with the AREPO code [(Vogelsberger et al. 2014)](). On top of the numerical AREPO framework, the IllustrisTNG galaxy formation model includes the key physical processes needed to study the formation and evolution of galaxies, using individual particle time-stepping:
 
 * Microphysical gas radiative mechanisms, including primordial and metal-line cooling and heating with an evolving background radiation field.
 * Star formation in the dense interstellar medium.
@@ -234,7 +236,7 @@ Primordial metal-line coo* ling with self-shielding corrections.
 
 ### APOSTLE
 
-The APOSTLE project (A Project Of Simulating The Local Environment) is a suite of hydrodynamical resimulations at various numerical resolution levels that use the subgrid physics developed for the EAGLE project (i.e. [Gadget-3](https://github.com/juzikong/galchemicodes/wiki#gadget)). These simulations reproduce, by construction, the main kinematics of the MW-M31 pair, and produce satellite populations whose overall number, luminosities, and kinematics are in good agreement with observations of the MW and M31 companions. The APOSTLE candidate systems thus provide an excellent testbed to confront directly many of the predictions of the ΛCDM cosmology with observations of our local Universe.
+The APOSTLE project (A Project Of Simulating The Local Environment) is a suite of hydrodynamical resimulations at various numerical resolution levels that use the subgrid physics developed for the [EAGLE](https://github.com/juzikong/galchemicodes/wiki#gadget) project (i.e. [Gadget-3](https://github.com/juzikong/galchemicodes/wiki#gadget)). These simulations reproduce, by construction, the main kinematics of the MW-M31 pair, and produce satellite populations whose overall number, luminosities, and kinematics are in good agreement with observations of the MW and M31 companions. The APOSTLE candidate systems thus provide an excellent testbed to confront directly many of the predictions of the ΛCDM cosmology with observations of our local Universe.
 
 
 ### RAMSES
