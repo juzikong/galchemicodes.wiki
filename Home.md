@@ -189,9 +189,15 @@ The [**EAGLE**](http://icc.dur.ac.uk/Eagle/) (Evolution and Assembly of GaLaxies
 
 AREPO is a massively parallel gravity and magnetohydrodynamics code for astrophysics, designed for problems of large dynamic range. It employs a finite-volume approach to discretize the equations of hydrodynamics on a moving Voronoi mesh and a tree-particle-mesh method for gravitational interactions. Arepo is originally optimized for cosmological simulations of structure formation but has also been used in many other applications in astrophysics.
 
-The [**Illustris**](https://www.illustris-project.org/) and its successor [**IllustrisTNG**](https://www.tng-project.org/) is a large cosmological simulation of galaxy formation calculating the coupled dynamics of DM and gas with the numerical AREPO code.
+The [**Illustris**](https://www.illustris-project.org/) and its successor [**IllustrisTNG**](https://www.tng-project.org/) is a large cosmological simulation of galaxy formation calculating the coupled dynamics of DM and gas with the AREPO code [(Vogelsberger et al. 2014)](). On top of the numerical AREPO framework, the IllustrisTNG galaxy formation model includes the key physical processes needed to study the formation and evolution of galaxies:
 
-[Vogelsberger et al. (2014)]()
+* Microphysical gas radiative mechanisms, including primordial and metal-line cooling and heating with an evolving background radiation field.
+* Star formation in the dense interstellar medium.
+* Stellar population evolution and chemical enrichment following supernovae Ia, II, and AGB stars, individually tracking elements: H, He, C, N, O, Ne, Mg, Si, and Fe.
+* Stellar feedback-driven galactic-scale outflows.
+* The formation, merging, and accretion of nearby gas by supermassive black holes.
+* Multi-mode blackhole feedback operating in a thermal 'quasar' mode at high accretion states, and a kinetic 'wind' mode at low accretion states.
+* The amplification of cosmic magnetic fields from a minute primordial seed field at early times.
 
 
 ## Galaxcitc hydrodynamical models
