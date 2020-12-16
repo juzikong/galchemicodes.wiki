@@ -134,8 +134,16 @@ GAEA features:
 
 > **Comment:** This is possibly the best chemical evolution time structure for cosmological simulations. But not necessarily for the simulation of a single galaxy with a short star formation timescale since the projected metal restitution for the far future would not be useful. In such cases, integrate (binned) past stellar population (e.g. [GalIMF](https://github.com/juzikong/galchemicodes/wiki#galimf) and [L-GALAXIES](https://github.com/juzikong/galchemicodes/wiki#l-galaxies)) could be more efficient. Thus, one should choose the time structure (code) depending on the situation.
 
-### ANGUS (AustraliaN GADGET-3 early Universe Simulations)
 
+### GADGET
+
+[Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract) combines GADGET-2 with a semi-analytic model of galaxy formation and evolution adopting variable IMF.
+
+[Okamoto et al. 2017](https://ui.adsabs.harvard.edu/abs/2017MNRAS.464.4866O/abstract) applies GADGET-3 to study the abundance scaling relation of galaxies.
+
+> The mass of GADGET gas-particles can change by star formation and feedback but artificially avoid being too small.
+
+ANGUS (AustraliaN GADGET-3 early Universe Simulations)
 [Tescari et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.438.3490T/abstract)
 
 ### Springel et al. (2001)
@@ -183,12 +191,6 @@ Main reference for [GADGET-2](https://wwwmpa.mpa-garching.mpg.de/gadget/): [Spri
 Main reference for [GADGET-4](https://wwwmpa.mpa-garching.mpg.de/gadget4/): [Springel et al., (2020)](https://ui.adsabs.harvard.edu/abs/2020arXiv201003567S/abstract).
 
 GADGET is an open-source parallel cosmological N-body/SPH simulation code. The code's origin as a tool for studying galaxy collisions, meant for simulations of cosmic structure formation and calculations relevant for galaxy evolution and galactic dynamics. It can be used for studies of isolated systems, or for simulations that include the cosmological expansion of space, both with or without periodic boundary conditions. In all these types of simulations, GADGET follows the evolution of a self-gravitating collisionless N-body system and allows gas dynamics (hydrodynamics) to be optionally included. The code is adaptive both in space and in time, and its Lagrangian character makes it particularly suitable for simulations of cosmic structure formation. Several post-processing options such as group and substructure finding, or power spectrum estimation are built-in and can be carried out on the fly or applied to existing snapshots. Through a built-in cosmological initial conditions generator, it is also particularly easy to carry out cosmological simulations. In addition, merger trees can be determined directly by the code.
-
-[Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract) combines GADGET-2 with a semi-analytic model of galaxy formation and evolution adopting variable IMF.
-
-[Okamoto et al. 2017](https://ui.adsabs.harvard.edu/abs/2017MNRAS.464.4866O/abstract) applies GADGET-3 to study the abundance scaling relation of galaxies.
-
-> The mass of GADGET gas-particles can change by star formation and feedback but artificially avoid being too small.
 
 ### Arepo
 
