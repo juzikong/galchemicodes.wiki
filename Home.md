@@ -153,7 +153,9 @@ A semi-analytic model of galaxy formation described in the works of Cora (2006),
 
 > [Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract) implements the SNIa rate formalism presented by [Lia et al. (2002)](https://ui.adsabs.harvard.edu/abs/2002MNRAS.330..821L/abstract) which simplifies the calculation by providing an analytical fit to the numerical SNIa rate for a given invariant IMF. However, it is not mentioned in [Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract) whether they applied the same simplification. If yes, how they calculate the analytical fit for all (a selected collection of) possible IMF shapes in order to implement the variable IMF. If no, how they manage to implement their galaxy model in cosmological simulations with a reasonable computational time.
 
-## Summary of hydrodynamical simulations
+# Hydrodynamical code and simulations
+
+## Overview
 
 ![Summary of hydrodynamical simulations](https://www.tng-project.org/static/tng/images/figure_sim_comparison_illustristng.png)
 
