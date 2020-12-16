@@ -103,7 +103,7 @@ The computational time of GalIMF is proportional to the square of the number of 
 ### L-GALAXIES
 Open-source code, well documented. [Homepage](https://lgalaxiespublicrelease.github.io/)
 
-Coupled to the [Millennium](https://github.com/juzikong/galchemicodes/wiki#millennium) Simulation. Multi-zone for each galaxy, comprehensive physics processes 
+Coupled to the [Millennium](https://github.com/juzikong/galchemicodes/wiki#gadget) Simulation. Multi-zone for each galaxy, comprehensive physics processes 
 
 The computational time of L-GALAXIES is linearly related to the number of timesteps.
 
@@ -135,7 +135,7 @@ GAEA features:
 > **Comment:** This is possibly the best chemical evolution time structure for cosmological simulations. But not necessarily for the simulation of a single galaxy with a short star formation timescale since the projected metal restitution for the far future would not be useful. In such cases, integrate (binned) past stellar population (e.g. [GalIMF](https://github.com/juzikong/galchemicodes/wiki#galimf) and [L-GALAXIES](https://github.com/juzikong/galchemicodes/wiki#l-galaxies)) could be more efficient. Thus, one should choose the time structure (code) depending on the situation.
 
 
-### based on [GADGET](https://github.com/juzikong/galchemicodes/wiki#gadget)
+### Others based on [GADGET](https://github.com/juzikong/galchemicodes/wiki#gadget)
 
 [Tescari et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.438.3490T/abstract): ANGUS (AustraliaN GADGET-3 early Universe Simulations)
 
