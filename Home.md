@@ -155,10 +155,6 @@ A semi-analytic model of galaxy formation described in the works of Cora (2006),
 
 ## Cosmological simulations
 
-### Millennium
-
-Springel et al. 2005; Boylan- Kolchin et al. 2009
-
 ### Bolshoi
 
 Klypin et al. 2011
@@ -183,6 +179,8 @@ Main reference for [GADGET-4](https://wwwmpa.mpa-garching.mpg.de/gadget4/): [Spr
 
 The code's origin as a tool for studying galaxy collisions, meant for simulations of cosmic structure formation and calculations relevant for galaxy evolution and galactic dynamics. It can be used for studies of isolated systems, or for simulations that include the cosmological expansion of space, both with or without periodic boundary conditions. In all these types of simulations, GADGET follows the evolution of a self-gravitating collisionless N-body system and allows gas dynamics (hydrodynamics) to be optionally included. The code is adaptive both in space and in time, and its Lagrangian character makes it particularly suitable for simulations of cosmic structure formation. Several post-processing options such as group and substructure finding, or power spectrum estimation are built-in and can be carried out on the fly or applied to existing snapshots. Through a built-in cosmological initial conditions generator, it is also particularly easy to carry out cosmological simulations. In addition, merger trees can be determined directly by the code.
 
+The [**Millennium**](https://wwwmpa.mpa-garching.mpg.de/millennium/) ([Lemson & Virgo 2006](https://ui.adsabs.harvard.edu/abs/2006astro.ph..8019L/abstract)) and [Millennium II](https://wwwmpa.mpa-garching.mpg.de/galform/millennium-II/) ([Boylan-Kolchin et al. 2009](https://ui.adsabs.harvard.edu/abs/2009MNRAS.398.1150B/abstract)) simulations use a specially adapted version of the publicly available code GADGET.
+
 The [**EAGLE**](http://icc.dur.ac.uk/Eagle/) (Evolution and Assembly of GaLaxies and their Environments) simulation ([Schaye et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446..521S/abstract)), one of the largest cosmological hydrodynamical simulations ever, using nearly 7 billion particles to model the physics, was performed with a heavily modified version of the public GADGET-2 simulation code.
 
 [Barber et al. (2018,2019)](https://ui.adsabs.harvard.edu/abs/2018MNRAS.479.5448B/abstract) apply variable IMF on top of EAGLE.
@@ -195,11 +193,11 @@ Arepo is a multi-purpose gravitation and finite-volume magnetohydrodynamics (MHD
 
 AREPO is a massively parallel gravity and magnetohydrodynamics code designed for problems of large dynamic range. It employs a finite-volume approach to discretize the equations of hydrodynamics on a moving Voronoi mesh and a tree-particle-mesh method for gravitational interactions. Arepo is originally optimized for cosmological simulations of structure formation but has also been used in many other applications in astrophysics.
 
-The [**Illustris**](https://www.illustris-project.org/) and its successor [**IllustrisTNG**](https://www.tng-project.org/) is a large cosmological simulation of galaxy formation calculating the coupled dynamics of DM and gas with the AREPO code [(Vogelsberger et al. 2014)](). On top of the numerical AREPO framework, the IllustrisTNG galaxy formation model includes the key physical processes needed to study the formation and evolution of galaxies:
+The [**Illustris**](https://www.illustris-project.org/) and its successor [**IllustrisTNG**](https://www.tng-project.org/) is a large cosmological simulation of galaxy formation calculating the coupled dynamics of DM and gas with the AREPO code [(Vogelsberger et al. 2014)](). On top of the numerical AREPO framework, the IllustrisTNG galaxy formation model includes the key physical processes needed to study the formation and evolution of galaxies, using individual particle timestepping:
 
 * Microphysical gas radiative mechanisms, including primordial and metal-line cooling and heating with an evolving background radiation field.
 * Star formation in the dense interstellar medium.
-* Stellar population evolution and chemical enrichment following supernovae Ia, II, and AGB stars, individually tracking elements: H, He, C, N, O, Ne, Mg, Si, and Fe (see [Naiman et al. (2017)](https://ui.adsabs.harvard.edu/abs/2018MNRAS.477.1206N/abstract)).
+* Stellar population evolution and chemical enrichment following supernovae Ia, II, and AGB stars, individually tracking elements: H, He, C, N, O, Ne, Mg, Si, and Fe (see [Naiman et al. 2017](https://ui.adsabs.harvard.edu/abs/2018MNRAS.477.1206N/abstract)).
 * Stellar feedback-driven galactic-scale outflows.
 * The formation, merging, and accretion of nearby gas by supermassive black holes.
 * Multi-mode blackhole feedback operating in a thermal 'quasar' mode at high accretion states, and a kinetic 'wind' mode at low accretion states.
