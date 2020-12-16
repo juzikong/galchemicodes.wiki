@@ -199,7 +199,8 @@ The **APOSTLE** project (A Project Of Simulating The Local Environment) is a sui
 
 The gravity solver of GIZMO is a heavily modified version of the GADGET-3 including improvements in the artificial viscosity, entropy diffusion, adaptive time-stepping, smoothing kernel, and gravitational softening algorithm.
 
-The [FIRE](https://fire.northwestern.edu/) (Feedback In Realistic Environments) cosmological simulations of galaxy formation directly resolve the interstellar medium of individual galaxies while capturing their cosmological environment, implementing sub-resolution processes with explicit small-scale models, thus reducing the reliance on adjustable model parameters. FIRE addresses the regulation of galaxy growth by “feedback”, the properties of galactic inflows and outflows, the morphological transformation of galaxies, the quenching of star formation in massive galaxies and the need for active galactic nucleus feedback, the escape fraction of ionizing photons from galaxies, and the effects of stellar feedback on dark matter halos.
+The [FIRE](https://fire.northwestern.edu/) (Feedback In Realistic Environments) cosmological simulations of galaxy formation directly resolve the interstellar medium of individual galaxies while capturing their cosmological environment, implementing sub-resolution processes with explicit small-scale models, thus reducing the reliance on adjustable model parameters. FIRE addresses the regulation of galaxy growth by “feedback”, the properties of galactic inflows and outflows, the morphological transformation of galaxies, the quenching of star formation in massive galaxies and the need for active galactic nucleus feedback, the escape fraction of ionizing photons from galaxies, and the effects of stellar feedback on dark matter halos. Chemical evolution under FIRE is described in [Escala et al. (2018)](https://ui.adsabs.harvard.edu/abs/2018MNRAS.474.2194E/abstract)
+
 
 ### AREPO
 
