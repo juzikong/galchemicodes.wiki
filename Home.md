@@ -122,7 +122,7 @@ Private code. [Homepage](http://adlibitum.oats.inaf.it/delucia/GAEA/)
 
 GAEA features:
 
-* coupled to the [Millennium](https://github.com/juzikong/galchemicodes/wiki#millennium) simulation;
+* coupled to the [Millennium](https://github.com/juzikong/galchemicodes/wiki#gadget) simulation;
 
 * the stellar feedback scheme based on results from FIRE hydrodynamical simulations. (Hirschmann et al. 2016);
 
@@ -179,7 +179,7 @@ Main reference for [GADGET-4](https://wwwmpa.mpa-garching.mpg.de/gadget4/): [Spr
 
 The code's origin as a tool for studying galaxy collisions, meant for simulations of cosmic structure formation and calculations relevant for galaxy evolution and galactic dynamics. It can be used for studies of isolated systems, or for simulations that include the cosmological expansion of space, both with or without periodic boundary conditions. In all these types of simulations, GADGET follows the evolution of a self-gravitating collisionless N-body system and allows gas dynamics (hydrodynamics) to be optionally included. The code is adaptive both in space and in time, and its Lagrangian character makes it particularly suitable for simulations of cosmic structure formation. Several post-processing options such as group and substructure finding, or power spectrum estimation are built-in and can be carried out on the fly or applied to existing snapshots. Through a built-in cosmological initial conditions generator, it is also particularly easy to carry out cosmological simulations. In addition, merger trees can be determined directly by the code.
 
-The [**Millennium**](https://wwwmpa.mpa-garching.mpg.de/millennium/) ([Lemson & Virgo 2006](https://ui.adsabs.harvard.edu/abs/2006astro.ph..8019L/abstract)) and [Millennium II](https://wwwmpa.mpa-garching.mpg.de/galform/millennium-II/) ([Boylan-Kolchin et al. 2009](https://ui.adsabs.harvard.edu/abs/2009MNRAS.398.1150B/abstract)) simulations use a specially adapted version of the publicly available code GADGET.
+The [**Millennium**](https://wwwmpa.mpa-garching.mpg.de/millennium/) ([Lemson & Virgo 2006](https://ui.adsabs.harvard.edu/abs/2006astro.ph..8019L/abstract)) and [**Millennium II**](https://wwwmpa.mpa-garching.mpg.de/galform/millennium-II/) ([Boylan-Kolchin et al. 2009](https://ui.adsabs.harvard.edu/abs/2009MNRAS.398.1150B/abstract)) simulations use a specially adapted version of the publicly available code GADGET.
 
 [GAEA](https://github.com/juzikong/galchemicodes/wiki#galaxy-evolution-and-assembly-gaea) apply galaxy simulation on top of the Millennium simulation.
 
