@@ -135,7 +135,7 @@ GAEA features:
 > **Comment:** This is possibly the best chemical evolution time structure for cosmological simulations. But not necessarily for the simulation of a single galaxy with a short star formation timescale since the projected metal restitution for the far future would not be useful. In such cases, integrate (binned) past stellar population (e.g. [GalIMF](https://github.com/juzikong/galchemicodes/wiki#galimf) and [L-GALAXIES](https://github.com/juzikong/galchemicodes/wiki#l-galaxies)) could be more efficient. Thus, one should choose the time structure (code) depending on the situation.
 
 
-### GADGET
+### based on [GADGET](https://github.com/juzikong/galchemicodes/wiki#gadget)
 
 [Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract) combines GADGET-2 with a semi-analytic model of galaxy formation and evolution adopting variable IMF.
 
