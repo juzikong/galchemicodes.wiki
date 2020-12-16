@@ -175,19 +175,23 @@ Griffen et al. 2016
 
 ### GADGET
 
+GADGET (GAlaxies with Dark matter and Gas intEracT) is an open-source parallel cosmological N-body/SPH simulation code. 
+
 Main reference for [GADGET-2](https://wwwmpa.mpa-garching.mpg.de/gadget/): [Springel et al., (2005)](https://ui.adsabs.harvard.edu/abs/2005MNRAS.364.1105S/abstract).
 
 Main reference for [GADGET-4](https://wwwmpa.mpa-garching.mpg.de/gadget4/): [Springel et al., (2020)](https://ui.adsabs.harvard.edu/abs/2020arXiv201003567S/abstract).
 
-GADGET is an open-source parallel cosmological N-body/SPH simulation code. The code's origin as a tool for studying galaxy collisions, meant for simulations of cosmic structure formation and calculations relevant for galaxy evolution and galactic dynamics. It can be used for studies of isolated systems, or for simulations that include the cosmological expansion of space, both with or without periodic boundary conditions. In all these types of simulations, GADGET follows the evolution of a self-gravitating collisionless N-body system and allows gas dynamics (hydrodynamics) to be optionally included. The code is adaptive both in space and in time, and its Lagrangian character makes it particularly suitable for simulations of cosmic structure formation. Several post-processing options such as group and substructure finding, or power spectrum estimation are built-in and can be carried out on the fly or applied to existing snapshots. Through a built-in cosmological initial conditions generator, it is also particularly easy to carry out cosmological simulations. In addition, merger trees can be determined directly by the code.
+The code's origin as a tool for studying galaxy collisions, meant for simulations of cosmic structure formation and calculations relevant for galaxy evolution and galactic dynamics. It can be used for studies of isolated systems, or for simulations that include the cosmological expansion of space, both with or without periodic boundary conditions. In all these types of simulations, GADGET follows the evolution of a self-gravitating collisionless N-body system and allows gas dynamics (hydrodynamics) to be optionally included. The code is adaptive both in space and in time, and its Lagrangian character makes it particularly suitable for simulations of cosmic structure formation. Several post-processing options such as group and substructure finding, or power spectrum estimation are built-in and can be carried out on the fly or applied to existing snapshots. Through a built-in cosmological initial conditions generator, it is also particularly easy to carry out cosmological simulations. In addition, merger trees can be determined directly by the code.
 
 The [**EAGLE**](http://icc.dur.ac.uk/Eagle/) (Evolution and Assembly of GaLaxies and their Environments) simulation ([Schaye et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446..521S/abstract)), one of the largest cosmological hydrodynamical simulations ever, using nearly 7 billion particles to model the physics, was performed with a heavily modified version of the public GADGET-2 simulation code.
 
 ### AREPO
 
+Arepo is a multi-purpose gravitation and finite-volume magnetohydrodynamics (MHD) code descended from the smoothed-particle hydrodynamics (SPH) code [Gadget](https://github.com/juzikong/galchemicodes/wiki#gadget).
+
 [Homepage](https://arepo-code.org/) and its [HITS page](https://www.h-its.org/2014/10/28/arepo/).
 
-AREPO is a massively parallel gravity and magnetohydrodynamics code for astrophysics, designed for problems of large dynamic range. It employs a finite-volume approach to discretize the equations of hydrodynamics on a moving Voronoi mesh and a tree-particle-mesh method for gravitational interactions. Arepo is originally optimized for cosmological simulations of structure formation but has also been used in many other applications in astrophysics.
+AREPO is a massively parallel gravity and magnetohydrodynamics code designed for problems of large dynamic range. It employs a finite-volume approach to discretize the equations of hydrodynamics on a moving Voronoi mesh and a tree-particle-mesh method for gravitational interactions. Arepo is originally optimized for cosmological simulations of structure formation but has also been used in many other applications in astrophysics.
 
 The [**Illustris**](https://www.illustris-project.org/) and its successor [**IllustrisTNG**](https://www.tng-project.org/) is a large cosmological simulation of galaxy formation calculating the coupled dynamics of DM and gas with the AREPO code [(Vogelsberger et al. 2014)](). On top of the numerical AREPO framework, the IllustrisTNG galaxy formation model includes the key physical processes needed to study the formation and evolution of galaxies:
 
@@ -199,6 +203,7 @@ The [**Illustris**](https://www.illustris-project.org/) and its successor [**Ill
 * Multi-mode blackhole feedback operating in a thermal 'quasar' mode at high accretion states, and a kinetic 'wind' mode at low accretion states.
 * The amplification of cosmic magnetic fields from a minute primordial seed field at early times.
 
+[**Auriga**](https://wwwmpa.mpa-garching.mpg.de/auriga/) simulates Milky-Way like galaxies in a cosmological context at very high resolution, modelling gravity and ideal magnetohydrodynamics as well as a comprehensive model for galaxy formation physics.
 
 ## Galaxcitc hydrodynamical models
 
@@ -213,8 +218,6 @@ The [**Illustris**](https://www.illustris-project.org/) and its successor [**Ill
 ### Eris
 
 ### NIHAO
-
-### Auriga
 
 ### APOSTLE
 
