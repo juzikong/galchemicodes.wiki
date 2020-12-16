@@ -178,7 +178,7 @@ Griffen et al. 2016
 
 ### GADGET
 
-Open source cosmological N-body/SPH simulation code. [Homepage](https://wwwmpa.mpa-garching.mpg.de/gadget/)
+Open source cosmological N-body/SPH simulation code. A modified version of the Tree-PM [Homepage](https://wwwmpa.mpa-garching.mpg.de/gadget/)
 
 [Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract) combines GADGET-2 with a semi-analytic model of galaxy formation and evolution adopting variable IMF.
 
@@ -187,7 +187,7 @@ Open source cosmological N-body/SPH simulation code. [Homepage](https://wwwmpa.m
 
 ## Galaxcitc hydrodynamical models
 
-### Lia et al. (2002)
+### Tree-PM
 
 [Lia et al. (2002)](https://ui.adsabs.harvard.edu/abs/2002MNRAS.330..821L/abstract) presents a hydrodynamical chemical evolution code which can be applied for a single galaxy or to the Tree–SPH cosmological simulations of galaxy clusters. 
 
@@ -201,7 +201,7 @@ Open source cosmological N-body/SPH simulation code. [Homepage](https://wwwmpa.m
 
 ### Auriga
 
-### EAGLE -- APOSTLE
+### EAGLE -- APOSTLE (Gadget-3)
 
 ### RAMSES
 
