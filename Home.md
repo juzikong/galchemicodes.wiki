@@ -159,19 +159,19 @@ A semi-analytic model of galaxy formation described in the works of Cora (2006),
 
 ![Summary of hydrodynamical simulations](https://www.tng-project.org/static/tng/images/figure_sim_comparison_illustristng.png)
 
-### Bolshoi
+**Bolshoi**
 
 Klypin et al. 2011
 
-### Caterpillar
+**Caterpillar**
 
 Griffen et al. 2016
 
-### Simba
+**Simba**
 
-### Horizon-AGN
+**Horizon-AGN**
 
-### Romulus25
+**Romulus25**
 
 ### GADGET
 
@@ -228,18 +228,22 @@ Primordial metal-line coo* ling with self-shielding corrections.
 
 > A downside of this code is that it reduces the computational load by applying a probabilistic approach where the gas and star particles in the simulation can turn to each other according to a certain probability but cannot change their mass. That is, an SSP always has its IMF weighted chemical yield while massive stars and low-mass stars yield at the same time even though the stars with different mass have exceedingly different lifetime and metal yield. Other hydrodynamical models, such as GADGET, can change the mass of particles.
 
-### Feedback In Realistic Environments (FIRE)
+**FIRE** (Feedback In Realistic Environments)
 
-### Eris
+**Eris**
 
-### NIHAO
+**NIHAO**
 
-### APOSTLE
+**APOSTLE**
 
-The APOSTLE project (A Project Of Simulating The Local Environment) is a suite of hydrodynamical resimulations at various numerical resolution levels that use the subgrid physics developed for the [EAGLE](https://github.com/juzikong/galchemicodes/wiki#gadget) project (i.e. [Gadget-3](https://github.com/juzikong/galchemicodes/wiki#gadget)). These simulations reproduce, by construction, the main kinematics of the MW-M31 pair, and produce satellite populations whose overall number, luminosities, and kinematics are in good agreement with observations of the MW and M31 companions. The APOSTLE candidate systems thus provide an excellent testbed to confront directly many of the predictions of the ΛCDM cosmology with observations of our local Universe.
+The **APOSTLE** project (A Project Of Simulating The Local Environment) is a suite of hydrodynamical resimulations at various numerical resolution levels that use the subgrid physics developed for the [EAGLE](https://github.com/juzikong/galchemicodes/wiki#gadget) project (i.e. [Gadget-3](https://github.com/juzikong/galchemicodes/wiki#gadget)). These simulations reproduce, by construction, the main kinematics of the MW-M31 pair, and produce satellite populations whose overall number, luminosities, and kinematics are in good agreement with observations of the MW and M31 companions. The APOSTLE candidate systems thus provide an excellent testbed to confront directly many of the predictions of the ΛCDM cosmology with observations of our local Universe.
 
+### ENZO
 
 ### RAMSES
+
+[RAMSES](http://irfu.cea.fr/Phocea/Vie_des_labos/Ast/ast_sstechnique.php?id_ast=904) is a Fortran code developed to study large scale structure and galaxy formation. RAMSES User's Guide can be found [here](http://irfu.cea.fr/Projets/COAST/ramses_ug.pdf).
+
 
 ### FLASH
 
