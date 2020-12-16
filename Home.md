@@ -186,7 +186,9 @@ GADGET is an open-source parallel cosmological N-body/SPH simulation code. The c
 
 [Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract) combines GADGET-2 with a semi-analytic model of galaxy formation and evolution adopting variable IMF.
 
-[Okamoto et al. 2017](https://ui.adsabs.harvard.edu/abs/2017MNRAS.464.4866O/abstract) GADGET-3: The mass of gas-particles can change by star formation and feedback but artificially avoid being too small.
+[Okamoto et al. 2017](https://ui.adsabs.harvard.edu/abs/2017MNRAS.464.4866O/abstract) applies GADGET-3 to study the abundance scaling relation of galaxies.
+
+> The mass of GADGET gas-particles can change by star formation and feedback but artificially avoid being too small.
 
 ### Arepo
 
