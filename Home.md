@@ -242,8 +242,9 @@ The **APOSTLE** project (A Project Of Simulating The Local Environment) is a sui
 
 ### RAMSES
 
-[RAMSES](http://irfu.cea.fr/Phocea/Vie_des_labos/Ast/ast_sstechnique.php?id_ast=904) is a Fortran code developed to study large scale structure and galaxy formation. RAMSES User's Guide can be found [here](http://irfu.cea.fr/Projets/COAST/ramses_ug.pdf).
+[RAMSES](https://www.ics.uzh.ch/~teyssier/ramses/RAMSES.html) is a Fortran code developed to study large scale structure and galaxy formation. See [Teyssier (2002)](https://ui.adsabs.harvard.edu/abs/2002A%26A...385..337T/abstract).
 
+Phantom of Ramses is developed based on [RAMSES 1.0](http://irfu.cea.fr/Phocea/Vie_des_labos/Ast/ast_sstechnique.php?id_ast=904).
 
 ### FLASH
 
