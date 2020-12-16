@@ -163,12 +163,6 @@ Springel et al. 2005; Boylan- Kolchin et al. 2009
 
 Klypin et al. 2011
 
-### IllustrisTNG
-
-Vogelsberger et al. 2014
-
-[**IllustrisTNG**](https://www.tng-project.org/) is a large cosmological simulation of galaxy formation, a successor to the original [**Illustris**](https://www.illustris-project.org/) simulation.
-
 ### Caterpillar
 
 Griffen et al. 2016
@@ -189,11 +183,16 @@ GADGET is an open-source parallel cosmological N-body/SPH simulation code. The c
 
 The [**EAGLE**](http://icc.dur.ac.uk/Eagle/) (Evolution and Assembly of GaLaxies and their Environments) simulation ([Schaye et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446..521S/abstract)), one of the largest cosmological hydrodynamical simulations ever, using nearly 7 billion particles to model the physics, was performed with a heavily modified version of the public GADGET-2 simulation code.
 
-### Arepo
+### AREPO
 
-Arepo is a massively parallel gravity and magnetohydrodynamics code for astrophysics, designed for problems of large dynamic range. It employs a finite-volume approach to discretize the equations of hydrodynamics on a moving Voronoi mesh, and a tree-particle-mesh method for gravitational interactions. Arepo is originally optimized for cosmological simulations of structure formation, but has also been used in many other applications in astrophysics.
+[Homepage](https://arepo-code.org/) and its [HITS page](https://www.h-its.org/2014/10/28/arepo/).
 
-[Homepage](https://arepo-code.org/)
+AREPO is a massively parallel gravity and magnetohydrodynamics code for astrophysics, designed for problems of large dynamic range. It employs a finite-volume approach to discretize the equations of hydrodynamics on a moving Voronoi mesh and a tree-particle-mesh method for gravitational interactions. Arepo is originally optimized for cosmological simulations of structure formation but has also been used in many other applications in astrophysics.
+
+The [**Illustris**](https://www.illustris-project.org/) and its successor [**IllustrisTNG**](https://www.tng-project.org/) is a large cosmological simulation of galaxy formation calculating the coupled dynamics of DM and gas with the numerical AREPO code.
+
+[Vogelsberger et al. (2014)]()
+
 
 ## Galaxcitc hydrodynamical models
 
