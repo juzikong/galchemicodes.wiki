@@ -187,7 +187,7 @@ Main reference for [GADGET-4](https://wwwmpa.mpa-garching.mpg.de/gadget4/): [Spr
 
 GADGET is an open-source parallel cosmological N-body/SPH simulation code. The code's origin as a tool for studying galaxy collisions, meant for simulations of cosmic structure formation and calculations relevant for galaxy evolution and galactic dynamics. It can be used for studies of isolated systems, or for simulations that include the cosmological expansion of space, both with or without periodic boundary conditions. In all these types of simulations, GADGET follows the evolution of a self-gravitating collisionless N-body system and allows gas dynamics (hydrodynamics) to be optionally included. The code is adaptive both in space and in time, and its Lagrangian character makes it particularly suitable for simulations of cosmic structure formation. Several post-processing options such as group and substructure finding, or power spectrum estimation are built-in and can be carried out on the fly or applied to existing snapshots. Through a built-in cosmological initial conditions generator, it is also particularly easy to carry out cosmological simulations. In addition, merger trees can be determined directly by the code.
 
-The [EAGLE](http://icc.dur.ac.uk/Eagle/) (Evolution and Assembly of GaLaxies and their Environments) simulation ([Schaye et al. 2015]()) is one of the largest cosmological hydrodynamical simulations ever, using nearly 7 billion particles to model the physics. It was performed with a heavily modified version of the public GADGET-2 simulation code.
+The [**EAGLE**](http://icc.dur.ac.uk/Eagle/) (Evolution and Assembly of GaLaxies and their Environments) simulation ([Schaye et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446..521S/abstract)) is one of the largest cosmological hydrodynamical simulations ever, using nearly 7 billion particles to model the physics. It was performed with a heavily modified version of the public GADGET-2 simulation code.
 
 ### Arepo
 
@@ -213,7 +213,7 @@ Arepo is a massively parallel gravity and magnetohydrodynamics code for astrophy
 
 ### APOSTLE
 
-The APOSTLE project (A Project Of Simulating The Local Environment) is a suite of hydrodynamical resimulations at various numerical resolution levels that use the subgrid physics developed for the EAGLE project (see [Gadget-3]()). These simulations reproduce, by construction, the main kinematics of the MW-M31 pair, and produce satellite populations whose overall number, luminosities, and kinematics are in good agreement with observations of the MW and M31 companions. The APOSTLE candidate systems thus provide an excellent testbed to confront directly many of the predictions of the ΛCDM cosmology with observations of our local Universe.
+The APOSTLE project (A Project Of Simulating The Local Environment) is a suite of hydrodynamical resimulations at various numerical resolution levels that use the subgrid physics developed for the EAGLE project (see [Gadget-3](https://github.com/juzikong/galchemicodes/wiki#gadget)). These simulations reproduce, by construction, the main kinematics of the MW-M31 pair, and produce satellite populations whose overall number, luminosities, and kinematics are in good agreement with observations of the MW and M31 companions. The APOSTLE candidate systems thus provide an excellent testbed to confront directly many of the predictions of the ΛCDM cosmology with observations of our local Universe.
 
 
 ### RAMSES
