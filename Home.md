@@ -163,11 +163,11 @@ Springel et al. 2005; Boylan- Kolchin et al. 2009
 
 Klypin et al. 2011
 
-### Illustris
+### IllustrisTNG
 
 Vogelsberger et al. 2014
 
-### IllustrisTNG
+[**IllustrisTNG**](https://www.tng-project.org/) is a large cosmological simulation of galaxy formation, a successor to the original [**Illustris**](https://www.illustris-project.org/) simulation.
 
 ### Caterpillar
 
