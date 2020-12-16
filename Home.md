@@ -232,7 +232,7 @@ Primordial metal-line coo* ling with self-shielding corrections.
 
 ### APOSTLE
 
-The APOSTLE project (A Project Of Simulating The Local Environment) is a suite of hydrodynamical resimulations at various numerical resolution levels that use the subgrid physics developed for the EAGLE project (see [Gadget-3](https://github.com/juzikong/galchemicodes/wiki#gadget)). These simulations reproduce, by construction, the main kinematics of the MW-M31 pair, and produce satellite populations whose overall number, luminosities, and kinematics are in good agreement with observations of the MW and M31 companions. The APOSTLE candidate systems thus provide an excellent testbed to confront directly many of the predictions of the ΛCDM cosmology with observations of our local Universe.
+The APOSTLE project (A Project Of Simulating The Local Environment) is a suite of hydrodynamical resimulations at various numerical resolution levels that use the subgrid physics developed for the EAGLE project (i.e. [Gadget-3](https://github.com/juzikong/galchemicodes/wiki#gadget)). These simulations reproduce, by construction, the main kinematics of the MW-M31 pair, and produce satellite populations whose overall number, luminosities, and kinematics are in good agreement with observations of the MW and M31 companions. The APOSTLE candidate systems thus provide an excellent testbed to confront directly many of the predictions of the ΛCDM cosmology with observations of our local Universe.
 
 
 ### RAMSES
