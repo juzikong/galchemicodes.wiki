@@ -158,14 +158,14 @@ A semi-analytic model of galaxy formation described in the works of Cora (2006),
 
 ### Overview
 
-* **The algorithms:**
+**The algorithms:**
 
-**TREE**
+* **TREE**
 
 TREE is a hierarchical O(N log N) force-calculation algorithm ([Barnes & Hut 1986](https://ui.adsabs.harvard.edu/abs/1986Natur.324..446B/abstract)).
 
 
-**TREESPH**
+* **TREESPH**
 
 TREESPH ([Hernquist & Katz 1989](https://ui.adsabs.harvard.edu/abs/1989ApJS...70..419H/abstract)) is a Unification of smoothed particle hydrodynamics (SPH) with the Hierarchical Tree Method.
 
@@ -176,20 +176,20 @@ In the TREESPH code, hydrodynamic properties are determined using a Monte Carlo-
 > A downside of Lia et al. (2002) is that it reduces the computational load by applying a probabilistic approach where the gas and star particles in the simulation can turn to each other according to a certain probability but cannot change their mass. That is, an SSP always has its IMF weighted chemical yield while massive stars and low-mass stars yield at the same time even though the stars with different mass have exceedingly different lifetime and metal yield. Other hydrodynamical models, such as GADGET, can change the mass of particles.
 
 
-**TreePM**
+* **TreePM**
 
 TreePM method ([Bagla 2002](https://ui.adsabs.harvard.edu/abs/2002JApA...23..185B/abstract)) is a combination of **tree** code and **Particle-Mesh** code. It combines the automatic inclusion of periodic boundary conditions of PM simulations with the high resolution of tree codes. This is done by splitting the gravitational force into a short range and a long range component.
 
 
-**AMR**
+* **AMR**
 
 AMR is an algorithm for solving the N-body problem, specifically for cosmological simulations. It uses a cubic grid meshed structure, with adaptive mesh refinement and multilevel relaxation where a cube in space with more than a predefined density of matter is recursively divided into a mesh of smaller cubes, suitable for parallel computing.
 
-* **The codes:**
+**The codes:**
 
 Cosmological simulation codes are developed using different approaches (algorithms), which are introduced below.
 
-* **The suite:**
+**The suite:**
 
 These are projects doing cosmological (magneto-)(chemo-)hydrodynamical simulations with different codes.
 
