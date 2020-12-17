@@ -134,7 +134,6 @@ GAEA features:
 
 > **Comment:** This is possibly the best chemical evolution time structure for cosmological simulations. But not necessarily for the simulation of a single galaxy with a short star formation timescale since the projected metal restitution for the far future would not be useful. In such cases, integrate (binned) past stellar population (e.g. [GalIMF](https://github.com/juzikong/galchemicodes/wiki#galimf) and [L-GALAXIES](https://github.com/juzikong/galchemicodes/wiki#l-galaxies)) could be more efficient. Thus, one should choose the time structure (code) depending on the situation.
 
-
 ### Others based on [GADGET](https://github.com/juzikong/galchemicodes/wiki#gadget)
 
 [Tescari et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.438.3490T/abstract): ANGUS (AustraliaN GADGET-3 early Universe Simulations)
@@ -152,6 +151,16 @@ A semi-analytic model of galaxy formation described in the works of Cora (2006),
 [Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract) combines a dissipationless cosmological N-body simulation, [GADGET-2](https://github.com/juzikong/galchemicodes/wiki#gadget), with a semi-analytic model of galaxy formation and evolution adopting variable IMF. 
 
 > [Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract) implements the SNIa rate formalism presented by [Lia et al. (2002)](https://ui.adsabs.harvard.edu/abs/2002MNRAS.330..821L/abstract) which simplifies the calculation by providing an analytical fit to the numerical SNIa rate for a given invariant IMF. However, it is not mentioned in [Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract) whether they applied the same simplification. If yes, how they calculate the analytical fit for all (a selected collection of) possible IMF shapes in order to implement the variable IMF. If no, how they manage to implement their galaxy model in cosmological simulations with a reasonable computational time.
+
+
+## Hydro-chemical simulations
+
+### OWLS
+
+[Wiersma et al. (2009)](https://ui.adsabs.harvard.edu/abs/2009MNRAS.399..574W/abstract) implement a chemo-dynamics on the [OWLS](http://www.virgo.dur.ac.uk/2010/02/12/OWLS/) (OverWhelmingly Large Simulations) project ([Schaye et al. (2010)](https://ui.adsabs.harvard.edu/abs/2010MNRAS.402.1536S/abstract)). 
+
+OWLS tests the dynamical effects of a variable IMF that becomes top-heavy at high pressures but the chemical enrichment implementation (Wiersma et al. 2009) considers the invariant Chabrier IMF.
+
 
 ## Hydrodynamical code and simulations
 
@@ -193,7 +202,7 @@ The [**EAGLE**](http://icc.dur.ac.uk/Eagle/) (Evolution and Assembly of GaLaxies
 
 The **APOSTLE** project (A Project Of Simulating The Local Environment) is a suite of hydrodynamical resimulations at various numerical resolution levels that use the subgrid physics developed for the **EAGLE** project (i.e. Gadget-3). These simulations reproduce, by construction, the main kinematics of the MW-M31 pair, and produce satellite populations whose overall number, luminosities, and kinematics are in good agreement with observations of the MW and M31 companions. The APOSTLE candidate systems thus provide an excellent testbed to confront directly many of the predictions of the ΛCDM cosmology with observations of our local Universe.
 
-### GIZMO 
+### GIZMO
 
 [GIZMO](http://www.tapir.caltech.edu/~phopkins/Site/GIZMO.html) is a publicly-available code descended from [GADGET](https://github.com/juzikong/galchemicodes/wiki#gadget).
 
@@ -204,7 +213,7 @@ The [FIRE](https://fire.northwestern.edu/) (Feedback In Realistic Environments) 
 
 ### AREPO
 
-Arepo is a multi-purpose gravitation and finite-volume magnetohydrodynamics (MHD) code descended from the smoothed-particle hydrodynamics (SPH) code [Gadget](https://github.com/juzikong/galchemicodes/wiki#gadget).
+Arepo is a multi-purpose gravitation and finite-volume magnetohydrodynamics (MHD) code descended from [GADGET](https://github.com/juzikong/galchemicodes/wiki#gadget).
 
 [Homepage](https://arepo-code.org/) and its [HITS page](https://www.h-its.org/2014/10/28/arepo/).
 
@@ -245,6 +254,10 @@ Primordial metal-line coo* ling with self-shielding corrections.
 **NIHAO**
 
 ### ENZO
+
+### GASOLINE
+
+[GASOLINE](https://gasoline-code.com/) is a TREESPH code for solving the equations of gravity and hydrodynamics in astrophysical problems.
 
 ### RAMSES
 
