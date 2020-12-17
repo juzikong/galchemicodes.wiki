@@ -234,7 +234,7 @@ TREESPH ([Hernquist & Katz 1989](https://ui.adsabs.harvard.edu/abs/1989ApJS...70
 
 ### ChaNGa (TreeSPH)
 
-[**ChaNGa**](https://github.com/N-BodyShop/changa/wiki/ChaNGa) (Charm N-body GrAvity solver) is an adaptable N-body and gas dynamics code.
+[**ChaNGa**](https://github.com/N-BodyShop/changa/wiki/ChaNGa) (Charm N-body GrAvity solver, [Menon et al. 2015](https://ui.adsabs.harvard.edu/abs/2015ComAC...2....1M/abstract)) is an adaptable N-body and gas dynamics code.
 
 
 The [**Romulus25**](https://mtremmel.github.io/research/romulus.html) cosmological simulation using ChaNGa provides a sample of 1000s of galaxies ranging from dwarf galaxies to massive galaxies at the centres of small groups.
