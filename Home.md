@@ -176,11 +176,14 @@ Klypin et al. 2011
 
 Griffen et al. 2016
 
-**Simba**
+[**Simba**](http://simba.roe.ac.uk/).
 
-**Horizon-AGN**
+### ChaNGa
 
-**Romulus25**
+[**ChaNGa**](https://github.com/N-BodyShop/changa/wiki/ChaNGa) is an adaptable N-body and gas dynamics code.
+
+
+The [**Romulus25**](https://mtremmel.github.io/research/romulus.html) cosmological simulation using ChaNGa provides a sample of 1000s of galaxies ranging from dwarf galaxies to massive galaxies at the centres of small groups.
 
 ### GADGET
 
@@ -249,8 +252,6 @@ Primordial metal-line coo* ling with self-shielding corrections.
 > A downside of this code is that it reduces the computational load by applying a probabilistic approach where the gas and star particles in the simulation can turn to each other according to a certain probability but cannot change their mass. That is, an SSP always has its IMF weighted chemical yield while massive stars and low-mass stars yield at the same time even though the stars with different mass have exceedingly different lifetime and metal yield. Other hydrodynamical models, such as GADGET, can change the mass of particles.
 
 
-**Eris**
-
 ### ENZO
 
 [Enzo](https://enzo-project.org/) is a community-developed adaptive mesh refinement simulation code, designed for rich, multi-physics hydrodynamic astrophysical calculations.
@@ -269,6 +270,8 @@ The **Eris** simulation follows the assembly of a galaxy halo of mass M_vir = 7.
 [RAMSES](https://www.ics.uzh.ch/~teyssier/ramses/RAMSES.html) is a Fortran code developed to study large scale structure and galaxy formation. See [Teyssier (2002)](https://ui.adsabs.harvard.edu/abs/2002A%26A...385..337T/abstract).
 
 Phantom of Ramses ([Lüghausen et al. 2015](https://ui.adsabs.harvard.edu/abs/2015CaJPh..93..232L/abstract)) assuming Milgromian dynamics is developed based on [RAMSES 1.0](http://irfu.cea.fr/Phocea/Vie_des_labos/Ast/ast_sstechnique.php?id_ast=904).
+
+The [**Horizon-AGN**](https://www.horizon-simulation.org/) simulation is cosmological hydrodynamical simulation of 100 Mpc/h comoving volume with 10243 dark matter particles with the Planck cosmology, performed with RAMSES.
 
 ### FLASH
 
