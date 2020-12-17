@@ -158,31 +158,40 @@ A semi-analytic model of galaxy formation described in the works of Cora (2006),
 
 ### Overview
 
-![Summary of hydrodynamical simulations](https://www.tng-project.org/static/tng/images/figure_sim_comparison_illustristng.png)
+**The algorithms:**
 
-
-### TREE
+**TREE**
 
 **TREE** is a hierarchical O(N log N) force-calculation algorithm ([Barnes & Hut 1986](https://ui.adsabs.harvard.edu/abs/1986Natur.324..446B/abstract)).
 
 
-### TREESPH
+**TREESPH**
 
-In the TREESPH code ([Hernquist & Katz 1989](https://ui.adsabs.harvard.edu/abs/1989ApJS...70..419H/abstract)), hydrodynamic properties are determined using a Monte Carlo-like approach known as smoothed particle hydrodynamics (SPH). Unlike most previous implementations of SPH, gravitational forces are computed with a hierarchical tree algorithm.
+TREESPH is a Unification of SPH with the Hierarchical Tree Method ([Hernquist & Katz 1989](https://ui.adsabs.harvard.edu/abs/1989ApJS...70..419H/abstract)).
+
+In the TREESPH code, hydrodynamic properties are determined using a Monte Carlo-like approach known as smoothed particle hydrodynamics (SPH). Unlike most previous implementations of SPH, gravitational forces are computed with a hierarchical tree algorithm.
 
 [Lia et al. (2002)](https://ui.adsabs.harvard.edu/abs/2002MNRAS.330..821L/abstract) presents a hydrodynamical chemical evolution code which can be applied for a single galaxy or to the Tree–SPH cosmological simulations of galaxy clusters. 
 
-> A downside of this code is that it reduces the computational load by applying a probabilistic approach where the gas and star particles in the simulation can turn to each other according to a certain probability but cannot change their mass. That is, an SSP always has its IMF weighted chemical yield while massive stars and low-mass stars yield at the same time even though the stars with different mass have exceedingly different lifetime and metal yield. Other hydrodynamical models, such as GADGET, can change the mass of particles.
+> A downside of Lia et al. (2002) is that it reduces the computational load by applying a probabilistic approach where the gas and star particles in the simulation can turn to each other according to a certain probability but cannot change their mass. That is, an SSP always has its IMF weighted chemical yield while massive stars and low-mass stars yield at the same time even though the stars with different mass have exceedingly different lifetime and metal yield. Other hydrodynamical models, such as GADGET, can change the mass of particles.
 
 
-### TreePM
+**TreePM**
 
 TreePM method ([Bagla 2002](https://ui.adsabs.harvard.edu/abs/2002JApA...23..185B/abstract)) is a combination of **tree** code and **Particle-Mesh** code. It combines the automatic inclusion of periodic boundary conditions of PM simulations with the high resolution of tree codes. This is done by splitting the gravitational force into a short range and a long range component.
 
 
-### AMR
+**AMR**
 
 AMR is an algorithm for solving the N-body problem, specifically for cosmological simulations. It uses a cubic grid meshed structure, with adaptive mesh refinement and multilevel relaxation where a cube in space with more than a predefined density of matter is recursively divided into a mesh of smaller cubes, suitable for parallel computing.
+
+**The codes:**
+
+**The suite:**
+
+![Summary of hydrodynamical simulations](https://www.tng-project.org/static/tng/images/figure_sim_comparison_illustristng.png)
+
+
 
 ### ART (AMR)
 
