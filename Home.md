@@ -153,20 +153,28 @@ A semi-analytic model of galaxy formation described in the works of Cora (2006),
 > [Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract) implements the SNIa rate formalism presented by [Lia et al. (2002)](https://ui.adsabs.harvard.edu/abs/2002MNRAS.330..821L/abstract) which simplifies the calculation by providing an analytical fit to the numerical SNIa rate for a given invariant IMF. However, it is not mentioned in [Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract) whether they applied the same simplification. If yes, how they calculate the analytical fit for all (a selected collection of) possible IMF shapes in order to implement the variable IMF. If no, how they manage to implement their galaxy model in cosmological simulations with a reasonable computational time.
 
 
-## Hydro-chemical simulations
-
-### OWLS
-
-[Wiersma et al. (2009)](https://ui.adsabs.harvard.edu/abs/2009MNRAS.399..574W/abstract) implement a chemo-dynamics on the [OWLS](http://www.virgo.dur.ac.uk/2010/02/12/OWLS/) (OverWhelmingly Large Simulations) project ([Schaye et al. (2010)](https://ui.adsabs.harvard.edu/abs/2010MNRAS.402.1536S/abstract)). 
-
-OWLS tests the dynamical effects of a variable IMF that becomes top-heavy at high pressures but the chemical enrichment implementation (Wiersma et al. 2009) considers the invariant Chabrier IMF.
-
 
 ## Hydrodynamical code and simulations
 
 ### Overview
 
 ![Summary of hydrodynamical simulations](https://www.tng-project.org/static/tng/images/figure_sim_comparison_illustristng.png)
+
+
+### TREESPH
+
+[Hernquist & Katz (1989)](https://ui.adsabs.harvard.edu/abs/1989ApJS...70..419H/abstract)
+
+
+[Lia et al. (2002)](https://ui.adsabs.harvard.edu/abs/2002MNRAS.330..821L/abstract) presents a hydrodynamical chemical evolution code which can be applied for a single galaxy or to the Tree–SPH cosmological simulations of galaxy clusters. 
+
+> A downside of this code is that it reduces the computational load by applying a probabilistic approach where the gas and star particles in the simulation can turn to each other according to a certain probability but cannot change their mass. That is, an SSP always has its IMF weighted chemical yield while massive stars and low-mass stars yield at the same time even though the stars with different mass have exceedingly different lifetime and metal yield. Other hydrodynamical models, such as GADGET, can change the mass of particles.
+
+
+### TreePM
+
+[Bagla (2002)](https://ui.adsabs.harvard.edu/abs/2002JApA...23..185B/abstract)
+
 
 ### ART
 
@@ -194,6 +202,8 @@ The code's origin as a tool for studying galaxy collisions, meant for simulation
 
 The [**Millennium**](https://wwwmpa.mpa-garching.mpg.de/millennium/) ([Lemson & Virgo 2006](https://ui.adsabs.harvard.edu/abs/2006astro.ph..8019L/abstract)) and [**Millennium II**](https://wwwmpa.mpa-garching.mpg.de/galform/millennium-II/) ([Boylan-Kolchin et al. 2009](https://ui.adsabs.harvard.edu/abs/2009MNRAS.398.1150B/abstract)) simulations use a specially adapted version of the publicly available code GADGET.
 
+the [OWLS](http://www.virgo.dur.ac.uk/2010/02/12/OWLS/) (OverWhelmingly Large Simulations) project ([Schaye et al. (2010)](https://ui.adsabs.harvard.edu/abs/2010MNRAS.402.1536S/abstract)) tests the dynamical effects of a variable IMF that becomes top-heavy at high pressures. [Wiersma et al. (2009)](https://ui.adsabs.harvard.edu/abs/2009MNRAS.399..574W/abstract) implement a chemo-dynamics on **OWLS** but the chemical enrichment implementation considers the invariant Chabrier IMF.
+
 [GAEA](https://github.com/juzikong/galchemicodes/wiki#galaxy-evolution-and-assembly-gaea) apply galaxy simulation on top of the Millennium simulation.
 
 **LasDamas** is a project to simulate dark matter and its effect on the distribution of matter in the universe using **GADGET-2**. 
@@ -201,6 +211,7 @@ The [**Millennium**](https://wwwmpa.mpa-garching.mpg.de/millennium/) ([Lemson & 
 The [**EAGLE**](http://icc.dur.ac.uk/Eagle/) (Evolution and Assembly of GaLaxies and their Environments) simulation ([Schaye et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446..521S/abstract)), one of the largest cosmological hydrodynamical simulations ever, using nearly 7 billion particles to model the physics, was performed with a heavily modified version of the public GADGET-2 simulation code.
 
 [Barber et al. (2018,2019)](https://ui.adsabs.harvard.edu/abs/2018MNRAS.479.5448B/abstract) apply variable IMF on top of EAGLE.
+
 
 The **APOSTLE** project (A Project Of Simulating The Local Environment) is a suite of hydrodynamical resimulations at various numerical resolution levels that use the subgrid physics developed for the **EAGLE** project (i.e. Gadget-3). These simulations reproduce, by construction, the main kinematics of the MW-M31 pair, and produce satellite populations whose overall number, luminosities, and kinematics are in good agreement with observations of the MW and M31 companions. The APOSTLE candidate systems thus provide an excellent testbed to confront directly many of the predictions of the ΛCDM cosmology with observations of our local Universe.
 
@@ -248,11 +259,6 @@ Primordial metal-line coo* ling with self-shielding corrections.
 
 [Gutcke & Springel (2019)](https://ui.adsabs.harvard.edu/abs/2019MNRAS.482..118G/abstract) apply the local metallicity-dependent IMF to numerical simulations of 6 MW-analogues drawn from the **Auriga** zoom-in simulation project, assuming that the SNIa rate is independent of the IMF.
 
-### Tree-PM
-
-[Lia et al. (2002)](https://ui.adsabs.harvard.edu/abs/2002MNRAS.330..821L/abstract) presents a hydrodynamical chemical evolution code which can be applied for a single galaxy or to the Tree–SPH cosmological simulations of galaxy clusters. 
-
-> A downside of this code is that it reduces the computational load by applying a probabilistic approach where the gas and star particles in the simulation can turn to each other according to a certain probability but cannot change their mass. That is, an SSP always has its IMF weighted chemical yield while massive stars and low-mass stars yield at the same time even though the stars with different mass have exceedingly different lifetime and metal yield. Other hydrodynamical models, such as GADGET, can change the mass of particles.
 
 ### GASOLINE (SPH+TreePM)
 
