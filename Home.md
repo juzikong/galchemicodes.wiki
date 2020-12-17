@@ -161,6 +161,11 @@ A semi-analytic model of galaxy formation described in the works of Cora (2006),
 ![Summary of hydrodynamical simulations](https://www.tng-project.org/static/tng/images/figure_sim_comparison_illustristng.png)
 
 
+### TREE
+
+**TREE** is a hierarchical O(N log N) force-calculation algorithm ([Barnes & Hut 1986](https://ui.adsabs.harvard.edu/abs/1986Natur.324..446B/abstract)).
+
+
 ### TREESPH
 
 In the TREESPH code ([Hernquist & Katz 1989](https://ui.adsabs.harvard.edu/abs/1989ApJS...70..419H/abstract)), hydrodynamic properties are determined using a Monte Carlo-like approach known as smoothed particle hydrodynamics (SPH). Unlike most previous implementations of SPH, gravitational forces are computed with a hierarchical tree algorithm.
@@ -172,7 +177,7 @@ In the TREESPH code ([Hernquist & Katz 1989](https://ui.adsabs.harvard.edu/abs/1
 
 ### TreePM
 
-TreePM method ([Bagla 2002](https://ui.adsabs.harvard.edu/abs/2002JApA...23..185B/abstract)) is a combination of Barnes and Hut **tree** code and **Particle-Mesh** code. It combines the automatic inclusion of periodic boundary conditions of PM simulations with the high resolution of tree codes. This is done by splitting the gravitational force into a short range and a long range component.
+TreePM method ([Bagla 2002](https://ui.adsabs.harvard.edu/abs/2002JApA...23..185B/abstract)) is a combination of **tree** code and **Particle-Mesh** code. It combines the automatic inclusion of periodic boundary conditions of PM simulations with the high resolution of tree codes. This is done by splitting the gravitational force into a short range and a long range component.
 
 
 ### AMR
@@ -186,9 +191,9 @@ ART (adaptive refinement tree, [Kravtsov et al. 1997](https://ui.adsabs.harvard.
 The [**Bolshoi**](http://hipacc.ucsc.edu/Bolshoi/index.html) simulation ([Klypin et al. 2011](https://ui.adsabs.harvard.edu/abs/2011ApJ...740..102K/abstract)), employing **ART**, follows the evolving distribution of a statistical ensemble of 8.6 billion particles of dark matter, each of which represents about 200 million solar masses, in a cube of 3-dimensional space about 1 billion light-years on edge.
 
 
-### ChaNGa
+### ChaNGa (SPH+Tree)
 
-[**ChaNGa**](https://github.com/N-BodyShop/changa/wiki/ChaNGa) is an adaptable N-body and gas dynamics code.
+[**ChaNGa**](https://github.com/N-BodyShop/changa/wiki/ChaNGa) (Charm N-body GrAvity solver) is an adaptable N-body and gas dynamics code.
 
 
 The [**Romulus25**](https://mtremmel.github.io/research/romulus.html) cosmological simulation using ChaNGa provides a sample of 1000s of galaxies ranging from dwarf galaxies to massive galaxies at the centres of small groups.
