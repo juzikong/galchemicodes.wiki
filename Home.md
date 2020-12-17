@@ -165,6 +165,7 @@ A semi-analytic model of galaxy formation described in the works of Cora (2006),
 TREE is a hierarchical O(N log N) force-calculation algorithm ([Barnes & Hut 1986](https://ui.adsabs.harvard.edu/abs/1986Natur.324..446B/abstract)).
 
 * **PM**
+
 [Particle-Mesh (PM)](https://en.wikipedia.org/wiki/Particle_Mesh) is a computational method for determining the forces in a system of particles by converting a system of particles into a grid of densities.
 
 * **SPH**
@@ -181,7 +182,7 @@ TreeSPH ([Hernquist & Katz 1989](https://ui.adsabs.harvard.edu/abs/1989ApJS...70
 
 * **AMR**
 
-AMR is an algorithm for solving the N-body problem, specifically for cosmological simulations. It uses a cubic grid meshed structure, with adaptive mesh refinement and multilevel relaxation where a cube in space with more than a predefined density of matter is recursively divided into a mesh of smaller cubes, suitable for parallel computing.
+[Adaptive mesh refinement (AMR)](https://en.wikipedia.org/wiki/Adaptive_mesh_refinement) is an algorithm for solving the N-body problem, specifically for cosmological simulations. It uses a cubic grid meshed structure, with adaptive mesh refinement and multilevel relaxation where a cube in space with more than a predefined density of matter is recursively divided into a mesh of smaller cubes, suitable for parallel computing.
 
 **The codes:**
 
@@ -209,6 +210,15 @@ TREESPH ([Hernquist & Katz 1989](https://ui.adsabs.harvard.edu/abs/1989ApJS...70
 
 
 The [**Romulus25**](https://mtremmel.github.io/research/romulus.html) cosmological simulation using ChaNGa provides a sample of 1000s of galaxies ranging from dwarf galaxies to massive galaxies at the centres of small groups.
+
+### GASOLINE (TreePM/SPH)
+
+[GASOLINE](https://gasoline-code.com/) uses an identical SPH method as the ChaNGa code to solve the equations of gravity and hydrodynamics in astrophysical problems.
+
+The **NIHAO** project (Numerical Investigation of a Hundred Astrophysical Objects) is a set of 100 cosmological zoom-in hydrodynamical simulations performed using the GASOLINE code.
+
+The **Eris** simulation follows the assembly of a galaxy halo of mass M_vir = 7.9 × 10^11 M☉ with a total of N = 18.6 million particles (gas + dark matter + stars) within the final virial radius and a force resolution of 120 pc, running GASOLINE.
+
 
 ### GADGET (TreePM/SPH)
 
@@ -238,7 +248,7 @@ The **APOSTLE** project (A Project Of Simulating The Local Environment) is a sui
 The [**Caterpillar**](https://www.caterpillarproject.org/) Project ([Griffen et al. 2016](https://ui.adsabs.harvard.edu/abs/2016ApJ...818...10G/abstract)), using P-GADGET3 and GADGET4, is a large suite of dark matter only cosmological simulations of 35 Milky Way-sized galaxies. At a resolution of ∼10^4 M⊙ per particle and 50 Myr temporal resolution. 
 
 
-### GIZMO
+### GIZMO (any mesh/SPH)
 
 [GIZMO](http://www.tapir.caltech.edu/~phopkins/Site/GIZMO.html) is a publicly-available code descended from [GADGET](https://github.com/juzikong/galchemicodes/wiki#gadget).
 
@@ -279,14 +289,6 @@ Primordial metal-line cooling with self-shielding corrections.
 
 [Gutcke & Springel (2019)](https://ui.adsabs.harvard.edu/abs/2019MNRAS.482..118G/abstract) apply the local metallicity-dependent IMF to numerical simulations of 6 MW-analogues drawn from the **Auriga** zoom-in simulation project, assuming that the SNIa rate is independent of the IMF.
 
-
-### GASOLINE (TreePM/SPH)
-
-[GASOLINE](https://gasoline-code.com/) uses an identical SPH method as the ChaNGa code to solve the equations of gravity and hydrodynamics in astrophysical problems.
-
-The **NIHAO** project (Numerical Investigation of a Hundred Astrophysical Objects) is a set of 100 cosmological zoom-in hydrodynamical simulations performed using the GASOLINE code.
-
-The **Eris** simulation follows the assembly of a galaxy halo of mass M_vir = 7.9 × 10^11 M☉ with a total of N = 18.6 million particles (gas + dark matter + stars) within the final virial radius and a force resolution of 120 pc, running GASOLINE.
 
 ### ART (AMR)
 
