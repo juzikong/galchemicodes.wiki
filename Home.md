@@ -163,8 +163,7 @@ A semi-analytic model of galaxy formation described in the works of Cora (2006),
 
 ### TREESPH
 
-[Hernquist & Katz (1989)](https://ui.adsabs.harvard.edu/abs/1989ApJS...70..419H/abstract)
-
+In the TREESPH code ([Hernquist & Katz 1989](https://ui.adsabs.harvard.edu/abs/1989ApJS...70..419H/abstract)), hydrodynamic properties are determined using a Monte Carlo-like approach known as smoothed particle hydrodynamics (SPH). Unlike most previous implementations of SPH, gravitational forces are computed with a hierarchical tree algorithm.
 
 [Lia et al. (2002)](https://ui.adsabs.harvard.edu/abs/2002MNRAS.330..821L/abstract) presents a hydrodynamical chemical evolution code which can be applied for a single galaxy or to the Tree–SPH cosmological simulations of galaxy clusters. 
 
@@ -173,7 +172,8 @@ A semi-analytic model of galaxy formation described in the works of Cora (2006),
 
 ### TreePM
 
-[Bagla (2002)](https://ui.adsabs.harvard.edu/abs/2002JApA...23..185B/abstract)
+TreePM method ([Bagla 2002](https://ui.adsabs.harvard.edu/abs/2002JApA...23..185B/abstract)) is a combination of Barnes and Hut **tree** code and **Particle-Mesh** code. It combines the automatic inclusion of periodic boundary conditions of PM simulations with the high resolution of tree codes. This is done by splitting the gravitational force into a short range and a long range component.
+
 
 ### AMR
 
