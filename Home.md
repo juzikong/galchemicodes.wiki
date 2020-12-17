@@ -176,8 +176,6 @@ Klypin et al. 2011
 
 Griffen et al. 2016
 
-[**Simba**](http://simba.roe.ac.uk/).
-
 ### ChaNGa
 
 [**ChaNGa**](https://github.com/N-BodyShop/changa/wiki/ChaNGa) is an adaptable N-body and gas dynamics code.
@@ -213,6 +211,7 @@ The gravity solver of GIZMO is a heavily modified version of the GADGET-3 includ
 
 The [FIRE](https://fire.northwestern.edu/) (Feedback In Realistic Environments) cosmological simulations of galaxy formation directly resolve the interstellar medium of individual galaxies while capturing their cosmological environment, implementing sub-resolution processes with explicit small-scale models, thus reducing the reliance on adjustable model parameters. FIRE addresses the regulation of galaxy growth by “feedback”, the properties of galactic inflows and outflows, the morphological transformation of galaxies, the quenching of star formation in massive galaxies and the need for active galactic nucleus feedback, the escape fraction of ionizing photons from galaxies, and the effects of stellar feedback on dark matter halos. Chemical evolution under FIRE is described in [Escala et al. (2018)](https://ui.adsabs.harvard.edu/abs/2018MNRAS.474.2194E/abstract)
 
+[**Simba**](http://simba.roe.ac.uk/) is a suite of galaxy formation simulations using GIZMO for exploring the co-evolution of galaxies, black holes, and circum- and inter-galactic gas within a cosmological context.
 
 ### AREPO
 
