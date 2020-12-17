@@ -168,7 +168,7 @@ OWLS tests the dynamical effects of a variable IMF that becomes top-heavy at hig
 
 ![Summary of hydrodynamical simulations](https://www.tng-project.org/static/tng/images/figure_sim_comparison_illustristng.png)
 
-**Bolshoi**
+**Bolshoi** (AMR)
 
 The [**Bolshoi**](http://hipacc.ucsc.edu/Bolshoi/index.html) simulation ([Klypin et al. 2011](https://ui.adsabs.harvard.edu/abs/2011ApJ...740..102K/abstract)) follows the evolving distribution of a statistical ensemble of 8.6 billion particles of dark matter, each of which represents about 200 million solar masses, in a cube of 3-dimensional space about 1 billion light-years on edge. The simulation employs a version of an adaptive mesh refinement (AMR) algorithm called an adaptive refinement tree (ART), in which a cube in space with more than a predefined density of matter is recursively divided into a mesh of smaller cubes.
 
@@ -182,7 +182,7 @@ The [**Bolshoi**](http://hipacc.ucsc.edu/Bolshoi/index.html) simulation ([Klypin
 
 The [**Romulus25**](https://mtremmel.github.io/research/romulus.html) cosmological simulation using ChaNGa provides a sample of 1000s of galaxies ranging from dwarf galaxies to massive galaxies at the centres of small groups.
 
-### GADGET
+### GADGET (SPH+TreePM)
 
 GADGET (GAlaxies with Dark matter and Gas intEracT) is an open-source parallel cosmological N-body/SPH simulation code. 
 
@@ -215,7 +215,7 @@ The [FIRE](https://fire.northwestern.edu/) (Feedback In Realistic Environments) 
 
 [**Simba**](http://simba.roe.ac.uk/) is a suite of galaxy formation simulations using GIZMO for exploring the co-evolution of galaxies, black holes, and circum- and inter-galactic gas within a cosmological context.
 
-### AREPO
+### AREPO (moving mesh)
 
 Arepo is a multi-purpose gravitation and finite-volume magnetohydrodynamics (MHD) code descended from [GADGET](https://github.com/juzikong/galchemicodes/wiki#gadget).
 
@@ -252,12 +252,7 @@ Primordial metal-line coo* ling with self-shielding corrections.
 
 > A downside of this code is that it reduces the computational load by applying a probabilistic approach where the gas and star particles in the simulation can turn to each other according to a certain probability but cannot change their mass. That is, an SSP always has its IMF weighted chemical yield while massive stars and low-mass stars yield at the same time even though the stars with different mass have exceedingly different lifetime and metal yield. Other hydrodynamical models, such as GADGET, can change the mass of particles.
 
-
-### ENZO
-
-[Enzo](https://enzo-project.org/) is a community-developed adaptive mesh refinement simulation code, designed for rich, multi-physics hydrodynamic astrophysical calculations.
-
-### GASOLINE
+### GASOLINE (SPH+TreePM)
 
 [GASOLINE](https://gasoline-code.com/) is a TREESPH code for solving the equations of gravity and hydrodynamics in astrophysical problems.
 
@@ -266,7 +261,12 @@ The **NIHAO** project (Numerical Investigation of a Hundred Astrophysical Object
 The **Eris** simulation follows the assembly of a galaxy halo of mass M_vir = 7.9 × 10^11 M☉ with a total of N = 18.6 million particles (gas + dark matter + stars) within the final virial radius and a force resolution of 120 pc, running GASOLINE.
 
 
-### RAMSES
+### ENZO (AMR)
+
+[Enzo](https://enzo-project.org/) is a community-developed adaptive mesh refinement simulation code, designed for rich, multi-physics hydrodynamic astrophysical calculations.
+
+
+### RAMSES (AMR)
 
 [RAMSES](https://www.ics.uzh.ch/~teyssier/ramses/RAMSES.html) is a Fortran code developed to study large scale structure and galaxy formation. See [Teyssier (2002)](https://ui.adsabs.harvard.edu/abs/2002A%26A...385..337T/abstract).
 
