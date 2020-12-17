@@ -172,9 +172,6 @@ OWLS tests the dynamical effects of a variable IMF that becomes top-heavy at hig
 
 Klypin et al. 2011
 
-**Caterpillar**
-
-Griffen et al. 2016
 
 ### ChaNGa
 
@@ -202,6 +199,9 @@ The [**EAGLE**](http://icc.dur.ac.uk/Eagle/) (Evolution and Assembly of GaLaxies
 [Barber et al. (2018,2019)](https://ui.adsabs.harvard.edu/abs/2018MNRAS.479.5448B/abstract) apply variable IMF on top of EAGLE.
 
 The **APOSTLE** project (A Project Of Simulating The Local Environment) is a suite of hydrodynamical resimulations at various numerical resolution levels that use the subgrid physics developed for the **EAGLE** project (i.e. Gadget-3). These simulations reproduce, by construction, the main kinematics of the MW-M31 pair, and produce satellite populations whose overall number, luminosities, and kinematics are in good agreement with observations of the MW and M31 companions. The APOSTLE candidate systems thus provide an excellent testbed to confront directly many of the predictions of the ΛCDM cosmology with observations of our local Universe.
+
+The [**Caterpillar**](https://www.caterpillarproject.org/) Project ([Griffen et al. 2016](https://ui.adsabs.harvard.edu/abs/2016ApJ...818...10G/abstract)), using P-GADGET3 and GADGET4, is a large suite of dark matter only cosmological simulations of 35 Milky Way-sized galaxies. At a resolution of ∼10^4 M⊙ per particle and 50 Myr temporal resolution. 
+
 
 ### GIZMO
 
