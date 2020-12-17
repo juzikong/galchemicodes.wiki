@@ -158,11 +158,11 @@ A semi-analytic model of galaxy formation described in the works of Cora (2006),
 
 ### Overview
 
-**The algorithms:**
+* **The algorithms:**
 
 **TREE**
 
-**TREE** is a hierarchical O(N log N) force-calculation algorithm ([Barnes & Hut 1986](https://ui.adsabs.harvard.edu/abs/1986Natur.324..446B/abstract)).
+TREE is a hierarchical O(N log N) force-calculation algorithm ([Barnes & Hut 1986](https://ui.adsabs.harvard.edu/abs/1986Natur.324..446B/abstract)).
 
 
 **TREESPH**
@@ -185,9 +185,13 @@ TreePM method ([Bagla 2002](https://ui.adsabs.harvard.edu/abs/2002JApA...23..185
 
 AMR is an algorithm for solving the N-body problem, specifically for cosmological simulations. It uses a cubic grid meshed structure, with adaptive mesh refinement and multilevel relaxation where a cube in space with more than a predefined density of matter is recursively divided into a mesh of smaller cubes, suitable for parallel computing.
 
-**The codes:**
+* **The codes:**
 
-**The suite:**
+Cosmological simulation codes are developed using different approaches (algorithms), which are introduced below.
+
+* **The suite:**
+
+These are projects doing cosmological (magneto-)(chemo-)hydrodynamical simulations with different codes.
 
 ![Summary of hydrodynamical simulations](https://www.tng-project.org/static/tng/images/figure_sim_comparison_illustristng.png)
 
