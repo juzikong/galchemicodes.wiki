@@ -164,21 +164,14 @@ A semi-analytic model of galaxy formation described in the works of Cora (2006),
 
 TREE is a hierarchical O(N log N) force-calculation algorithm ([Barnes & Hut 1986](https://ui.adsabs.harvard.edu/abs/1986Natur.324..446B/abstract)).
 
+* **PM**
+[Particle-Mesh (PM)](https://en.wikipedia.org/wiki/Particle_Mesh) is a computational method for determining the forces in a system of particles by converting a system of particles into a grid of densities.
 
-* **TREESPH**
-
-TREESPH ([Hernquist & Katz 1989](https://ui.adsabs.harvard.edu/abs/1989ApJS...70..419H/abstract)) is a Unification of smoothed particle hydrodynamics (SPH) with the Hierarchical Tree Method.
-
-In the TREESPH code, hydrodynamic properties are determined using a Monte Carlo-like approach known as smoothed particle hydrodynamics (SPH). Unlike most previous implementations of SPH, gravitational forces are computed with a hierarchical tree algorithm.
-
-[Lia et al. (2002)](https://ui.adsabs.harvard.edu/abs/2002MNRAS.330..821L/abstract) presents a hydrodynamical chemical evolution code which can be applied for a single galaxy or to the Tree–SPH cosmological simulations of galaxy clusters. 
-
-> A downside of Lia et al. (2002) is that it reduces the computational load by applying a probabilistic approach where the gas and star particles in the simulation can turn to each other according to a certain probability but cannot change their mass. That is, an SSP always has its IMF weighted chemical yield while massive stars and low-mass stars yield at the same time even though the stars with different mass have exceedingly different lifetime and metal yield. Other hydrodynamical models, such as GADGET, can change the mass of particles.
 
 
 * **TreePM**
 
-TreePM method ([Bagla 2002](https://ui.adsabs.harvard.edu/abs/2002JApA...23..185B/abstract)) is a combination of **tree** code and **Particle-Mesh** code. It combines the automatic inclusion of periodic boundary conditions of PM simulations with the high resolution of tree codes. This is done by splitting the gravitational force into a short range and a long range component.
+TreePM method ([Bagla 2002](https://ui.adsabs.harvard.edu/abs/2002JApA...23..185B/abstract)) is a combination of **tree** code and PM code. It combines the automatic inclusion of periodic boundary conditions of PM simulations with the high resolution of tree codes. This is done by splitting the gravitational force into a short range and a long range component.
 
 
 * **AMR**
@@ -196,12 +189,13 @@ These are projects doing cosmological (magneto-)(chemo-)hydrodynamical simulatio
 ![Summary of hydrodynamical simulations](https://www.tng-project.org/static/tng/images/figure_sim_comparison_illustristng.png)
 
 
+### TREESPH (SPH+Tree)
 
-### ART (AMR)
+TREESPH ([Hernquist & Katz 1989](https://ui.adsabs.harvard.edu/abs/1989ApJS...70..419H/abstract)) is a Unification of SPH with the Hierarchical Tree Method.
 
-ART (adaptive refinement tree, [Kravtsov et al. 1997](https://ui.adsabs.harvard.edu/abs/1997ApJS..111...73K/abstract)) is a version of AMR.
+[Lia et al. (2002)](https://ui.adsabs.harvard.edu/abs/2002MNRAS.330..821L/abstract) presents a hydrodynamical chemical evolution code which can be applied for a single galaxy or to the Tree–SPH cosmological simulations of galaxy clusters. 
 
-The [**Bolshoi**](http://hipacc.ucsc.edu/Bolshoi/index.html) simulation ([Klypin et al. 2011](https://ui.adsabs.harvard.edu/abs/2011ApJ...740..102K/abstract)), employing **ART**, follows the evolving distribution of a statistical ensemble of 8.6 billion particles of dark matter, each of which represents about 200 million solar masses, in a cube of 3-dimensional space about 1 billion light-years on edge.
+> A downside of Lia et al. (2002) is that it reduces the computational load by applying a probabilistic approach where the gas and star particles in the simulation can turn to each other according to a certain probability but cannot change their mass. That is, an SSP always has its IMF weighted chemical yield while massive stars and low-mass stars yield at the same time even though the stars with different mass have exceedingly different lifetime and metal yield. Other hydrodynamical models, such as GADGET, can change the mass of particles.
 
 
 ### ChaNGa (SPH+Tree)
@@ -249,7 +243,7 @@ The [FIRE](https://fire.northwestern.edu/) (Feedback In Realistic Environments) 
 
 [**Simba**](http://simba.roe.ac.uk/) is a suite of galaxy formation simulations using GIZMO for exploring the co-evolution of galaxies, black holes, and circum- and inter-galactic gas within a cosmological context.
 
-### AREPO (moving mesh)
+### AREPO (SPH+TreePM/moving mesh)
 
 Arepo is a multi-purpose gravitation and finite-volume magnetohydrodynamics (MHD) code descended from [GADGET](https://github.com/juzikong/galchemicodes/wiki#gadget).
 
@@ -283,11 +277,17 @@ Primordial metal-line coo* ling with self-shielding corrections.
 
 ### GASOLINE (SPH+TreePM)
 
-[GASOLINE](https://gasoline-code.com/) is a TREESPH code for solving the equations of gravity and hydrodynamics in astrophysical problems.
+[GASOLINE](https://gasoline-code.com/) uses an identical SPH method as the ChaNGa code to solve the equations of gravity and hydrodynamics in astrophysical problems.
 
 The **NIHAO** project (Numerical Investigation of a Hundred Astrophysical Objects) is a set of 100 cosmological zoom-in hydrodynamical simulations performed using the GASOLINE code.
 
 The **Eris** simulation follows the assembly of a galaxy halo of mass M_vir = 7.9 × 10^11 M☉ with a total of N = 18.6 million particles (gas + dark matter + stars) within the final virial radius and a force resolution of 120 pc, running GASOLINE.
+
+### ART (AMR)
+
+ART (adaptive refinement tree, [Kravtsov et al. 1997](https://ui.adsabs.harvard.edu/abs/1997ApJS..111...73K/abstract)) is a version of AMR.
+
+The [**Bolshoi**](http://hipacc.ucsc.edu/Bolshoi/index.html) simulation ([Klypin et al. 2011](https://ui.adsabs.harvard.edu/abs/2011ApJ...740..102K/abstract)), employing **ART**, follows the evolving distribution of a statistical ensemble of 8.6 billion particles of dark matter, each of which represents about 200 million solar masses, in a cube of 3-dimensional space about 1 billion light-years on edge.
 
 
 ### ENZO (AMR)
