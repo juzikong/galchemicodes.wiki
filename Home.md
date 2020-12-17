@@ -251,13 +251,18 @@ Primordial metal-line coo* ling with self-shielding corrections.
 
 **Eris**
 
-**NIHAO**
-
 ### ENZO
+
+[Enzo](https://enzo-project.org/) is a community-developed adaptive mesh refinement simulation code, designed for rich, multi-physics hydrodynamic astrophysical calculations.
 
 ### GASOLINE
 
 [GASOLINE](https://gasoline-code.com/) is a TREESPH code for solving the equations of gravity and hydrodynamics in astrophysical problems.
+
+The **NIHAO** project (Numerical Investigation of a Hundred Astrophysical Objects) is a set of 100 cosmological zoom-in hydrodynamical simulations performed using the GASOLINE code.
+
+The **Eris** simulation follows the assembly of a galaxy halo of mass M_vir = 7.9 × 10^11 M☉ with a total of N = 18.6 million particles (gas + dark matter + stars) within the final virial radius and a force resolution of 120 pc, running GASOLINE.
+
 
 ### RAMSES
 
