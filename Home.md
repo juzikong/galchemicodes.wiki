@@ -167,12 +167,17 @@ TREE is a hierarchical O(N log N) force-calculation algorithm ([Barnes & Hut 198
 * **PM**
 [Particle-Mesh (PM)](https://en.wikipedia.org/wiki/Particle_Mesh) is a computational method for determining the forces in a system of particles by converting a system of particles into a grid of densities.
 
+* **SPH**
 
+[Smoothed-particle hydrodynamics (SPH)](https://en.wikipedia.org/wiki/Smoothed-particle_hydrodynamics) is a meshfree Lagrangian method for simulating the mechanics of continuum media. In SPH the resolution is put where the matter is.
 
 * **TreePM**
 
-TreePM method ([Bagla 2002](https://ui.adsabs.harvard.edu/abs/2002JApA...23..185B/abstract)) is a combination of **tree** code and PM code. It combines the automatic inclusion of periodic boundary conditions of PM simulations with the high resolution of tree codes. This is done by splitting the gravitational force into a short range and a long range component.
+TreePM method ([Bagla 2002](https://ui.adsabs.harvard.edu/abs/2002JApA...23..185B/abstract)) is a combination of TREE code and PM code. It combines the automatic inclusion of periodic boundary conditions of PM simulations with the high resolution of tree codes. This is done by splitting the gravitational force into a short-range and a long-range component.
 
+* **TreeSPH**
+
+TreeSPH ([Hernquist & Katz 1989](https://ui.adsabs.harvard.edu/abs/1989ApJS...70..419H/abstract)) is a Unification of SPH with the Hierarchical Tree Method.
 
 * **AMR**
 
@@ -189,7 +194,7 @@ These are projects doing cosmological (magneto-)(chemo-)hydrodynamical simulatio
 ![Summary of hydrodynamical simulations](https://www.tng-project.org/static/tng/images/figure_sim_comparison_illustristng.png)
 
 
-### TREESPH (SPH+Tree)
+### TREESPH (TreeSPH)
 
 TREESPH ([Hernquist & Katz 1989](https://ui.adsabs.harvard.edu/abs/1989ApJS...70..419H/abstract)) is a Unification of SPH with the Hierarchical Tree Method.
 
@@ -198,14 +203,14 @@ TREESPH ([Hernquist & Katz 1989](https://ui.adsabs.harvard.edu/abs/1989ApJS...70
 > A downside of Lia et al. (2002) is that it reduces the computational load by applying a probabilistic approach where the gas and star particles in the simulation can turn to each other according to a certain probability but cannot change their mass. That is, an SSP always has its IMF weighted chemical yield while massive stars and low-mass stars yield at the same time even though the stars with different mass have exceedingly different lifetime and metal yield. Other hydrodynamical models, such as GADGET, can change the mass of particles.
 
 
-### ChaNGa (SPH+Tree)
+### ChaNGa (TreeSPH)
 
 [**ChaNGa**](https://github.com/N-BodyShop/changa/wiki/ChaNGa) (Charm N-body GrAvity solver) is an adaptable N-body and gas dynamics code.
 
 
 The [**Romulus25**](https://mtremmel.github.io/research/romulus.html) cosmological simulation using ChaNGa provides a sample of 1000s of galaxies ranging from dwarf galaxies to massive galaxies at the centres of small groups.
 
-### GADGET (SPH+TreePM)
+### GADGET (TreePM/SPH)
 
 GADGET (GAlaxies with Dark matter and Gas intEracT) is an open-source parallel cosmological N-body/SPH simulation code. 
 
@@ -243,7 +248,7 @@ The [FIRE](https://fire.northwestern.edu/) (Feedback In Realistic Environments) 
 
 [**Simba**](http://simba.roe.ac.uk/) is a suite of galaxy formation simulations using GIZMO for exploring the co-evolution of galaxies, black holes, and circum- and inter-galactic gas within a cosmological context.
 
-### AREPO (SPH+TreePM/moving mesh)
+### AREPO (Tree-moving mesh/PM/SPH)
 
 Arepo is a multi-purpose gravitation and finite-volume magnetohydrodynamics (MHD) code descended from [GADGET](https://github.com/juzikong/galchemicodes/wiki#gadget).
 
@@ -263,8 +268,8 @@ The [**Illustris**](https://www.illustris-project.org/) and its successor [**Ill
 
 [**Auriga**](https://wwwmpa.mpa-garching.mpg.de/auriga/) simulates Milky-Way like galaxies in a cosmological context at very high resolution, modelling gravity and ideal magnetohydrodynamics as well as a comprehensive model for galaxy formation physics. The main features of our galaxy formation model are as follows:
 
-Primordial metal-line coo* ling with self-shielding corrections.
-* Gas cells with a density greater than 0.13 particles per cubic cm enter the star forming regime, in which the interstellar medium (ISM) is modelled as a two-phase medium composed of cold, dense clouds embedded inside a hot, ambient medium. The ISM is governed by an effective equation of state.
+Primordial metal-line cooling with self-shielding corrections.
+* Gas cells with a density greater than 0.13 particles per cubic cm enter the star-forming regime, in which the interstellar medium (ISM) is modelled as a two-phase medium composed of cold, dense clouds embedded inside a hot, ambient medium. The ISM is governed by an effective equation of state.
 * Star formation occurs stochastically according to a KS-law and a Chabrier initial mass function.
 * Stellar evolution, gas recycling and chemical evolution is followed through the distribution of mass and metals to surrounding gas cells at rates corresponding to Sn Ia, SN II and AGB stars. Nine elements (H, He, C, N, O, Ne, Mg, Si and Fe) are followed.
 * Stellar feedback is implemented in the form of isotropic winds, which are launched stochastically from SNII sites at a velocity that scales with the local dark matter velocity dispersion. The mass and metal content of the winds is parametrised by the mass and metal loading factors, respectively. The winds are decoupled hydrodynamically until the wind particle enters a gas cell of density lower than a pre-determined threshold density, at which moment the energy (kinetic and thermal), metals, mass and momentum of the wind particle is deposited into the gas cell.
@@ -275,7 +280,7 @@ Primordial metal-line coo* ling with self-shielding corrections.
 [Gutcke & Springel (2019)](https://ui.adsabs.harvard.edu/abs/2019MNRAS.482..118G/abstract) apply the local metallicity-dependent IMF to numerical simulations of 6 MW-analogues drawn from the **Auriga** zoom-in simulation project, assuming that the SNIa rate is independent of the IMF.
 
 
-### GASOLINE (SPH+TreePM)
+### GASOLINE (TreePM/SPH)
 
 [GASOLINE](https://gasoline-code.com/) uses an identical SPH method as the ChaNGa code to solve the equations of gravity and hydrodynamics in astrophysical problems.
 
