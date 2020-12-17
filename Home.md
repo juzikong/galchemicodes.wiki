@@ -170,7 +170,9 @@ OWLS tests the dynamical effects of a variable IMF that becomes top-heavy at hig
 
 **Bolshoi**
 
-Klypin et al. 2011
+The [**Bolshoi**](http://hipacc.ucsc.edu/Bolshoi/index.html) simulation ([Klypin et al. 2011](https://ui.adsabs.harvard.edu/abs/2011ApJ...740..102K/abstract)) follows the evolving distribution of a statistical ensemble of 8.6 billion particles of dark matter, each of which represents about 200 million solar masses, in a cube of 3-dimensional space about 1 billion light-years on edge. The simulation employs a version of an adaptive mesh refinement (AMR) algorithm called an adaptive refinement tree (ART), in which a cube in space with more than a predefined density of matter is recursively divided into a mesh of smaller cubes.
+
+([Klypin et al. 2011]())
 
 
 ### ChaNGa
