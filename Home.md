@@ -302,7 +302,7 @@ The [**Bolshoi**](http://hipacc.ucsc.edu/Bolshoi/index.html) simulation ([Klypin
 [Enzo](https://enzo-project.org/) ([Bryan et al. 2014](https://ui.adsabs.harvard.edu/abs/2014ApJS..211...19B/abstract)) is an open-source community-developed adaptive mesh refinement simulation code, designed for rich, multi-physics hydrodynamic astrophysical calculations, including magnetohydrodynamics (MHD) capabilities.
 
 
-### RAMSES (AMR)
+### RAMSES (TreeAMR)
 
 [RAMSES](https://www.ics.uzh.ch/~teyssier/ramses/RAMSES.html) is a Fortran code developed to study large scale structure and galaxy formation. See [Teyssier (2002)](https://ui.adsabs.harvard.edu/abs/2002A%26A...385..337T/abstract).
 
@@ -310,7 +310,7 @@ Phantom of Ramses ([Lüghausen et al. 2015](https://ui.adsabs.harvard.edu/abs/20
 
 The [**Horizon-AGN**](https://www.horizon-simulation.org/) simulation is cosmological hydrodynamical simulation of 100 Mpc/h comoving volume with 10243 dark matter particles with the Planck cosmology, performed with RAMSES.
 
-### FLASH
+### FLASH (TreeAMR)
 
 [FLASH](http://flash.uchicago.edu/) is an open (upon request) radiation MHD simulation code for plasma physics and astrophysics with a wide range of applications such as simulating a supernova explosion.
 
