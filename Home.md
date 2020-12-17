@@ -117,10 +117,10 @@ Arrigoni et al. (2010)
 
 > **Comment on time structure:** The rebinning of the past SFH of each galaxy in a number of steps smaller than the actual number of time-steps used in the galaxy formation model is extremely valuable in reducing computational cost and is applied in all the cosmological mixing-zone models. However, **one shall not apply this time structure for all galaxies**. For example, the star formation and chemical enrichment of the massive elliptical galaxy is more violent at an earlier time with most of its population formed in the first few Gyr of the Universe. It is known that the element yield (ratio) of massive stars depends sensitively on the stellar initial metallicity (e.g. [Yan et al. 2019](https://ui.adsabs.harvard.edu/abs/2019A%26A...629A..93Y/abstract) their figure 4 lower panel). Therefore, the high-redshift starburst galaxies certainly require a higher time resolution at the high redshift. This is an important point, especially when considering that the stellar IMF is a function of the metallicity and SFR. The time structure of the code can be improved by requiring a minimum number of metallicity bin and IMF shape bin (in addition to the 20 time bins) where stellar populations belong to different metallicity/IMF bins cannot be binned together, therefore, depending on the SFH and chemo-evolution history of each individual galaxies. Such an improvement may be intrinsically difficult (expensive) for chemical evolution codes designed for cosmological simulations because they apply the same time structure for all galaxies which allows the preparation of a look-up table that greatly reduce the computational time for the parallel simulations of many millions of galaxies.
 
-### GAlaxy Evolution and Assembly (GAEA)
-Private code. [Homepage](http://adlibitum.oats.inaf.it/delucia/GAEA/)
+### GAEA
+Private code.
 
-GAEA features:
+[GAEA](http://adlibitum.oats.inaf.it/delucia/GAEA/) (GAlaxy Evolution and Assembly) features:
 
 * coupled to the [Millennium](https://github.com/juzikong/galchemicodes/wiki#gadget) simulation;
 
@@ -168,9 +168,9 @@ OWLS tests the dynamical effects of a variable IMF that becomes top-heavy at hig
 
 ![Summary of hydrodynamical simulations](https://www.tng-project.org/static/tng/images/figure_sim_comparison_illustristng.png)
 
-### Adaptive refinement tree (ART)
+### ART
 
-Adaptive refinement tree is a version of an adaptive mesh refinement (AMR) algorithm for solving the N-body problem, specifically for cosmological simulations. It uses a cubic grid meshed structure, with adaptive mesh refinement and multilevel relaxation where a cube in space with more than a predefined density of matter is recursively divided into a mesh of smaller cubes, suitable for parallel computing.
+ART (adaptive refinement tree, [Kravtsov et al. 1997](https://ui.adsabs.harvard.edu/abs/1997ApJS..111...73K/abstract)) is a version of an adaptive mesh refinement (AMR) algorithm for solving the N-body problem, specifically for cosmological simulations. It uses a cubic grid meshed structure, with adaptive mesh refinement and multilevel relaxation where a cube in space with more than a predefined density of matter is recursively divided into a mesh of smaller cubes, suitable for parallel computing.
 
 The [**Bolshoi**](http://hipacc.ucsc.edu/Bolshoi/index.html) simulation ([Klypin et al. 2011](https://ui.adsabs.harvard.edu/abs/2011ApJ...740..102K/abstract)), employing **ART**, follows the evolving distribution of a statistical ensemble of 8.6 billion particles of dark matter, each of which represents about 200 million solar masses, in a cube of 3-dimensional space about 1 billion light-years on edge.
 
