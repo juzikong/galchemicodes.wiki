@@ -287,10 +287,6 @@ The [**Horizon-AGN**](https://www.horizon-simulation.org/) simulation is cosmolo
 
 ### FLASH
 
-[FLASH](http://flash.uchicago.edu/) is an open (upon request) radiation MHD simulation code for plasma physics and astrophysics.
+[FLASH](http://flash.uchicago.edu/) is an open (upon request) radiation MHD simulation code for plasma physics and astrophysics with a wide range of applications such as simulating a supernova explosion.
 
-[Ploeckinger et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.437.3980P/abstract) studies the effect of variable IMF (upper-mass limit) with FLASH.
-
-### Others
-
-[Saleh 2006](https://ui.adsabs.harvard.edu/abs/2006JPhG...32..681S/abstract)
+[Ploeckinger et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.437.3980P/abstract) studies the effect of variable IMF (upper-mass limit) on the chemo-dynamical evolution of tidal dwarf galaxies with **FLASH**.
