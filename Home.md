@@ -196,6 +196,8 @@ The [**Millennium**](https://wwwmpa.mpa-garching.mpg.de/millennium/) ([Lemson & 
 
 [GAEA](https://github.com/juzikong/galchemicodes/wiki#galaxy-evolution-and-assembly-gaea) apply galaxy simulation on top of the Millennium simulation.
 
+**LasDamas** is a project to simulate dark matter and its effect on the distribution of matter in the universe using **GADGET-2**. 
+
 The [**EAGLE**](http://icc.dur.ac.uk/Eagle/) (Evolution and Assembly of GaLaxies and their Environments) simulation ([Schaye et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446..521S/abstract)), one of the largest cosmological hydrodynamical simulations ever, using nearly 7 billion particles to model the physics, was performed with a heavily modified version of the public GADGET-2 simulation code.
 
 [Barber et al. (2018,2019)](https://ui.adsabs.harvard.edu/abs/2018MNRAS.479.5448B/abstract) apply variable IMF on top of EAGLE.
@@ -263,7 +265,7 @@ The **Eris** simulation follows the assembly of a galaxy halo of mass M_vir = 7.
 
 ### ENZO (AMR)
 
-[Enzo](https://enzo-project.org/) is a community-developed adaptive mesh refinement simulation code, designed for rich, multi-physics hydrodynamic astrophysical calculations.
+[Enzo](https://enzo-project.org/) ([Bryan et al. 2014](https://ui.adsabs.harvard.edu/abs/2014ApJS..211...19B/abstract)) is an open-source community-developed adaptive mesh refinement simulation code, designed for rich, multi-physics hydrodynamic astrophysical calculations, including magnetohydrodynamics (MHD) capabilities.
 
 
 ### RAMSES (AMR)
