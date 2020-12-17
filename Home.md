@@ -190,7 +190,7 @@ Cosmological simulation codes are developed using different approaches (algorith
 
 **The suite:**
 
-These are projects doing cosmological (magneto-)(chemo-)hydrodynamical simulations with different codes.
+For example, [these projects](http://www.virgo.dur.ac.uk/Page_Projects/Projects/index.html) do cosmological (magneto-)(chemo-)hydrodynamical simulations with different codes.
 
 ![Summary of hydrodynamical simulations](https://www.tng-project.org/static/tng/images/figure_sim_comparison_illustristng.png)
 
