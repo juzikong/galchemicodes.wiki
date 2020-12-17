@@ -166,7 +166,7 @@ TREE is a hierarchical O(N log N) force-calculation algorithm ([Barnes & Hut 198
 
 * **PM**
 
-[Particle-Mesh (PM)](https://en.wikipedia.org/wiki/Particle_Mesh) is a computational method for determining the forces in a system of particles by converting a system of particles into a grid of densities.
+[Particle-Mesh (PM)](https://en.wikipedia.org/wiki/Particle_Mesh) is a computational method for determining the forces in a system of particles by converting a system of particles into a grid of densities. Here, PM implies that the mesh is fixed.
 
 * **SPH**
 
@@ -193,6 +193,34 @@ Cosmological simulation codes are developed using different approaches (algorith
 These are projects doing cosmological (magneto-)(chemo-)hydrodynamical simulations with different codes.
 
 ![Summary of hydrodynamical simulations](https://www.tng-project.org/static/tng/images/figure_sim_comparison_illustristng.png)
+
+
+### ART (AMR)
+
+ART (adaptive refinement tree, [Kravtsov et al. 1997](https://ui.adsabs.harvard.edu/abs/1997ApJS..111...73K/abstract)) is a version of AMR.
+
+The [**Bolshoi**](http://hipacc.ucsc.edu/Bolshoi/index.html) simulation ([Klypin et al. 2011](https://ui.adsabs.harvard.edu/abs/2011ApJ...740..102K/abstract)), employing **ART**, follows the evolving distribution of a statistical ensemble of 8.6 billion particles of dark matter, each of which represents about 200 million solar masses, in a cube of 3-dimensional space about 1 billion light-years on edge.
+
+
+### ENZO (AMR)
+
+[Enzo](https://enzo-project.org/) ([Bryan et al. 2014](https://ui.adsabs.harvard.edu/abs/2014ApJS..211...19B/abstract)) is an open-source community-developed adaptive mesh refinement simulation code, designed for rich, multi-physics hydrodynamic astrophysical calculations, including magnetohydrodynamics (MHD) capabilities.
+
+
+### RAMSES (TreeAMR)
+
+[RAMSES](https://www.ics.uzh.ch/~teyssier/ramses/RAMSES.html) is a Fortran code developed to study large scale structure and galaxy formation. See [Teyssier (2002)](https://ui.adsabs.harvard.edu/abs/2002A%26A...385..337T/abstract).
+
+Phantom of Ramses ([Lüghausen et al. 2015](https://ui.adsabs.harvard.edu/abs/2015CaJPh..93..232L/abstract)) assuming Milgromian dynamics is developed based on [RAMSES 1.0](http://irfu.cea.fr/Phocea/Vie_des_labos/Ast/ast_sstechnique.php?id_ast=904).
+
+The [**Horizon-AGN**](https://www.horizon-simulation.org/) simulation is cosmological hydrodynamical simulation of 100 Mpc/h comoving volume with 10243 dark matter particles with the Planck cosmology, performed with RAMSES.
+
+### FLASH (TreeAMR)
+
+[FLASH](http://flash.uchicago.edu/) is an open (upon request) radiation MHD simulation code for plasma physics and astrophysics with a wide range of applications such as simulating a supernova explosion.
+
+[Ploeckinger et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.437.3980P/abstract) studies the effect of variable IMF (upper-mass limit) on the chemo-dynamical evolution of tidal dwarf galaxies with **FLASH**.
+
 
 
 ### TREESPH (TreeSPH)
@@ -289,29 +317,3 @@ Primordial metal-line cooling with self-shielding corrections.
 
 [Gutcke & Springel (2019)](https://ui.adsabs.harvard.edu/abs/2019MNRAS.482..118G/abstract) apply the local metallicity-dependent IMF to numerical simulations of 6 MW-analogues drawn from the **Auriga** zoom-in simulation project, assuming that the SNIa rate is independent of the IMF.
 
-
-### ART (AMR)
-
-ART (adaptive refinement tree, [Kravtsov et al. 1997](https://ui.adsabs.harvard.edu/abs/1997ApJS..111...73K/abstract)) is a version of AMR.
-
-The [**Bolshoi**](http://hipacc.ucsc.edu/Bolshoi/index.html) simulation ([Klypin et al. 2011](https://ui.adsabs.harvard.edu/abs/2011ApJ...740..102K/abstract)), employing **ART**, follows the evolving distribution of a statistical ensemble of 8.6 billion particles of dark matter, each of which represents about 200 million solar masses, in a cube of 3-dimensional space about 1 billion light-years on edge.
-
-
-### ENZO (AMR)
-
-[Enzo](https://enzo-project.org/) ([Bryan et al. 2014](https://ui.adsabs.harvard.edu/abs/2014ApJS..211...19B/abstract)) is an open-source community-developed adaptive mesh refinement simulation code, designed for rich, multi-physics hydrodynamic astrophysical calculations, including magnetohydrodynamics (MHD) capabilities.
-
-
-### RAMSES (TreeAMR)
-
-[RAMSES](https://www.ics.uzh.ch/~teyssier/ramses/RAMSES.html) is a Fortran code developed to study large scale structure and galaxy formation. See [Teyssier (2002)](https://ui.adsabs.harvard.edu/abs/2002A%26A...385..337T/abstract).
-
-Phantom of Ramses ([Lüghausen et al. 2015](https://ui.adsabs.harvard.edu/abs/2015CaJPh..93..232L/abstract)) assuming Milgromian dynamics is developed based on [RAMSES 1.0](http://irfu.cea.fr/Phocea/Vie_des_labos/Ast/ast_sstechnique.php?id_ast=904).
-
-The [**Horizon-AGN**](https://www.horizon-simulation.org/) simulation is cosmological hydrodynamical simulation of 100 Mpc/h comoving volume with 10243 dark matter particles with the Planck cosmology, performed with RAMSES.
-
-### FLASH (TreeAMR)
-
-[FLASH](http://flash.uchicago.edu/) is an open (upon request) radiation MHD simulation code for plasma physics and astrophysics with a wide range of applications such as simulating a supernova explosion.
-
-[Ploeckinger et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.437.3980P/abstract) studies the effect of variable IMF (upper-mass limit) on the chemo-dynamical evolution of tidal dwarf galaxies with **FLASH**.
