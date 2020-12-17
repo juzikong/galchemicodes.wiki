@@ -167,7 +167,7 @@ TREE is a hierarchical O(N log N) force-calculation algorithm ([Barnes & Hut 198
 
 **TREESPH**
 
-TREESPH is a Unification of SPH with the Hierarchical Tree Method ([Hernquist & Katz 1989](https://ui.adsabs.harvard.edu/abs/1989ApJS...70..419H/abstract)).
+TREESPH ([Hernquist & Katz 1989](https://ui.adsabs.harvard.edu/abs/1989ApJS...70..419H/abstract)) is a Unification of smoothed particle hydrodynamics (SPH) with the Hierarchical Tree Method.
 
 In the TREESPH code, hydrodynamic properties are determined using a Monte Carlo-like approach known as smoothed particle hydrodynamics (SPH). Unlike most previous implementations of SPH, gravitational forces are computed with a hierarchical tree algorithm.
 
