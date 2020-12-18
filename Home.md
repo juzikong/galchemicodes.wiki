@@ -168,21 +168,21 @@ TREE is a hierarchical O(N log N) force-calculation algorithm ([Barnes & Hut 198
 
 [Particle-Mesh (PM)](https://en.wikipedia.org/wiki/Particle_Mesh) is a computational method for determining the forces in a system of particles by converting a system of particles into a grid of densities. Here, PM implies that the mesh is fixed.
 
-* **SPH**
+* **AMR**
 
-[Smoothed-particle hydrodynamics (SPH)](https://en.wikipedia.org/wiki/Smoothed-particle_hydrodynamics) is a meshfree Lagrangian method for simulating the mechanics of continuum media. In SPH the resolution is put where the matter is.
+[Adaptive mesh refinement (AMR)](https://en.wikipedia.org/wiki/Adaptive_mesh_refinement) is an algorithm for solving the N-body problem, specifically for cosmological simulations. It uses a cubic grid meshed structure, with adaptive mesh refinement and multilevel relaxation where a cube in space with more than a predefined density of matter is recursively divided into a mesh of smaller cubes, suitable for parallel computing.
 
 * **TreePM**
 
 TreePM method ([Bagla 2002](https://ui.adsabs.harvard.edu/abs/2002JApA...23..185B/abstract)) is a combination of TREE code and PM code. It combines the automatic inclusion of periodic boundary conditions of PM simulations with the high resolution of tree codes. This is done by splitting the gravitational force into a short-range and a long-range component.
 
+* **SPH**
+
+[Smoothed-particle hydrodynamics (SPH)](https://en.wikipedia.org/wiki/Smoothed-particle_hydrodynamics) is a meshfree Lagrangian method for simulating the mechanics of continuum media. In SPH the resolution is put where the matter is.
+
 * **TreeSPH**
 
 TreeSPH ([Hernquist & Katz 1989](https://ui.adsabs.harvard.edu/abs/1989ApJS...70..419H/abstract)) is a Unification of SPH with the Hierarchical Tree Method.
-
-* **AMR**
-
-[Adaptive mesh refinement (AMR)](https://en.wikipedia.org/wiki/Adaptive_mesh_refinement) is an algorithm for solving the N-body problem, specifically for cosmological simulations. It uses a cubic grid meshed structure, with adaptive mesh refinement and multilevel relaxation where a cube in space with more than a predefined density of matter is recursively divided into a mesh of smaller cubes, suitable for parallel computing.
 
 **The codes:**
 
