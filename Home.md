@@ -158,7 +158,7 @@ A semi-analytic model of galaxy formation described in the works of Cora (2006),
 
 ### Overview
 
-**The algorithms:**
+**_Algorithm_:**
 
 * **TREE**
 
@@ -184,13 +184,13 @@ TreePM method ([Bagla 2002](https://ui.adsabs.harvard.edu/abs/2002JApA...23..185
 
 TreeSPH ([Hernquist & Katz 1989](https://ui.adsabs.harvard.edu/abs/1989ApJS...70..419H/abstract)) is a Unification of SPH with the Hierarchical Tree Method.
 
-**The codes:**
+**_Code_:**
 
-Cosmological simulation codes are developed using different approaches (algorithms), which are introduced below.
+Cosmological simulation codes are developed using different approaches (_algorithms_), which are introduced below.
 
-**The suite:**
+**_Suite_:**
 
-For example, [these projects](http://www.virgo.dur.ac.uk/Page_Projects/Projects/index.html) do cosmological (magneto-)(chemo-)hydrodynamical simulations with different codes. The figure below is given by the [IllustrisTNG](https://www.tng-project.org/about/) project.
+For example, [these projects](http://www.virgo.dur.ac.uk/Page_Projects/Projects/index.html) do cosmological (magneto-)(chemo-)hydrodynamical simulations with different _codes_. The figure below is a summary given by the [IllustrisTNG](https://www.tng-project.org/about/) project.
 
 ![Summary of hydrodynamical simulations](https://www.tng-project.org/static/tng/images/figure_sim_comparison_illustristng.png)
 
@@ -199,7 +199,7 @@ For example, [these projects](http://www.virgo.dur.ac.uk/Page_Projects/Projects/
 
 ART (adaptive refinement tree, [Kravtsov et al. 1997](https://ui.adsabs.harvard.edu/abs/1997ApJS..111...73K/abstract)) is a version of AMR.
 
-The [**Bolshoi**](http://hipacc.ucsc.edu/Bolshoi/index.html) simulation ([Klypin et al. 2011](https://ui.adsabs.harvard.edu/abs/2011ApJ...740..102K/abstract)), employing **ART**, follows the evolving distribution of a statistical ensemble of 8.6 billion particles of dark matter, each of which represents about 200 million solar masses, in a cube of 3-dimensional space about 1 billion light-years on edge.
+The [**Bolshoi**](http://hipacc.ucsc.edu/Bolshoi/index.html) simulation _suite_ ([Klypin et al. 2011](https://ui.adsabs.harvard.edu/abs/2011ApJ...740..102K/abstract)), employing **ART**, follows the evolving distribution of a statistical ensemble of 8.6 billion particles of dark matter, each of which represents about 200 million solar masses, in a cube of 3-dimensional space about 1 billion light-years on edge.
 
 
 ### ENZO (AMR)
@@ -213,7 +213,7 @@ The [**Bolshoi**](http://hipacc.ucsc.edu/Bolshoi/index.html) simulation ([Klypin
 
 Phantom of Ramses ([Lüghausen et al. 2015](https://ui.adsabs.harvard.edu/abs/2015CaJPh..93..232L/abstract)) assuming Milgromian dynamics is developed based on [RAMSES 1.0](http://irfu.cea.fr/Phocea/Vie_des_labos/Ast/ast_sstechnique.php?id_ast=904).
 
-The [**Horizon-AGN**](https://www.horizon-simulation.org/) simulation is cosmological hydrodynamical simulation of 100 Mpc/h comoving volume with 10243 dark matter particles with the Planck cosmology, performed with RAMSES.
+The [**Horizon-AGN**](https://www.horizon-simulation.org/) simulation _suite_ is cosmological hydrodynamical simulation of 100 Mpc/h comoving volume with 10243 dark matter particles with the Planck cosmology, performed with RAMSES.
 
 ### FLASH (TreeAMR)
 
@@ -236,16 +236,15 @@ TREESPH ([Hernquist & Katz 1989](https://ui.adsabs.harvard.edu/abs/1989ApJS...70
 
 [**ChaNGa**](https://github.com/N-BodyShop/changa/wiki/ChaNGa) (Charm N-body GrAvity solver, [Menon et al. 2015](https://ui.adsabs.harvard.edu/abs/2015ComAC...2....1M/abstract)) is an adaptable N-body and gas dynamics code.
 
-
-The [**Romulus25**](https://mtremmel.github.io/research/romulus.html) cosmological simulation using ChaNGa provides a sample of 1000s of galaxies ranging from dwarf galaxies to massive galaxies at the centres of small groups.
+The [**Romulus25**](https://mtremmel.github.io/research/romulus.html) cosmological simulation _suite_ using ChaNGa provides a sample of 1000s of galaxies ranging from dwarf galaxies to massive galaxies at the centres of small groups.
 
 ### GASOLINE (TreePM/SPH)
 
 [GASOLINE](https://gasoline-code.com/) uses an identical SPH method as the ChaNGa code to solve the equations of gravity and hydrodynamics in astrophysical problems.
 
-The **NIHAO** project (Numerical Investigation of a Hundred Astrophysical Objects) is a set of 100 cosmological zoom-in hydrodynamical simulations performed using the GASOLINE code.
+The **NIHAO** project (Numerical Investigation of a Hundred Astrophysical Objects) is a set of 100 cosmological zoom-in hydrodynamical simulation _suites_ performed using the GASOLINE code.
 
-The **Eris** simulation follows the assembly of a galaxy halo of mass M_vir = 7.9 × 10^11 M☉ with a total of N = 18.6 million particles (gas + dark matter + stars) within the final virial radius and a force resolution of 120 pc, running GASOLINE.
+The **Eris** simulation _suite_ follows the assembly of a galaxy halo of mass M_vir = 7.9 × 10^11 M☉ with a total of N = 18.6 million particles (gas + dark matter + stars) within the final virial radius and a force resolution of 120 pc, running GASOLINE.
 
 
 ### GADGET (TreePM/SPH)
@@ -258,7 +257,7 @@ Main reference for [GADGET-4](https://wwwmpa.mpa-garching.mpg.de/gadget4/): [Spr
 
 The code's origin as a tool for studying galaxy collisions, meant for simulations of cosmic structure formation and calculations relevant for galaxy evolution and galactic dynamics. It can be used for studies of isolated systems, or for simulations that include the cosmological expansion of space, both with or without periodic boundary conditions. In all these types of simulations, GADGET follows the evolution of a self-gravitating collisionless N-body system and allows gas dynamics (hydrodynamics) to be optionally included. The code is adaptive both in space and in time, and its Lagrangian character makes it particularly suitable for simulations of cosmic structure formation. Several post-processing options such as group and substructure finding, or power spectrum estimation are built-in and can be carried out on the fly or applied to existing snapshots. Through a built-in cosmological initial conditions generator, it is also particularly easy to carry out cosmological simulations. In addition, merger trees can be determined directly by the code.
 
-The [**Millennium**](https://wwwmpa.mpa-garching.mpg.de/millennium/) ([Lemson & Virgo 2006](https://ui.adsabs.harvard.edu/abs/2006astro.ph..8019L/abstract)) and [**Millennium II**](https://wwwmpa.mpa-garching.mpg.de/galform/millennium-II/) ([Boylan-Kolchin et al. 2009](https://ui.adsabs.harvard.edu/abs/2009MNRAS.398.1150B/abstract)) simulations use a specially adapted version of the publicly available code GADGET.
+The [**Millennium**](https://wwwmpa.mpa-garching.mpg.de/millennium/) ([Lemson & Virgo 2006](https://ui.adsabs.harvard.edu/abs/2006astro.ph..8019L/abstract)) and [**Millennium II**](https://wwwmpa.mpa-garching.mpg.de/galform/millennium-II/) ([Boylan-Kolchin et al. 2009](https://ui.adsabs.harvard.edu/abs/2009MNRAS.398.1150B/abstract)) simulation _suites_ use a specially adapted version of the publicly available code GADGET.
 
 the [OWLS](http://www.virgo.dur.ac.uk/2010/02/12/OWLS/) (OverWhelmingly Large Simulations) project ([Schaye et al. (2010)](https://ui.adsabs.harvard.edu/abs/2010MNRAS.402.1536S/abstract)) tests the dynamical effects of a variable IMF that becomes top-heavy at high pressures. [Wiersma et al. (2009)](https://ui.adsabs.harvard.edu/abs/2009MNRAS.399..574W/abstract) implement a chemo-dynamics on **OWLS** but the chemical enrichment implementation considers the invariant Chabrier IMF.
 
@@ -266,14 +265,14 @@ the [OWLS](http://www.virgo.dur.ac.uk/2010/02/12/OWLS/) (OverWhelmingly Large Si
 
 **LasDamas** is a project to simulate dark matter and its effect on the distribution of matter in the universe using **GADGET-2**. 
 
-The [**EAGLE**](http://icc.dur.ac.uk/Eagle/) (Evolution and Assembly of GaLaxies and their Environments) simulation ([Schaye et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446..521S/abstract)), one of the largest cosmological hydrodynamical simulations ever, using nearly 7 billion particles to model the physics, was performed with a heavily modified version of the public GADGET-2 simulation code.
+The [**EAGLE**](http://icc.dur.ac.uk/Eagle/) (Evolution and Assembly of GaLaxies and their Environments) simulation _suite_ ([Schaye et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446..521S/abstract)), one of the largest cosmological hydrodynamical simulations ever, using nearly 7 billion particles to model the physics, was performed with a heavily modified version of the public GADGET-2 simulation code.
 
 [Barber et al. (2018,2019)](https://ui.adsabs.harvard.edu/abs/2018MNRAS.479.5448B/abstract) apply variable IMF on top of EAGLE.
 
 
-The **APOSTLE** project (A Project Of Simulating The Local Environment) is a suite of hydrodynamical resimulations at various numerical resolution levels that use the subgrid physics developed for the **EAGLE** project (i.e. Gadget-3). These simulations reproduce, by construction, the main kinematics of the MW-M31 pair, and produce satellite populations whose overall number, luminosities, and kinematics are in good agreement with observations of the MW and M31 companions. The APOSTLE candidate systems thus provide an excellent testbed to confront directly many of the predictions of the ΛCDM cosmology with observations of our local Universe.
+The **APOSTLE** project (A Project Of Simulating The Local Environment) is a _suite_ of hydrodynamical resimulations at various numerical resolution levels that use the subgrid physics developed for the **EAGLE** project (i.e. Gadget-3). These simulations reproduce, by construction, the main kinematics of the MW-M31 pair, and produce satellite populations whose overall number, luminosities, and kinematics are in good agreement with observations of the MW and M31 companions. The APOSTLE candidate systems thus provide an excellent testbed to confront directly many of the predictions of the ΛCDM cosmology with observations of our local Universe.
 
-The [**Caterpillar**](https://www.caterpillarproject.org/) Project ([Griffen et al. 2016](https://ui.adsabs.harvard.edu/abs/2016ApJ...818...10G/abstract)), using P-GADGET3 and GADGET4, is a large suite of dark matter only cosmological simulations of 35 Milky Way-sized galaxies. At a resolution of ∼10^4 M⊙ per particle and 50 Myr temporal resolution. 
+The [**Caterpillar**](https://www.caterpillarproject.org/) Project ([Griffen et al. 2016](https://ui.adsabs.harvard.edu/abs/2016ApJ...818...10G/abstract)), using P-GADGET3 and GADGET4, is a large _suite_ of dark matter only cosmological simulations of 35 Milky Way-sized galaxies. At a resolution of ∼10^4 M⊙ per particle and 50 Myr temporal resolution. 
 
 
 ### GIZMO (any mesh/SPH)
@@ -282,9 +281,9 @@ The [**Caterpillar**](https://www.caterpillarproject.org/) Project ([Griffen et 
 
 The gravity solver of GIZMO is a heavily modified version of the GADGET-3 including improvements in the artificial viscosity, entropy diffusion, adaptive time-stepping, smoothing kernel, and gravitational softening algorithm.
 
-The [FIRE](https://fire.northwestern.edu/) (Feedback In Realistic Environments) cosmological simulations of galaxy formation directly resolve the interstellar medium of individual galaxies while capturing their cosmological environment, implementing sub-resolution processes with explicit small-scale models, thus reducing the reliance on adjustable model parameters. FIRE addresses the regulation of galaxy growth by “feedback”, the properties of galactic inflows and outflows, the morphological transformation of galaxies, the quenching of star formation in massive galaxies and the need for active galactic nucleus feedback, the escape fraction of ionizing photons from galaxies, and the effects of stellar feedback on dark matter halos. Chemical evolution under FIRE is described in [Escala et al. (2018)](https://ui.adsabs.harvard.edu/abs/2018MNRAS.474.2194E/abstract)
+The [FIRE](https://fire.northwestern.edu/) (Feedback In Realistic Environments) cosmological simulation _suites_ of galaxy formation directly resolve the interstellar medium of individual galaxies while capturing their cosmological environment, implementing sub-resolution processes with explicit small-scale models, thus reducing the reliance on adjustable model parameters. FIRE addresses the regulation of galaxy growth by “feedback”, the properties of galactic inflows and outflows, the morphological transformation of galaxies, the quenching of star formation in massive galaxies and the need for active galactic nucleus feedback, the escape fraction of ionizing photons from galaxies, and the effects of stellar feedback on dark matter halos. Chemical evolution under FIRE is described in [Escala et al. (2018)](https://ui.adsabs.harvard.edu/abs/2018MNRAS.474.2194E/abstract)
 
-[**Simba**](http://simba.roe.ac.uk/) is a suite of galaxy formation simulations using GIZMO for exploring the co-evolution of galaxies, black holes, and circum- and inter-galactic gas within a cosmological context.
+[**Simba**](http://simba.roe.ac.uk/) is a _suite_ of galaxy formation simulations using GIZMO for exploring the co-evolution of galaxies, black holes, and circum- and inter-galactic gas within a cosmological context.
 
 ### AREPO (Tree-moving mesh/PM/SPH)
 
@@ -294,7 +293,7 @@ Arepo is a multi-purpose gravitation and finite-volume magnetohydrodynamics (MHD
 
 AREPO is a massively parallel gravity and magnetohydrodynamics code designed for problems of large dynamic range. It employs a finite-volume approach to discretize the equations of hydrodynamics on a moving Voronoi mesh and a tree-particle-mesh method for gravitational interactions. Arepo is originally optimized for cosmological simulations of structure formation but has also been used in many other applications in astrophysics.
 
-The [**Illustris**](https://www.illustris-project.org/) and its successor [**IllustrisTNG**](https://www.tng-project.org/) is a large cosmological simulation of galaxy formation calculating the coupled dynamics of DM and gas with the AREPO code [(Vogelsberger et al. 2014)](). On top of the numerical AREPO framework, the IllustrisTNG galaxy formation model includes the key physical processes needed to study the formation and evolution of galaxies, using individual particle time-stepping:
+The [**Illustris**](https://www.illustris-project.org/) and its successor [**IllustrisTNG**](https://www.tng-project.org/) is a large cosmological simulation of galaxy formation calculating the coupled dynamics of DM and gas (a _suite_) with the AREPO code [(Vogelsberger et al. 2014)](). On top of the numerical AREPO framework, the IllustrisTNG galaxy formation model includes the key physical processes needed to study the formation and evolution of galaxies, using individual particle time-stepping:
 
 * Microphysical gas radiative mechanisms, including primordial and metal-line cooling and heating with an evolving background radiation field.
 * Star formation in the dense interstellar medium.
@@ -304,7 +303,7 @@ The [**Illustris**](https://www.illustris-project.org/) and its successor [**Ill
 * Multi-mode blackhole feedback operating in a thermal 'quasar' mode at high accretion states, and a kinetic 'wind' mode at low accretion states.
 * The amplification of cosmic magnetic fields from a minute primordial seed field at early times.
 
-[**Auriga**](https://wwwmpa.mpa-garching.mpg.de/auriga/) simulates Milky-Way like galaxies in a cosmological context at very high resolution, modelling gravity and ideal magnetohydrodynamics as well as a comprehensive model for galaxy formation physics. The main features of our galaxy formation model are as follows:
+The [**Auriga**](https://wwwmpa.mpa-garching.mpg.de/auriga/) _suite_ simulates Milky-Way like galaxies in a cosmological context at very high resolution, modelling gravity and ideal magnetohydrodynamics as well as a comprehensive model for galaxy formation physics. The main features of our galaxy formation model are as follows:
 
 Primordial metal-line cooling with self-shielding corrections.
 * Gas cells with a density greater than 0.13 particles per cubic cm enter the star-forming regime, in which the interstellar medium (ISM) is modelled as a two-phase medium composed of cold, dense clouds embedded inside a hot, ambient medium. The ISM is governed by an effective equation of state.
