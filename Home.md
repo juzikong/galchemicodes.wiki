@@ -186,7 +186,7 @@ TreeSPH ([Hernquist & Katz 1989](https://ui.adsabs.harvard.edu/abs/1989ApJS...70
 
 **_Code_:**
 
-Cosmological simulation codes are developed using different approaches (_algorithms_), which are introduced below.
+Cosmological simulation codes are developed using different approaches (_algorithms_). Some of the well-known _codes_ are introduced below with their main _algorithms_ attached in parentheses.
 
 **_Suite_:**
 
