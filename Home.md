@@ -195,6 +195,10 @@ For example, [these projects](http://www.virgo.dur.ac.uk/Page_Projects/Projects/
 ![Summary of hydrodynamical simulations](https://www.tng-project.org/static/tng/images/figure_sim_comparison_illustristng.png)
 
 
+**_Implementation_:**
+
+The chemical evolution can be calculated together with the dynamical evolution or, in most cases, separately as post-processing of a dynamical evolution _suite_ with a different set of timesteps when the hydrodynamics and star formation history are assumed to be independent of the metal abundance. Different _implementation_ on the same _suite_ can give different results.
+
 ### ART (AMR)
 
 ART (adaptive refinement tree, [Kravtsov et al. 1997](https://ui.adsabs.harvard.edu/abs/1997ApJS..111...73K/abstract)) is a version of AMR.
