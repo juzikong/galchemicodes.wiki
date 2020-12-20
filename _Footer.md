@@ -1,0 +1,1 @@
+Please leave a comment via the [Discussions panel](https://github.com/juzikong/galchemicodes/discussions) or beijingjuzikong@gmail.com.
