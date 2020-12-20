@@ -197,7 +197,11 @@ For example, [these projects](http://www.virgo.dur.ac.uk/Page_Projects/Projects/
 
 **_Chemical implementation_:**
 
-The chemical evolution can be calculated together with the dynamical evolution or, in most cases, separately as post-processing of a dynamical evolution _suite_ with a different set of timesteps when the hydrodynamics, cooling and heating, star formation and feedbacks are assumed to be independent of the chemical evolution. Different _implementation_ on the same _suite_ can give different results.
+The chemical evolution is calculated together with the dynamical evolution of the baryonic components (gas and stars), involving metal-dependent gas cooling rates.
+
+The chemical evolution can be decoupled from the dynamical evolution of the dark matter halo and cosmology as post-processing (_implementation_) of a _suite_ with a different set of timesteps since the halo merger tree is independent of the chemical evolution. Different _implementation_ on the same _suite_ can give different results depending on the assumed baryonic-law.
+
+
 
 ### ART (AMR)
 
