@@ -144,8 +144,6 @@ Private code.
 
 > The mass of GADGET gas-particles can change by star formation and feedback but artificially avoid being too small.
 
-### GADGET
-
 [Cora (2006)](https://ui.adsabs.harvard.edu/abs/2006MNRAS.368.1540C/abstract) implements a semi-analytic model of galaxy formation to [GADGET-2](https://github.com/juzikong/galchemicodes/wiki#gadget) accounting for metallicity dependent gas cooling. The variations of yields with stellar metallicities are neglected.
 
 [Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract) modify the Cora (2006) model considering variable IMF. 
