@@ -6,7 +6,7 @@ The galaxy chemical evolution models consider different amount/choices of physic
 
 The main differentiations are:
 
-**Mixing-zone semi-analytic model (SAM) v.s. Hydrodynamical model**
+**Mixing-zone v.s. Hydrodynamical model**
 
 * _Mixing-zone model_ assume the gas in each zone is well/stochastically-mixed. It can be coupled to cosmological N-body simulations.
 
@@ -16,9 +16,9 @@ The main differentiations are:
 
 > The mixing-zone model has the advantage of a far smaller computational cost, allowing an easier exploration of the variation of free parameters in the model.
 
-> The difference between mixing-zone and hydrodynamical models is whether the mass-particle/well-mixed zone (for star or gas) has an evolvable 3D coordinate. Analytical relation, interpolation, and look-up table need to be applied in all the models. Thus, all model is semi-analytical.
+> The "semi-analytic model" or SAM is often referred to in publications. We note that analytical relations and look-up tables are involved, to a certain extent, in both mixing-zone and hydrodynamical models. The difference between mixing-zone and hydrodynamical models is whether the mass-particle/well-mixed zone (for star or gas) has an evolvable 3D coordinate.
 
-> The more "realistic" model considering more physic processes is not necessarily realistic if the processes are not effectively constrained by independent observation but acting as a free parameter in the model. Not all the free parameters have a significant effect on the chemical evolution results. On the other hand, many observation degenerates under low resolution (see [Côté et al. (2017) The Impact of Modeling Assumptions in Galactic Chemical Evolution Models](https://iopscience.iop.org/article/10.3847/1538-4357/835/2/128) as an example). It is important to compare the number of free parameters with the number of observational constrain.
+> The more "realistic" model (e.g. the intermediate approaches mentioned above), considering more physic processes, is not necessarily more realistic if the processes are not effectively constrained by independent observation but acting as a free parameter. It is important to compare the number of free parameters with the number of observational constrain. Keep in mind that although not all the free parameters have a significant effect on the chemical evolution results, many seemingly independent measurements degenerate under a low resolution (see [Côté et al. (2017) The Impact of Modeling Assumptions in Galactic Chemical Evolution Models](https://iopscience.iop.org/article/10.3847/1538-4357/835/2/128) as an example).
 
 **Galactic simulation v.s. Cosmological simulation**
 
