@@ -4,9 +4,9 @@
 
 ## Overview
 
-The galaxy chemical evolution models consider different amount/choices of physics and can be classified according to these. 
+The galaxy chemical evolution models consider different amount/choices of physics 
 
-The main differentiations are:
+Here we classify the models on two major differentiations: Mixing-zone v.s. Hydrodynamical model and Galactic simulation v.s. Cosmological simulation.
 
 **Mixing-zone v.s. Hydrodynamical model**
 
