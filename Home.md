@@ -160,13 +160,13 @@ Open-source, SAM of galaxy formation. It applies IRA for the chemical evolution 
 
 ### Others
 
-[Tescari et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.438.3490T/abstract): ANGUS (AustraliaN GADGET-3 early Universe Simulations)
+[Tescari et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.438.3490T/abstract): ANGUS (AustraliaN **GADGET**-3 early Universe Simulations)
 
 [Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract): combines [GADGET-2](https://github.com/juzikong/galchemicodes/wiki#gadget) with a SAM of galaxy formation and evolution adopting variable IMF.
 
 [Okamoto et al. 2017](https://ui.adsabs.harvard.edu/abs/2017MNRAS.464.4866O/abstract): applies [GADGET-3](https://github.com/juzikong/galchemicodes/wiki#gadget) to study the abundance scaling relation of galaxies.
 
-> The mass of GADGET gas-particles can change by star formation and feedback but artificially avoid being too small.
+> The mass of **GADGET** gas-particles can change by star formation and feedback but artificially avoid being too small.
 
 [Cora (2006)](https://ui.adsabs.harvard.edu/abs/2006MNRAS.368.1540C/abstract) implements a SAM of galaxy formation to [GADGET-2](https://github.com/juzikong/galchemicodes/wiki#gadget) accounting for metallicity dependent gas cooling. The variations of yields with stellar metallicities are neglected.
 
@@ -260,7 +260,7 @@ TREESPH ([Hernquist & Katz 1989](https://ui.adsabs.harvard.edu/abs/1989ApJS...70
 
 [Lia et al. (2002)](https://ui.adsabs.harvard.edu/abs/2002MNRAS.330..821L/abstract) presents a hydrodynamical chemical evolution code which can be applied for a single galaxy or to the Tree–SPH cosmological simulations of galaxy clusters. 
 
-> A downside of Lia et al. (2002) is that it reduces the computational load by applying a probabilistic approach where the gas and star particles in the simulation can turn to each other according to a certain probability but cannot change their mass. That is, an SSP always has its IMF weighted chemical yield while massive stars and low-mass stars yield at the same time even though the stars with different mass have exceedingly different lifetime and metal yield. Other hydrodynamical models, such as GADGET, can change the mass of particles.
+> A downside of Lia et al. (2002) is that it reduces the computational load by applying a probabilistic approach where the gas and star particles in the simulation can turn to each other according to a certain probability but cannot change their mass. That is, an SSP always has its IMF weighted chemical yield while massive stars and low-mass stars yield at the same time even though the stars with different mass have exceedingly different lifetime and metal yield. Other hydrodynamical models, such as **GADGET**, can change the mass of particles.
 
 
 ### ChaNGa (TreeSPH)
@@ -280,37 +280,37 @@ The **Eris** simulation _suite_ follows the assembly of a galaxy halo of mass M_
 
 ### GADGET (TreePM/SPH)
 
-GADGET (GAlaxies with Dark matter and Gas intEracT) is an open-source parallel cosmological N-body/SPH simulation code. 
+**GADGET** (GAlaxies with Dark matter and Gas intEracT) is an open-source parallel cosmological N-body/SPH simulation code. 
 
 Main reference for [GADGET-2](https://wwwmpa.mpa-garching.mpg.de/gadget/): [Springel et al., (2005)](https://ui.adsabs.harvard.edu/abs/2005MNRAS.364.1105S/abstract).
 
 Main reference for [GADGET-4](https://wwwmpa.mpa-garching.mpg.de/gadget4/): [Springel et al., (2020)](https://ui.adsabs.harvard.edu/abs/2020arXiv201003567S/abstract).
 
-The code's origin as a tool for studying galaxy collisions, meant for simulations of cosmic structure formation and calculations relevant for galaxy evolution and galactic dynamics. It can be used for studies of isolated systems, or for simulations that include the cosmological expansion of space, both with or without periodic boundary conditions. In all these types of simulations, GADGET follows the evolution of a self-gravitating collisionless N-body system and allows gas dynamics (hydrodynamics) to be optionally included. The code is adaptive both in space and in time, and its Lagrangian character makes it particularly suitable for simulations of cosmic structure formation. Several post-processing options such as group and substructure finding, or power spectrum estimation are built-in and can be carried out on the fly or applied to existing snapshots. Through a built-in cosmological initial conditions generator, it is also particularly easy to carry out cosmological simulations. In addition, merger trees can be determined directly by the code.
+The code's origin as a tool for studying galaxy collisions, meant for simulations of cosmic structure formation and calculations relevant for galaxy evolution and galactic dynamics. It can be used for studies of isolated systems, or for simulations that include the cosmological expansion of space, both with or without periodic boundary conditions. In all these types of simulations, **GADGET** follows the evolution of a self-gravitating collisionless N-body system and allows gas dynamics (hydrodynamics) to be optionally included. The code is adaptive both in space and in time, and its Lagrangian character makes it particularly suitable for simulations of cosmic structure formation. Several post-processing options such as group and substructure finding, or power spectrum estimation are built-in and can be carried out on the fly or applied to existing snapshots. Through a built-in cosmological initial conditions generator, it is also particularly easy to carry out cosmological simulations. In addition, merger trees can be determined directly by the code.
 
-The [**Millennium**](https://wwwmpa.mpa-garching.mpg.de/millennium/) ([Lemson & Virgo 2006](https://ui.adsabs.harvard.edu/abs/2006astro.ph..8019L/abstract)) and [**Millennium II**](https://wwwmpa.mpa-garching.mpg.de/galform/millennium-II/) ([Boylan-Kolchin et al. 2009](https://ui.adsabs.harvard.edu/abs/2009MNRAS.398.1150B/abstract)) simulation _suites_ use a specially adapted version of the publicly available code GADGET.
+The [**Millennium**](https://wwwmpa.mpa-garching.mpg.de/millennium/) ([Lemson & Virgo 2006](https://ui.adsabs.harvard.edu/abs/2006astro.ph..8019L/abstract)) and [**Millennium II**](https://wwwmpa.mpa-garching.mpg.de/galform/millennium-II/) ([Boylan-Kolchin et al. 2009](https://ui.adsabs.harvard.edu/abs/2009MNRAS.398.1150B/abstract)) simulation _suites_ use a specially adapted version of the publicly available code **GADGET**.
 
 the [OWLS](http://www.virgo.dur.ac.uk/2010/02/12/OWLS/) (OverWhelmingly Large Simulations) project ([Schaye et al. (2010)](https://ui.adsabs.harvard.edu/abs/2010MNRAS.402.1536S/abstract)) tests the dynamical effects of a variable IMF that becomes top-heavy at high pressures. [Wiersma et al. (2009)](https://ui.adsabs.harvard.edu/abs/2009MNRAS.399..574W/abstract) implement a chemo-dynamics on **OWLS** but the chemical enrichment implementation considers the invariant Chabrier IMF.
 
 [GAEA](https://github.com/juzikong/galchemicodes/wiki#galaxy-evolution-and-assembly-gaea) apply galaxy simulation on top of the **Millennium** simulation.
 
-**LasDamas** is a project to simulate dark matter and its effect on the distribution of matter in the universe using **GADGET-2**. 
+**LasDamas** is a project to simulate dark matter and its effect on the distribution of matter in the universe using **GADGET**-2. 
 
-The [**EAGLE**](http://icc.dur.ac.uk/Eagle/) (Evolution and Assembly of GaLaxies and their Environments) simulation _suite_ ([Schaye et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446..521S/abstract)), one of the largest cosmological hydrodynamical simulations ever, using nearly 7 billion particles to model the physics, was performed with a heavily modified version of the public GADGET-2 simulation code.
+The [**EAGLE**](http://icc.dur.ac.uk/Eagle/) (Evolution and Assembly of GaLaxies and their Environments) simulation _suite_ ([Schaye et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446..521S/abstract)), one of the largest cosmological hydrodynamical simulations ever, using nearly 7 billion particles to model the physics, was performed with a heavily modified version of the public **GADGET**-2 simulation code.
 
 [Barber et al. (2018,2019)](https://ui.adsabs.harvard.edu/abs/2018MNRAS.479.5448B/abstract) apply variable IMF on top of EAGLE.
 
 
-The **APOSTLE** project (A Project Of Simulating The Local Environment) is a _suite_ of hydrodynamical resimulations at various numerical resolution levels that use the subgrid physics developed for the **EAGLE** project (i.e. Gadget-3). These simulations reproduce, by construction, the main kinematics of the MW-M31 pair, and produce satellite populations whose overall number, luminosities, and kinematics are in good agreement with observations of the MW and M31 companions. The APOSTLE candidate systems thus provide an excellent testbed to confront directly many of the predictions of the ΛCDM cosmology with observations of our local Universe.
+The **APOSTLE** project (A Project Of Simulating The Local Environment) is a _suite_ of hydrodynamical resimulations at various numerical resolution levels that use the subgrid physics developed for the **EAGLE** project (i.e. **GADGET**-3). These simulations reproduce, by construction, the main kinematics of the MW-M31 pair, and produce satellite populations whose overall number, luminosities, and kinematics are in good agreement with observations of the MW and M31 companions. The APOSTLE candidate systems thus provide an excellent testbed to confront directly many of the predictions of the ΛCDM cosmology with observations of our local Universe.
 
-The [**Caterpillar**](https://www.caterpillarproject.org/) Project ([Griffen et al. 2016](https://ui.adsabs.harvard.edu/abs/2016ApJ...818...10G/abstract)), using P-GADGET3 and GADGET4, is a large _suite_ of dark matter only cosmological simulations of 35 Milky Way-sized galaxies. At a resolution of ∼10^4 M⊙ per particle and 50 Myr temporal resolution. 
+The [**Caterpillar**](https://www.caterpillarproject.org/) Project ([Griffen et al. 2016](https://ui.adsabs.harvard.edu/abs/2016ApJ...818...10G/abstract)), using P-**GADGET**-3 and **GADGET**-4, is a large _suite_ of dark matter only cosmological simulations of 35 Milky Way-sized galaxies. At a resolution of ∼10^4 M⊙ per particle and 50 Myr temporal resolution. 
 
 
 ### GIZMO (any mesh/SPH)
 
 [GIZMO](http://www.tapir.caltech.edu/~phopkins/Site/GIZMO.html) is a publicly-available code descended from [GADGET](https://github.com/juzikong/galchemicodes/wiki#gadget).
 
-The gravity solver of **GIZMO** is a heavily modified version of the GADGET-3 including improvements in the artificial viscosity, entropy diffusion, adaptive time-stepping, smoothing kernel, and gravitational softening algorithm.
+The gravity solver of **GIZMO** is a heavily modified version of the **GADGET**-3 including improvements in the artificial viscosity, entropy diffusion, adaptive time-stepping, smoothing kernel, and gravitational softening algorithm.
 
 The [FIRE](https://fire.northwestern.edu/) (Feedback In Realistic Environments) cosmological simulation _suites_ of galaxy formation directly resolve the interstellar medium of individual galaxies while capturing their cosmological environment, implementing sub-resolution processes with explicit small-scale models, thus reducing the reliance on adjustable model parameters. **FIRE** addresses the regulation of galaxy growth by “feedback”, the properties of galactic inflows and outflows, the morphological transformation of galaxies, the quenching of star formation in massive galaxies and the need for active galactic nucleus feedback, the escape fraction of ionizing photons from galaxies, and the effects of stellar feedback on dark matter halos. Chemical evolution under **FIRE** is described in [Escala et al. (2018)](https://ui.adsabs.harvard.edu/abs/2018MNRAS.474.2194E/abstract)
 
