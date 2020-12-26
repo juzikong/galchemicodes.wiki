@@ -2,13 +2,13 @@
 
 Protocol:
 
-> Comments, summary, and sidenotes
-
-`Highlights`
-
-_Word with a specific meaning defined_
+_Word with a specifically defined meaning_
 
 **Name of a code or project**
+
+> Comment, summary, or sidenote
+
+`Highlights`
 
 ## Overview
 
