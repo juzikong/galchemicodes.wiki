@@ -20,9 +20,9 @@ The following sections classify the models based on two major differences: _Mixi
 
 **Mixing-zone v.s. Hydrodynamical model**
 
-* `_Mixing-zone_` model assume the gas in each zone is well/stochastically-mixed. It can be coupled to cosmological N-body simulations.
+* `Mixing-zone` model assumes the gas in each zone is well/stochastically-mixed. It can be coupled to cosmological N-body simulations.
 
-* `_Hydrodynamical_` simulation provides 3D resolution and constraints on the local SFR. It self-consistently includes star formation, SNe feedback and metal enrichment from SNII and SNIa.
+* `Hydrodynamical` simulation provides 3D resolution and constraints on the local SFR. It self-consistently includes star formation, SNe feedback and metal enrichment from SNII and SNIa.
 
 * The intermediate approaches combine the mixing-zone model with a prescription of effects such as galactic winds, merger-driven starbursts, and ram-pressure stripping. 
 
@@ -34,9 +34,9 @@ The following sections classify the models based on two major differences: _Mixi
 
 **Galactic simulation v.s. Cosmological simulation**
 
-* `_Galactic_` models simulate a single galaxy within a given environment;
+* `Galactic` models simulate a single galaxy within a given environment;
 
-* `_Cosmological_` models consider galaxy evolution in a cosmological context. This includes possible interaction, disruption, and merging events between galaxies and SFH given by the merging history. Varies intermediate studies make galaxy cluster scale simulations adopting certain cosmology. All these models that simulate the interaction of more than one galaxies are considered as _cosmological_ models.
+* `Cosmological` models consider galaxy evolution in a cosmological context. This includes possible interaction, disruption, and merging events between galaxies and SFH given by the merging history. Varies intermediate studies make galaxy cluster scale simulations adopting certain cosmology. All these models that simulate the interaction of more than one galaxies are considered as _cosmological_ models.
 
 > The most simple and widely applied model is the Galactic mixing-zone model. Its interaction with the intergalactic medium (IGM) (inflow/outflow rule) is prior defined. There are also hydrodynamical-galactic models such as **FIRE** which can run with a chemical evolution code. On the other hand, cosmological models study cosmology with hydrodynamical code do not simulate every single galaxy hydrodynamically but use mixing-zone approximation.
 
@@ -181,7 +181,7 @@ Open-source, SAM of galaxy formation. It applies IRA for the chemical evolution 
 
 ### Overview
 
-`_Algorithm_`
+`Algorithm`
 
 * **TREE**
 
@@ -207,11 +207,11 @@ TreePM method ([Bagla 2002](https://ui.adsabs.harvard.edu/abs/2002JApA...23..185
 
 TreeSPH ([Hernquist & Katz 1989](https://ui.adsabs.harvard.edu/abs/1989ApJS...70..419H/abstract)) is a Unification of SPH with the Hierarchical Tree Method.
 
-`_Code_`
+`Code`
 
 Cosmological simulation codes are developed using different approaches (_algorithms_). Some of the well-known _codes_ are introduced below with their main _algorithms_ attached in parentheses.
 
-`_Suite_`
+`Suite`
 
 For example, [these projects](http://www.virgo.dur.ac.uk/Page_Projects/Projects/index.html) do cosmological (magneto-)(chemo-)hydrodynamical simulations with different _codes_. The figure below is a summary given by the [IllustrisTNG](https://www.tng-project.org/about/) project.
 
