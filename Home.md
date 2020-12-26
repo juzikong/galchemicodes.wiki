@@ -85,9 +85,9 @@ The time structure is not important for their initial model ([Matteucci & Greggi
 
 > [Yan et al. 2020](https://ui.adsabs.harvard.edu/abs/2020arXiv200311029Y/abstract) compare the stellar yield with the galaxy chemical evolution result of the code by Matteucci et al. and argue that their time step might be too large (~100 Myr) to represent the first few generations (metal-poor) of stars.
 
-Some studies from Matteucci et al. apply IRA (e.g. [Spitoni et al. 2010](https://ui.adsabs.harvard.edu/abs/2010A%26A...514A..73S/abstract) and [Recchi et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.4168R/abstract)) and/or explore the effects of variable IMF. For example, 
+Some studies from Matteucci et al. apply IRA (e.g. [Spitoni et al. 2010](https://ui.adsabs.harvard.edu/abs/2010A%26A...514A..73S/abstract) and [Recchi et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.4168R/abstract)) and/or a variable IMF. For example, 
 
-[Calura et al. 2010](https://ui.adsabs.harvard.edu/abs/2010MNRAS.406.1985C/abstract), [Vincenzo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.449.1327V/abstract), [Palla et al. 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.494.2355P/abstract), and [Lacchin et al. 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.495.3276L/abstract) study the effects of the IGIMF theory.
+[Calura et al. 2010](https://ui.adsabs.harvard.edu/abs/2010MNRAS.406.1985C/abstract), [Vincenzo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.449.1327V/abstract), [Palla et al. 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.494.2355P/abstract), and [Lacchin et al. 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.495.3276L/abstract) explore the effects of the IGIMF theory.
 
 [Recchi et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.4168R/abstract) IRA, IGIMF, 
 
