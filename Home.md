@@ -4,7 +4,7 @@ Protocol:
 
 _Word with a specifically defined meaning_
 
-**Name of a code or project**
+**Name of a code or project, the title of a subsubsection**
 
 > Comment, summary, or sidenote
 
