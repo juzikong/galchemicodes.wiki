@@ -85,15 +85,13 @@ The time structure is not important for their initial model ([Matteucci & Greggi
 
 > [Yan et al. 2020](https://ui.adsabs.harvard.edu/abs/2020arXiv200311029Y/abstract) compare the stellar yield with the galaxy chemical evolution result of the code by Matteucci et al. and argue that their time step might be too large (~100 Myr) to represent the first few generations (metal-poor) of stars.
 
-Some studies from Matteucci et al. apply IRA and/or explore the effects of variable IMF. For example, 
+Some studies from Matteucci et al. apply IRA (e.g. [Spitoni et al. 2010](https://ui.adsabs.harvard.edu/abs/2010A%26A...514A..73S/abstract) and [Recchi et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.4168R/abstract)) and/or explore the effects of variable IMF. For example, 
 
 [Calura et al. 2010](https://ui.adsabs.harvard.edu/abs/2010MNRAS.406.1985C/abstract), [Vincenzo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.449.1327V/abstract), [Palla et al. 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.494.2355P/abstract), and [Lacchin et al. 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.495.3276L/abstract) study the effects of the IGIMF theory.
 
-[Recchi et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.4168R/abstract) IRA, variable IMF, 
+[Recchi et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.4168R/abstract) IRA, IGIMF, 
 
-[Spitoni et al. 2010](https://ui.adsabs.harvard.edu/abs/2010A%26A...514A..73S/abstract) IRA, with inflow, outflow, and differential winds.
-
-[Recchi et al. 2009](https://ui.adsabs.harvard.edu/abs/2009A%26A...499..711R/abstract) provides an analytical solution (i.e. no previous time-step involed to calculate the result for a given time) for the average chemical yield of a stellar population with a given variable IMF. 
+[Recchi et al. 2009](https://ui.adsabs.harvard.edu/abs/2009A%26A...499..711R/abstract) provides an analytical solution (i.e. no previous time-step involved to calculate the result for a given time) for the average chemical yield of a stellar population with IGIMF.
 
 > The analytical solution is achieved by neglecting the metallicity dependence on the IMF and stellar yield as well as by providing an SFH as a presumption. Noteworthy for this paper is that it emphasizes and demonstrate specifically, for the first time, that the SNIa rate depends on the shape of the IMF. The Single Degenerate Scenario of SNIa formation is able to account for the IMF variation automatically which is not the case, however, when a functional form DTD is assumed.
 
