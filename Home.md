@@ -181,7 +181,7 @@ Open-source, SAM of galaxy formation. It applies IRA for the chemical evolution 
 
 ### Overview
 
-**_Algorithm_:**
+`_Algorithm_`
 
 * **TREE**
 
@@ -207,11 +207,11 @@ TreePM method ([Bagla 2002](https://ui.adsabs.harvard.edu/abs/2002JApA...23..185
 
 TreeSPH ([Hernquist & Katz 1989](https://ui.adsabs.harvard.edu/abs/1989ApJS...70..419H/abstract)) is a Unification of SPH with the Hierarchical Tree Method.
 
-**_Code_:**
+`_Code_`
 
 Cosmological simulation codes are developed using different approaches (_algorithms_). Some of the well-known _codes_ are introduced below with their main _algorithms_ attached in parentheses.
 
-**_Suite_:**
+`_Suite_`
 
 For example, [these projects](http://www.virgo.dur.ac.uk/Page_Projects/Projects/index.html) do cosmological (magneto-)(chemo-)hydrodynamical simulations with different _codes_. The figure below is a summary given by the [IllustrisTNG](https://www.tng-project.org/about/) project.
 
@@ -256,7 +256,7 @@ The [**Horizon-AGN**](https://www.horizon-simulation.org/) simulation _suite_ is
 
 ### TREESPH (TreeSPH)
 
-TREESPH ([Hernquist & Katz 1989](https://ui.adsabs.harvard.edu/abs/1989ApJS...70..419H/abstract)) is a Unification of SPH with the Hierarchical Tree Method.
+**TREESPH** ([Hernquist & Katz 1989](https://ui.adsabs.harvard.edu/abs/1989ApJS...70..419H/abstract)) is a Unification of SPH with the Hierarchical Tree Method.
 
 [Lia et al. (2002)](https://ui.adsabs.harvard.edu/abs/2002MNRAS.330..821L/abstract) presents a hydrodynamical chemical evolution code which can be applied for a single galaxy or to the Tree–SPH cosmological simulations of galaxy clusters. 
 
@@ -267,11 +267,11 @@ TREESPH ([Hernquist & Katz 1989](https://ui.adsabs.harvard.edu/abs/1989ApJS...70
 
 [**ChaNGa**](https://github.com/N-BodyShop/changa/wiki/ChaNGa) (Charm N-body GrAvity solver, [Menon et al. 2015](https://ui.adsabs.harvard.edu/abs/2015ComAC...2....1M/abstract)) is an adaptable N-body and gas dynamics code.
 
-The [**Romulus25**](https://mtremmel.github.io/research/romulus.html) cosmological simulation _suite_ using ChaNGa provides a sample of 1000s of galaxies ranging from dwarf galaxies to massive galaxies at the centres of small groups.
+The [**Romulus25**](https://mtremmel.github.io/research/romulus.html) cosmological simulation _suite_ using **ChaNGa** provides a sample of 1000s of galaxies ranging from dwarf galaxies to massive galaxies at the centres of small groups.
 
 ### GASOLINE (TreePM/SPH)
 
-[GASOLINE](https://gasoline-code.com/) uses an identical SPH method as the ChaNGa code to solve the equations of gravity and hydrodynamics in astrophysical problems.
+[GASOLINE](https://gasoline-code.com/) uses an identical SPH method as the **ChaNGa** code to solve the equations of gravity and hydrodynamics in astrophysical problems.
 
 The **NIHAO** project (Numerical Investigation of a Hundred Astrophysical Objects) is a set of 100 cosmological zoom-in hydrodynamical simulation _suites_ performed using the GASOLINE code.
 
@@ -298,7 +298,7 @@ the [OWLS](http://www.virgo.dur.ac.uk/2010/02/12/OWLS/) (OverWhelmingly Large Si
 
 The [**EAGLE**](http://icc.dur.ac.uk/Eagle/) (Evolution and Assembly of GaLaxies and their Environments) simulation _suite_ ([Schaye et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446..521S/abstract)), one of the largest cosmological hydrodynamical simulations ever, using nearly 7 billion particles to model the physics, was performed with a heavily modified version of the public **GADGET**-2 simulation code.
 
-[Barber et al. (2018,2019)](https://ui.adsabs.harvard.edu/abs/2018MNRAS.479.5448B/abstract) apply variable IMF on top of EAGLE.
+[Barber et al. (2018,2019)](https://ui.adsabs.harvard.edu/abs/2018MNRAS.479.5448B/abstract) apply variable IMF on top of **EAGLE**.
 
 
 The **APOSTLE** project (A Project Of Simulating The Local Environment) is a _suite_ of hydrodynamical resimulations at various numerical resolution levels that use the subgrid physics developed for the **EAGLE** project (i.e. **GADGET**-3). These simulations reproduce, by construction, the main kinematics of the MW-M31 pair, and produce satellite populations whose overall number, luminosities, and kinematics are in good agreement with observations of the MW and M31 companions. The APOSTLE candidate systems thus provide an excellent testbed to confront directly many of the predictions of the ΛCDM cosmology with observations of our local Universe.
@@ -314,7 +314,7 @@ The gravity solver of **GIZMO** is a heavily modified version of the **GADGET**-
 
 The [FIRE](https://fire.northwestern.edu/) (Feedback In Realistic Environments) cosmological simulation _suites_ of galaxy formation directly resolve the interstellar medium of individual galaxies while capturing their cosmological environment, implementing sub-resolution processes with explicit small-scale models, thus reducing the reliance on adjustable model parameters. **FIRE** addresses the regulation of galaxy growth by “feedback”, the properties of galactic inflows and outflows, the morphological transformation of galaxies, the quenching of star formation in massive galaxies and the need for active galactic nucleus feedback, the escape fraction of ionizing photons from galaxies, and the effects of stellar feedback on dark matter halos. Chemical evolution under **FIRE** is described in [Escala et al. (2018)](https://ui.adsabs.harvard.edu/abs/2018MNRAS.474.2194E/abstract)
 
-[**Simba**](http://simba.roe.ac.uk/) is a _suite_ of galaxy formation simulations using **GIZMO** for exploring the co-evolution of galaxies, black holes, and circum- and inter-galactic gas within a cosmological context.
+[Simba](http://simba.roe.ac.uk/) is a _suite_ of galaxy formation simulations using **GIZMO** for exploring the co-evolution of galaxies, black holes, and circum- and inter-galactic gas within a cosmological context.
 
 ### AREPO (Tree-moving mesh/PM/SPH)
 
