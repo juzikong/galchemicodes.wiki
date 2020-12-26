@@ -97,7 +97,7 @@ Some studies from Matteucci et al. apply IRA and/or explore the effects of varia
 
 [Ballero et al. 2006](https://ui.adsabs.harvard.edu/abs/2006NewA...11..306B/abstract)
 
-[Matteucci 1994](https://ui.adsabs.harvard.edu/abs/1994A&A...288...57M/abstract)
+[Matteucci 1994](https://ui.adsabs.harvard.edu/abs/1994A&A...288...57M/abstract) discuss the possible effect of a galaxy-mass-dependent IMF.
 
 
 
