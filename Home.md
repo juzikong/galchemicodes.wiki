@@ -1,6 +1,14 @@
 # Galaxy chemical evolution codes
 
-> Comments, summary, and sidenotes are given in grey texts.
+Protocol:
+
+> Comments, summary, and sidenotes
+
+`Highlights`
+
+_Word with a specific meaning defined_
+
+**Name of a code or project**
 
 ## Overview
 
