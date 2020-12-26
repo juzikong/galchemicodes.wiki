@@ -81,7 +81,7 @@ Many chemical evolution models were developed initially for invariant IMF assump
 ### Matteucci et al.
 Private code. Fast and efficient.
 
-The time structure is not important for their initial model ([Matteucci & Greggio 1986](https://ui.adsabs.harvard.edu/abs/1986A%26A...154..279M/abstract)) which adopts a stellar formation and evolution (yield) prescription that is independent of the metallicity. The later version of their code adopts metal-dependent element yields but the time structure of this private code has not been revealed.
+The time structure is not important for their initial model ([Matteucci & Greggio 1986](https://ui.adsabs.harvard.edu/abs/1986A%26A...154..279M/abstract)) which adopts a stellar formation and evolution (yield) prescription that is independent of the metallicity. The later version of their code adopts metal-dependent element yields ([Matteucci & Tornambe 1987](https://ui.adsabs.harvard.edu/abs/1987A%26A...185...51M/abstract)) but the time structure of this code has not been revealed.
 
 > [Yan et al. 2020](https://ui.adsabs.harvard.edu/abs/2020arXiv200311029Y/abstract) compare the stellar yield with the galaxy chemical evolution result of the code by Matteucci et al. and argue that their time step might be too large (~100 Myr) to represent the first few generations (metal-poor) of stars.
 
