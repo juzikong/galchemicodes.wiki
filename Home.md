@@ -2,15 +2,15 @@
 
 Protocol:
 
-_Word with a specifically defined meaning_
+_Word referring to a specifically defined meaning_
+
+`Definition/Highlight`
 
 **Name of a code or project/The title of a subsubsection**
 
 [Citation/Internal link]()
 
 > Comment/Summary/Sidenote
-
-`Highlight/definition`
 
 ## Overview
 
