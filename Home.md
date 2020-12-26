@@ -45,7 +45,7 @@ Other important properties of the models include:
 
 **Time structure**
 
-Galaxy chemical `evolution is all about time`. Stars with different mass results in different chemical yields within a different lifetime. Therefore, the time structure of a chemical evolution code is of crucial importance and a critical property of the code. How large is a timestep? What simplifications of the gas metal abundance for a given timestep (at a given location) is applied? These, along with other most basic information, need to be revealed. It is not only the theoretical formalism a code intends to simulate but also the actual implication of the formalism in the code that matters.
+Galaxy chemical `evolution is all about time`. Stars with different mass results in different chemical yields within a different lifetime which affects the following stellar populations because the star formation and the stellar evolution all depend on the metal abundance. Therefore, the time structure of a chemical evolution code is of crucial importance and a critical property of the code. How large is a timestep? What simplifications of the gas metal abundance for a given timestep (at a given location) is applied? These, along with other most basic information, need to be revealed. It is not only the theoretical formalism a code intends to simulate but also the actual implication of the formalism in the code that matters.
 
 **Instantaneous Recycling Approximation (IRA)?**
 
@@ -81,7 +81,7 @@ Many chemical evolution models were developed initially for invariant IMF assump
 ### Matteucci et al.
 Private code. Fast and efficient.
 
-The time structure is not important for their initial model ([Matteucci & Greggio 1986](https://ui.adsabs.harvard.edu/abs/1986A%26A...154..279M/abstract)) which adopts a stellar formation and evolution (yield) model that is independent of the metallicity. The later version of their code adopts metal-dependent yield tables.
+The time structure is not important for their initial model ([Matteucci & Greggio 1986](https://ui.adsabs.harvard.edu/abs/1986A%26A...154..279M/abstract)) which adopts a stellar formation and evolution (yield) prescription that is independent of the metallicity. The later version of their code adopts metal-dependent yield tables.
 
 > [Yan et al. 2020](https://ui.adsabs.harvard.edu/abs/2020arXiv200311029Y/abstract) compare the stellar yield with the galaxy chemical evolution result of the code by Matteucci et al. and argue that their time step might be too large to represent the early (metal-poor stage) evolution of a galaxy.
 
