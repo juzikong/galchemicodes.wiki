@@ -49,13 +49,13 @@ Galaxy chemical `evolution is all about time`. Stars with different mass results
 
 **Instantaneous Recycling Approximation (IRA)?**
 
-Most models before about the year 2010 assume an instantaneous recycling approximation, i.e. they neglect the dependence of stellar lifetimes on stellar mass, and assume that gas recycling and chemical enrichment occur ‘instantaneously’. This approximation has been abandoned in the recent decade.
+Most models before about the year 2010 assume the IRA, i.e. they neglect the dependence of stellar lifetimes on stellar mass, and assume that gas recycling and chemical enrichment occur ‘instantaneously’. This approximation has been abandoned in the recent decade.
 
 **Free adjustable metal yield?**
 
-Some study adjusts certain metal yields given by the stellar model or the total number of SNIa and claims a successful reproduction of the observed abundance pattern.
+Some studies adjust the yields of metal elements or the rate of SNIa in their model in order to fit certain observational constraint.
 
-The correct approach, however, would be to first show straightforwardly that the assumed galaxy+stellar model could not fit the observation then suggest modifications on the fiducial model where the possible options include an adjustment on the stellar metal yields.
+> The correct approach, however, would be to show straightforwardly that the model with assumed assumptions cannot fit the observation then suggest modifications on this fiducial model because the possible option includes but is not restricted to an adjustment on the metal yields.
 
 **Variable IMF?**
 
