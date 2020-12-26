@@ -6,6 +6,8 @@ _Word with a specifically defined meaning_
 
 **Name of a code or project/The title of a subsubsection**
 
+[Citation/Internal link]()
+
 > Comment/Summary/Sidenote
 
 `Highlights`
