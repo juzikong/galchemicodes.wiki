@@ -6,7 +6,7 @@
 
 The galaxy chemical evolution models consider different amount/choices of physics 
 
-The following sections classify the models based on two major differentiations: Mixing-zone v.s. Hydrodynamical model and Galactic simulation v.s. Cosmological simulation.
+The following sections classify the models based on two major differences: Mixing-zone v.s. Hydrodynamical model and Galactic simulation v.s. Cosmological simulation.
 
 **Mixing-zone v.s. Hydrodynamical model**
 
@@ -29,6 +29,9 @@ The following sections classify the models based on two major differentiations: 
 * _Cosmological_ models consider galaxy evolution in a cosmological context. This includes possible interaction, disruption, and merging events between galaxies and SFH given by the merging history. Varies intermediate studies make galaxy cluster scale simulations adopting certain cosmology. All these models that simulate the interaction of more than one galaxies are considered as _cosmological_ models.
 
 > The most simple and widely applied model is the Galactic mixing-zone model. Its interaction with the intergalactic medium (IGM) (inflow/outflow rule) is prior defined. There are also hydrodynamical-galactic models such as FIRE which can run with a chemical evolution code. On the other hand, cosmological models study cosmology with hydrodynamical code do not simulate every single galaxy hydrodynamically but use mixing-zone approximation.
+
+
+Other important differentiation of the models include:
 
 **Time structure**
 
