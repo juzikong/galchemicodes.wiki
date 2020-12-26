@@ -6,21 +6,25 @@ The galaxy chemical evolution models consider different amount/choices of physic
 
 The main differentiations are:
 
-**Mixing-zone/Hydrodynamical**
+**Mixing-zone semi-analytic model (SAM) v.s. Hydrodynamical model**
 
-* _Mixing-zone model_ assume the gas in each zone is well/stochastically-mixed, useful for fast computational tests; 
+* _Mixing-zone model_ assume the gas in each zone is well/stochastically-mixed. It can be coupled to cosmological N-body simulations.
 
-* _Hydrodynamical simulation_ provides 3D resolution and constraints on the local SFR.
+* _Hydrodynamical simulation_ provides 3D resolution and constraints on the local SFR. It self-consistently includes star formation, SNe feedback and metal enrichment from SNII and SNIa.
 
-> **Note:** The difference between mixing-zone and hydrodynamical model is whether the mass-particle/well-mixed zone (for star or gas) has an evolvable 3D coordinate. But in both cases, the mass particle is much more massive than a single star needless to say a gas particle. The analytical relation, interpolation, and look-up table need to be applied in all the models. Thus, there is no pure numerical model while all model is semi-analytical.
+* The intermediate approaches combine the mixing-zone model with a prescription of effects such as galactic winds, merger-driven starbursts, and ram-pressure stripping. 
 
-> The more "realistic" model considering more physic processes between the zones or the mass-particles is not necessarily realistic if these processes are not effectively constrained by independent observation but acting as a free parameter in the model. Similar to comparing the number of the data point with the power of polynomial regression, it is important to discuss the number of free parameters in a model and the number of observational constraints to be fitted to have a feeling of the ability of the model in making predictions. We note that not all the free parameters have a significant effect on the chemical evolution results thus can be considered as effectively constrained. On the other hand, many observation degenerates under low resolution. See [Côté et al. (2017) The Impact of Modeling Assumptions in Galactic Chemical Evolution Models](https://iopscience.iop.org/article/10.3847/1538-4357/835/2/128) as an example.
+> The mixing-zone model has the advantage of a far smaller computational cost, allowing an easier exploration of the variation of free parameters in the model.
 
-**Galactic/Cosmological simulation**
+> The difference between mixing-zone and hydrodynamical models is whether the mass-particle/well-mixed zone (for star or gas) has an evolvable 3D coordinate. Analytical relation, interpolation, and look-up table need to be applied in all the models. Thus, all model is semi-analytical.
+
+> The more "realistic" model considering more physic processes is not necessarily realistic if the processes are not effectively constrained by independent observation but acting as a free parameter in the model. Not all the free parameters have a significant effect on the chemical evolution results. On the other hand, many observation degenerates under low resolution (see [Côté et al. (2017) The Impact of Modeling Assumptions in Galactic Chemical Evolution Models](https://iopscience.iop.org/article/10.3847/1538-4357/835/2/128) as an example). It is important to compare the number of free parameters with the number of observational constrain.
+
+**Galactic simulation v.s. Cosmological simulation**
 
 * _Galactic_ models simulate a single galaxy within a given environment;
 
-* _Cosmological_ models consider galaxy evolution in a cosmological context. This includes possible interaction, disruption, and merging events between galaxies and SFH given by the merging history.
+* _Cosmological_ models consider galaxy evolution in a cosmological context. This includes possible interaction, disruption, and merging events between galaxies and SFH given by the merging history. Varies intermediate studies make galaxy cluster scale simulations adopting certain cosmology. All these models that simulate the interaction of more than one galaxies are considered as _cosmological_ models.
 
 > **Summary:** The most simple and widely applied model is the Galactic mixing-zone model. Its interaction with the intergalactic medium (IGM) (inflow/outflow rule) is prior defined. There are also hydrodynamical-galactic models such as FIRE which can run with a chemical evolution code. On the other hand, cosmological models study cosmology with hydrodynamical code do not simulate every single galaxy hydrodynamically but use mixing-zone approximation.
 
@@ -225,7 +229,7 @@ The [**Bolshoi**](http://hipacc.ucsc.edu/Bolshoi/index.html) simulation _suite_ 
 
 Phantom of Ramses ([Lüghausen et al. 2015](https://ui.adsabs.harvard.edu/abs/2015CaJPh..93..232L/abstract)) assuming Milgromian dynamics is developed based on [RAMSES 1.0](http://irfu.cea.fr/Phocea/Vie_des_labos/Ast/ast_sstechnique.php?id_ast=904).
 
-The [**Horizon-AGN**](https://www.horizon-simulation.org/) simulation _suite_ is cosmological hydrodynamical simulation of 100 Mpc/h comoving volume with 10243 dark matter particles with the Planck cosmology, performed with RAMSES.
+The [**Horizon-AGN**](https://www.horizon-simulation.org/) simulation _suite_ is a cosmological hydrodynamical simulation of 100 Mpc/h comoving volume with 10243 dark matter particles with the Planck cosmology, performed with RAMSES.
 
 ### FLASH (TreeAMR)
 
@@ -322,7 +326,7 @@ Primordial metal-line cooling with self-shielding corrections.
 * Star formation occurs stochastically according to a KS-law and a Chabrier initial mass function.
 * Stellar evolution, gas recycling and chemical evolution is followed through the distribution of mass and metals to surrounding gas cells at rates corresponding to Sn Ia, SN II and AGB stars. Nine elements (H, He, C, N, O, Ne, Mg, Si and Fe) are followed.
 * Stellar feedback is implemented in the form of isotropic winds, which are launched stochastically from SNII sites at a velocity that scales with the local dark matter velocity dispersion. The mass and metal content of the winds is parametrised by the mass and metal loading factors, respectively. The winds are decoupled hydrodynamically until the wind particle enters a gas cell of density lower than a pre-determined threshold density, at which moment the energy (kinetic and thermal), metals, mass and momentum of the wind particle is deposited into the gas cell.
-* Black holes are seeded at a mass of 10^5 solar masses in haloes of masses greater than 5x10^10 solar masses. Black holes are grown through merging and accretion from nearby gas cells. The accretion rate includes two channels: quasar mode and radio mode. The former is governed by Bondi-Hoyle-Lyttleton accretion, and the latter balances energy losses from the X-ray halo. Both channels of feedback are thermal.
+* Black holes are seeded at a mass of 10^5 solar masses in haloes of masses greater than 5x10^10 solar masses. Black holes are grown through merging and accretion from nearby gas cells. The accretion rate includes two channels: quasar mode and radio mode. The former is governed by Bondi-Hoyle-Lyttleton accretion and the latter balances energy losses from the X-ray halo. Both channels of feedback are thermal.
 * Magnetic fields are seeded homogeneously at the beginning of the simulations (z=127) at a strength of 10^-14 Gauss. A divergence scheme is implemented to ensure ∇⋅B ≈ 0.
 
 
