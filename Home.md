@@ -35,7 +35,7 @@ Other important properties of the models include:
 
 **Time structure**
 
-Galaxy chemical evolution is all about time. Stars with different mass results in different chemical yields at a different rate. Therefore, the time structure of a chemical evolution code is of crucial importance and a critical property of the code. How large is a timestep? What simplifications of the gas metal abundance for a given timestep (at a given location) is applied? etc. These most basic information needs to be revealed. It is not only the theoretical formalism a code intends to simulate but also the actual implication of the formalism in the code that matters.
+Galaxy chemical `evolution is all about time`. Stars with different mass results in different chemical yields at a different rate. Therefore, the time structure of a chemical evolution code is of crucial importance and a critical property of the code. How large is a timestep? What simplifications of the gas metal abundance for a given timestep (at a given location) is applied? etc. These most basic information needs to be revealed. It is not only the theoretical formalism a code intends to simulate but also the actual implication of the formalism in the code that matters.
 
 **Instantaneous Recycling Approximation (IRA)?**
 
