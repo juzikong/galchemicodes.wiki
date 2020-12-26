@@ -10,19 +10,19 @@ _Word with a specifically defined meaning_
 
 > Comment/Summary/Sidenote
 
-`Highlight`
+`Highlight/definition`
 
 ## Overview
 
 The galaxy chemical evolution models consider different amount/choices of physics.
 
-The following sections classify the models based on two major differences: Mixing-zone v.s. Hydrodynamical model and Galactic simulation v.s. Cosmological simulation.
+The following sections classify the models based on two major differences: _Mixing-zone_ v.s. _Hydrodynamical_ model and _Galactic_ v.s. _Cosmological_ simulation.
 
 **Mixing-zone v.s. Hydrodynamical model**
 
-* _Mixing-zone model_ assume the gas in each zone is well/stochastically-mixed. It can be coupled to cosmological N-body simulations.
+* `_Mixing-zone_` model assume the gas in each zone is well/stochastically-mixed. It can be coupled to cosmological N-body simulations.
 
-* _Hydrodynamical simulation_ provides 3D resolution and constraints on the local SFR. It self-consistently includes star formation, SNe feedback and metal enrichment from SNII and SNIa.
+* `_Hydrodynamical_` simulation provides 3D resolution and constraints on the local SFR. It self-consistently includes star formation, SNe feedback and metal enrichment from SNII and SNIa.
 
 * The intermediate approaches combine the mixing-zone model with a prescription of effects such as galactic winds, merger-driven starbursts, and ram-pressure stripping. 
 
@@ -34,11 +34,11 @@ The following sections classify the models based on two major differences: Mixin
 
 **Galactic simulation v.s. Cosmological simulation**
 
-* _Galactic_ models simulate a single galaxy within a given environment;
+* `_Galactic_` models simulate a single galaxy within a given environment;
 
-* _Cosmological_ models consider galaxy evolution in a cosmological context. This includes possible interaction, disruption, and merging events between galaxies and SFH given by the merging history. Varies intermediate studies make galaxy cluster scale simulations adopting certain cosmology. All these models that simulate the interaction of more than one galaxies are considered as _cosmological_ models.
+* `_Cosmological_` models consider galaxy evolution in a cosmological context. This includes possible interaction, disruption, and merging events between galaxies and SFH given by the merging history. Varies intermediate studies make galaxy cluster scale simulations adopting certain cosmology. All these models that simulate the interaction of more than one galaxies are considered as _cosmological_ models.
 
-> The most simple and widely applied model is the Galactic mixing-zone model. Its interaction with the intergalactic medium (IGM) (inflow/outflow rule) is prior defined. There are also hydrodynamical-galactic models such as FIRE which can run with a chemical evolution code. On the other hand, cosmological models study cosmology with hydrodynamical code do not simulate every single galaxy hydrodynamically but use mixing-zone approximation.
+> The most simple and widely applied model is the Galactic mixing-zone model. Its interaction with the intergalactic medium (IGM) (inflow/outflow rule) is prior defined. There are also hydrodynamical-galactic models such as **FIRE** which can run with a chemical evolution code. On the other hand, cosmological models study cosmology with hydrodynamical code do not simulate every single galaxy hydrodynamically but use mixing-zone approximation.
 
 
 Other important properties of the models include:
@@ -81,7 +81,7 @@ Private code. Fast and efficient. But the time structure is unknown from the pub
 
 > [Yan et al. 2020](https://ui.adsabs.harvard.edu/abs/2020arXiv200311029Y/abstract) compare the stellar yield with the galaxy chemical evolution result of the code by Matteucci et al. and argue that their time step might be too large to represent the early (metal-poor stage) evolution of a galaxy.
 
-The earlier studies from Matteucci et al. apply instantaneous recycling approximation (IRA). Some explore the effects of variable IMF. For example, 
+The earlier studies from Matteucci et al. apply IRA. Some explore the effects of variable IMF. For example, 
 
 [Recchi et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.4168R/abstract) IRA, variable IMF, 
 
@@ -124,9 +124,9 @@ Open-source code, well documented. [Homepage](https://lgalaxiespublicrelease.git
 
 Coupled to the [Millennium](https://github.com/juzikong/galchemicodes/wiki#gadget) Simulation. Multi-zone for each galaxy, comprehensive physics processes 
 
-The computational time of L-GALAXIES is linearly related to the number of timesteps.
+The computational time of **L-GALAXIES** is linearly related to the number of timesteps.
 
-> **Time structure:** The L-GALAXIES time structure is made up of, typically, about 60 timestep that forms a new stellar population, each timestep considering 20 previous time bin, meaning that the age of stars formed in previous timesteps (where this age determines their stellar-yield and the number of SNIa) can only have 20 different values. This simplification is achieved by applying a dynamic time bin: each galaxy has SFH, metallicity and element abundance history arrays of only 20 time bins. As time elapses in the simulation, the width of older bins (those storing data from higher redshifts) increases, can be up to about 3 Gyr wide, while new bins are ‘activated’ with a default width of one timestep (e.g., total simulation time / 60). Thus, the whole history of each galaxy can be stored with a time resolution that decreases with lookback time, keeping a higher time precision at recent times. 
+> **Time structure:** The **L-GALAXIES** time structure is made up of, typically, about 60 timestep that forms a new stellar population, each timestep considering 20 previous time bin, meaning that the age of stars formed in previous timesteps (where this age determines their stellar-yield and the number of SNIa) can only have 20 different values. This simplification is achieved by applying a dynamic time bin: each galaxy has SFH, metallicity and element abundance history arrays of only 20 time bins. As time elapses in the simulation, the width of older bins (those storing data from higher redshifts) increases, can be up to about 3 Gyr wide, while new bins are ‘activated’ with a default width of one timestep (e.g., total simulation time / 60). Thus, the whole history of each galaxy can be stored with a time resolution that decreases with lookback time, keeping a higher time precision at recent times. 
 Reference: ([Yates et al. 2013](https://ui.adsabs.harvard.edu/abs/2013MNRAS.435.3500Y/abstract); [Henriques et al. 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.491.5795H/abstract))
 
 ### Arrigoni et al.
@@ -143,32 +143,32 @@ Private code.
 
 * coupled to the [Millennium](https://github.com/juzikong/galchemicodes/wiki#gadget) simulation;
 
-* the stellar feedback scheme based on results from FIRE hydrodynamical simulations. (Hirschmann et al. 2016);
+* the stellar feedback scheme based on results from **FIRE** hydrodynamical simulations. (Hirschmann et al. 2016);
 
 * treatment for angular momentum exchanges between galactic components, and prescriptions for the cold gas, molecular (star-forming), and atomic components (Xie et al. 2017);
 
 * variations of the stellar IMF ([Fontanot et al. 2017](http://adsabs.harvard.edu/abs/2017MNRAS.464.3812F)) but its analytical formulation for the SnIa rate is likely to be incorrect because equation 5 of [De Lucia et al. (2014)](https://ui.adsabs.harvard.edu/abs/2014MNRAS.445..970D/abstract) is only correct for canonical invariant IMF, which is not updated in [Fontanot et al. (2017)](http://adsabs.harvard.edu/abs/2017MNRAS.464.3812F).
 
-> **Time structure:** As a solution of binning the past SFH, GAEA projecting metal restitution rates into the future, assuming that the ejected metals are distributed uniformly in the corresponding time bins in the future. Each SSP is attached with an array recording about 30 time-bins extend to 14 Gyr in the future, each contains the same number of SN events. Reference: ([De Lucia et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.445..970D/abstract))
+> **Time structure:** As a solution of binning the past SFH, **GAEA** projecting metal restitution rates into the future, assuming that the ejected metals are distributed uniformly in the corresponding time bins in the future. Each SSP is attached with an array recording about 30 time-bins extend to 14 Gyr in the future, each contains the same number of SN events. Reference: ([De Lucia et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.445..970D/abstract))
 
 > **Comment:** This is possibly the best chemical evolution time structure for cosmological simulations. But not necessarily for the simulation of a single galaxy with a short star formation timescale since the projected metal restitution for the far future would not be useful. In such cases, integrate (binned) past stellar population (e.g. [GalIMF](https://github.com/juzikong/galchemicodes/wiki#galimf) and [L-GALAXIES](https://github.com/juzikong/galchemicodes/wiki#l-galaxies)) could be more efficient. Thus, one should choose the time structure (code) depending on the situation.
 
 
 ### SHARK
 
-Open-source, semi-analytic model (SAM) of galaxy formation. It applies IRA for the chemical evolution ([Lagos et al. 2018](https://ui.adsabs.harvard.edu/abs/2018MNRAS.481.3573L/abstract)).
+Open-source, SAM of galaxy formation. It applies IRA for the chemical evolution ([Lagos et al. 2018](https://ui.adsabs.harvard.edu/abs/2018MNRAS.481.3573L/abstract)).
 
 ### Others
 
 [Tescari et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.438.3490T/abstract): ANGUS (AustraliaN GADGET-3 early Universe Simulations)
 
-[Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract): combines [GADGET-2](https://github.com/juzikong/galchemicodes/wiki#gadget) with a semi-analytic model of galaxy formation and evolution adopting variable IMF.
+[Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract): combines [GADGET-2](https://github.com/juzikong/galchemicodes/wiki#gadget) with a SAM of galaxy formation and evolution adopting variable IMF.
 
 [Okamoto et al. 2017](https://ui.adsabs.harvard.edu/abs/2017MNRAS.464.4866O/abstract): applies [GADGET-3](https://github.com/juzikong/galchemicodes/wiki#gadget) to study the abundance scaling relation of galaxies.
 
 > The mass of GADGET gas-particles can change by star formation and feedback but artificially avoid being too small.
 
-[Cora (2006)](https://ui.adsabs.harvard.edu/abs/2006MNRAS.368.1540C/abstract) implements a semi-analytic model of galaxy formation to [GADGET-2](https://github.com/juzikong/galchemicodes/wiki#gadget) accounting for metallicity dependent gas cooling. The variations of yields with stellar metallicities are neglected.
+[Cora (2006)](https://ui.adsabs.harvard.edu/abs/2006MNRAS.368.1540C/abstract) implements a SAM of galaxy formation to [GADGET-2](https://github.com/juzikong/galchemicodes/wiki#gadget) accounting for metallicity dependent gas cooling. The variations of yields with stellar metallicities are neglected.
 
 [Gargiulo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.3820G/abstract) modify the Cora (2006) model considering variable IMF. 
 
@@ -292,7 +292,7 @@ The [**Millennium**](https://wwwmpa.mpa-garching.mpg.de/millennium/) ([Lemson & 
 
 the [OWLS](http://www.virgo.dur.ac.uk/2010/02/12/OWLS/) (OverWhelmingly Large Simulations) project ([Schaye et al. (2010)](https://ui.adsabs.harvard.edu/abs/2010MNRAS.402.1536S/abstract)) tests the dynamical effects of a variable IMF that becomes top-heavy at high pressures. [Wiersma et al. (2009)](https://ui.adsabs.harvard.edu/abs/2009MNRAS.399..574W/abstract) implement a chemo-dynamics on **OWLS** but the chemical enrichment implementation considers the invariant Chabrier IMF.
 
-[GAEA](https://github.com/juzikong/galchemicodes/wiki#galaxy-evolution-and-assembly-gaea) apply galaxy simulation on top of the Millennium simulation.
+[GAEA](https://github.com/juzikong/galchemicodes/wiki#galaxy-evolution-and-assembly-gaea) apply galaxy simulation on top of the **Millennium** simulation.
 
 **LasDamas** is a project to simulate dark matter and its effect on the distribution of matter in the universe using **GADGET-2**. 
 
@@ -310,21 +310,21 @@ The [**Caterpillar**](https://www.caterpillarproject.org/) Project ([Griffen et 
 
 [GIZMO](http://www.tapir.caltech.edu/~phopkins/Site/GIZMO.html) is a publicly-available code descended from [GADGET](https://github.com/juzikong/galchemicodes/wiki#gadget).
 
-The gravity solver of GIZMO is a heavily modified version of the GADGET-3 including improvements in the artificial viscosity, entropy diffusion, adaptive time-stepping, smoothing kernel, and gravitational softening algorithm.
+The gravity solver of **GIZMO** is a heavily modified version of the GADGET-3 including improvements in the artificial viscosity, entropy diffusion, adaptive time-stepping, smoothing kernel, and gravitational softening algorithm.
 
-The [FIRE](https://fire.northwestern.edu/) (Feedback In Realistic Environments) cosmological simulation _suites_ of galaxy formation directly resolve the interstellar medium of individual galaxies while capturing their cosmological environment, implementing sub-resolution processes with explicit small-scale models, thus reducing the reliance on adjustable model parameters. FIRE addresses the regulation of galaxy growth by “feedback”, the properties of galactic inflows and outflows, the morphological transformation of galaxies, the quenching of star formation in massive galaxies and the need for active galactic nucleus feedback, the escape fraction of ionizing photons from galaxies, and the effects of stellar feedback on dark matter halos. Chemical evolution under FIRE is described in [Escala et al. (2018)](https://ui.adsabs.harvard.edu/abs/2018MNRAS.474.2194E/abstract)
+The [FIRE](https://fire.northwestern.edu/) (Feedback In Realistic Environments) cosmological simulation _suites_ of galaxy formation directly resolve the interstellar medium of individual galaxies while capturing their cosmological environment, implementing sub-resolution processes with explicit small-scale models, thus reducing the reliance on adjustable model parameters. **FIRE** addresses the regulation of galaxy growth by “feedback”, the properties of galactic inflows and outflows, the morphological transformation of galaxies, the quenching of star formation in massive galaxies and the need for active galactic nucleus feedback, the escape fraction of ionizing photons from galaxies, and the effects of stellar feedback on dark matter halos. Chemical evolution under **FIRE** is described in [Escala et al. (2018)](https://ui.adsabs.harvard.edu/abs/2018MNRAS.474.2194E/abstract)
 
-[**Simba**](http://simba.roe.ac.uk/) is a _suite_ of galaxy formation simulations using GIZMO for exploring the co-evolution of galaxies, black holes, and circum- and inter-galactic gas within a cosmological context.
+[**Simba**](http://simba.roe.ac.uk/) is a _suite_ of galaxy formation simulations using **GIZMO** for exploring the co-evolution of galaxies, black holes, and circum- and inter-galactic gas within a cosmological context.
 
 ### AREPO (Tree-moving mesh/PM/SPH)
 
-Arepo is a multi-purpose gravitation and finite-volume magnetohydrodynamics (MHD) code descended from [GADGET](https://github.com/juzikong/galchemicodes/wiki#gadget).
+**AREPO** is a multi-purpose gravitation and finite-volume magnetohydrodynamics (MHD) code descended from [GADGET](https://github.com/juzikong/galchemicodes/wiki#gadget).
 
 [Homepage](https://arepo-code.org/) and its [HITS page](https://www.h-its.org/2014/10/28/arepo/).
 
-AREPO is a massively parallel gravity and magnetohydrodynamics code designed for problems of large dynamic range. It employs a finite-volume approach to discretize the equations of hydrodynamics on a moving Voronoi mesh and a tree-particle-mesh method for gravitational interactions. Arepo is originally optimized for cosmological simulations of structure formation but has also been used in many other applications in astrophysics.
+**AREPO** is a massively parallel gravity and magnetohydrodynamics code designed for problems of large dynamic range. It employs a finite-volume approach to discretize the equations of hydrodynamics on a moving Voronoi mesh and a tree-particle-mesh method for gravitational interactions. **AREPO** is originally optimized for cosmological simulations of structure formation but has also been used in many other applications in astrophysics.
 
-The [**Illustris**](https://www.illustris-project.org/) and its successor [**IllustrisTNG**](https://www.tng-project.org/) is a large cosmological simulation of galaxy formation calculating the coupled dynamics of DM and gas (a _suite_) with the AREPO code [(Vogelsberger et al. 2014)](). On top of the numerical AREPO framework, the IllustrisTNG galaxy formation model includes the key physical processes needed to study the formation and evolution of galaxies, using individual particle time-stepping:
+The [**Illustris**](https://www.illustris-project.org/) and its successor [**IllustrisTNG**](https://www.tng-project.org/) is a large cosmological simulation of galaxy formation calculating the coupled dynamics of DM and gas (a _suite_) with the **AREPO** code [(Vogelsberger et al. 2014)](). On top of the numerical **AREPO** framework, the IllustrisTNG galaxy formation model includes the key physical processes needed to study the formation and evolution of galaxies, using individual particle time-stepping:
 
 * Microphysical gas radiative mechanisms, including primordial and metal-line cooling and heating with an evolving background radiation field.
 * Star formation in the dense interstellar medium.
