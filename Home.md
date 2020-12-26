@@ -87,6 +87,8 @@ The time structure is not important for their initial model ([Matteucci & Greggi
 
 Some studies from Matteucci et al. apply IRA and/or explore the effects of variable IMF. For example, 
 
+[Calura et al. 2010](https://ui.adsabs.harvard.edu/abs/2010MNRAS.406.1985C/abstract), [Vincenzo et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.449.1327V/abstract) and [Palla et al. 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.494.2355P/abstract) study the effects of the IGIMF theory.
+
 [Recchi et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.4168R/abstract) IRA, variable IMF, 
 
 [Spitoni et al. 2010](https://ui.adsabs.harvard.edu/abs/2010A%26A...514A..73S/abstract) IRA, with inflow, outflow, and differential winds.
