@@ -10,7 +10,7 @@ _Word with a specifically defined meaning_
 
 > Comment/Summary/Sidenote
 
-`Highlights`
+`Highlight`
 
 ## Overview
 
