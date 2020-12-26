@@ -85,7 +85,9 @@ The time structure is not important for their initial model ([Matteucci & Greggi
 
 > [Yan et al. 2020](https://ui.adsabs.harvard.edu/abs/2020arXiv200311029Y/abstract) compare the stellar yield with the galaxy chemical evolution result of the code by Matteucci et al. and argue that their time step might be too large (~100 Myr) to represent the first few generations (metal-poor) of stars.
 
-The earlier studies from Matteucci et al. apply IRA. Some explore the effects of variable IMF. For example, 
+Some earlier studies from Matteucci et al. apply IRA. 
+
+Some explore the effects of variable IMF. For example, 
 
 [Recchi et al. 2015](https://ui.adsabs.harvard.edu/abs/2015MNRAS.446.4168R/abstract) IRA, variable IMF, 
 
@@ -96,6 +98,10 @@ The earlier studies from Matteucci et al. apply IRA. Some explore the effects of
 > The analytical solution is achieved by neglecting the metallicity dependence on the IMF and stellar yield as well as by providing an SFH as a presumption. Noteworthy for this paper is that it emphasizes and demonstrate specifically, for the first time, that the SNIa rate depends on the shape of the IMF. The Single Degenerate Scenario of SNIa formation is able to account for the IMF variation automatically which is not the case, however, when a functional form DTD is assumed.
 
 [Ballero et al. 2006](https://ui.adsabs.harvard.edu/abs/2006NewA...11..306B/abstract)
+
+[Matteucci 1994](https://ui.adsabs.harvard.edu/abs/1994A&A...288...57M/abstract)
+
+
 
 ### Nomoto, Kobayashi et al.
 Private code
