@@ -119,7 +119,7 @@ Private code
 
 OMEGA (One-zone Model for the Evolution of GAlaxies) is part of the [NuGrid Python chemical evolution environment (NuPyCEE)](http://nugrid.github.io/NuPyCEE/index.html) package and is publicly available online at [the Repository of NuPyCEE](https://github.com/NuGrid/NuPyCEE)
 
-OMEGA ([Côté et al. 2017](https://ui.adsabs.harvard.edu/abs/2017ApJ...835..128C/abstract)) is a single-zone _galactic_ model with comprehensive physics processes including the mass evolution of galactic dark matter halo.
+OMEGA ([Côté et al. 2016](https://ui.adsabs.harvard.edu/abs/2016ApJ...824...82C/abstract) & [2017](https://ui.adsabs.harvard.edu/abs/2017ApJ...835..128C/abstract)) is a single-zone _galactic_ model with comprehensive physics processes including the mass evolution of galactic dark matter halo.
 
 
 ### GalIMF
