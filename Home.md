@@ -30,7 +30,7 @@ The following sections classify the models based on two major differences: _Mixi
 
 > The "semi-analytic model" or SAM is often referred to in publications. We note that analytical relations and look-up tables are involved, to a certain extent, in both mixing-zone and hydrodynamical models. The difference between mixing-zone and hydrodynamical models is whether the mass-particle/well-mixed zone (for star or gas) has an evolvable 3D coordinate.
 
-> In reality, the ISM is not well mixed. Stochastic models (Argast et al. 2002; Ishimaru, Prantzos & Wanajo 2003; Cescutti 2008) can involve inhomogeneous mixing statistically. These more "realistic" model (and the intermediate approaches mentioned above), considering more physic processes, is not necessarily more realistic if the processes are not effectively constrained by independent observation but acting as a free parameter (see e.g. [Côté et al. 2016](https://ui.adsabs.harvard.edu/abs/2016ApJ...824...82C/abstract) & [2017](https://ui.adsabs.harvard.edu/abs/2017ApJ...835..128C/abstract)). It is therefore important to compare the number of free parameters with the number of observational constraints. Keep in mind that although not all the free parameters have a significant effect on the chemical evolution results, many seemingly independent measurements also degenerate (correlate) under a low resolution.
+> In reality, the ISM is not well mixed. Stochastic models (Argast et al. 2002; Ishimaru, Prantzos & Wanajo 2003; Cescutti 2008) can involve inhomogeneous mixing statistically. These more "realistic" model (and the intermediate approaches mentioned above), considering more physic processes, is not necessarily more realistic if the processes are not effectively constrained by independent observation but acting as a free parameter (see e.g. [Côté et al. 2016](https://ui.adsabs.harvard.edu/abs/2016ApJ...824...82C/abstract) & [2017](https://ui.adsabs.harvard.edu/abs/2017ApJ...835..128C/abstract), [Andrews et al. 2017](https://ui.adsabs.harvard.edu/abs/2017ApJ...835..224A/abstract)). It is therefore important to compare the number of free parameters with the number of observational constraints. Keep in mind that although not all the free parameters have a significant effect on the chemical evolution results, many seemingly independent measurements also degenerate (correlate) under a low resolution.
 
 **Galactic simulation v.s. Cosmological simulation**
 
@@ -127,6 +127,11 @@ OMEGA ([Côté et al. 2016](https://ui.adsabs.harvard.edu/abs/2016ApJ...824...82
 ### Chempy
 
 **Chempy** ([Rybizki et al. 2017](https://ui.adsabs.harvard.edu/abs/2017A%26A...605A..59R/abstract)) is an [open-source code](https://github.com/oliverphilcox/ChempyMulti) designed to sample the posterior probability distribution in the full model parameter space and test data-model matches for different nucleosynthetic yield sets.
+
+### flexCE
+
+**FlexCE** ([Andrews et al. 2017](https://ui.adsabs.harvard.edu/abs/2017ApJ...835..224A/abstract)) is an [open-source](https://github.com/bretthandrews/flexCE) one-zone chemical evolution code.
+
 
 ### GalIMF
 
