@@ -122,6 +122,10 @@ OMEGA (One-zone Model for the Evolution of GAlaxies) is part of the [NuGrid Pyth
 OMEGA ([Côté et al. 2016](https://ui.adsabs.harvard.edu/abs/2016ApJ...824...82C/abstract) & [2017](https://ui.adsabs.harvard.edu/abs/2017ApJ...835..128C/abstract)) is a single-zone _galactic_ model with comprehensive physics processes including the mass evolution of galactic dark matter halo.
 
 
+### Chempy
+
+Chempy ([Rybizki et al. 2017](https://ui.adsabs.harvard.edu/abs/2017A%26A...605A..59R/abstract)) can sample the posterior probability distribution in the full model parameter space and test data-model matches for different nucleosynthetic yield sets.
+
 ### GalIMF
 
 Open-source code. [Repository of GalIMF](https://github.com/Azeret/galIMF)
