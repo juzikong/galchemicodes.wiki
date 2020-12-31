@@ -132,7 +132,7 @@ OMEGA ([Côté et al. 2016](https://ui.adsabs.harvard.edu/abs/2016ApJ...824...82
 
 **FlexCE** ([Andrews et al. 2017](https://ui.adsabs.harvard.edu/abs/2017ApJ...835..224A/abstract)) is an [open-source](https://github.com/bretthandrews/flexCE) one-zone chemical evolution code. 
 
-The Andrews et al. 2017 model is evolved for 12 Gyr with time steps every 30 Myr, which corresponds to the lifetime of the longest-lived star that will explode as a CCSN. The computational time is proportional to the number of the timestep.
+The Andrews et al. 2017 model is evolved for 12 Gyr with time steps every 30 Myr, which corresponds to the lifetime of the longest-lived star that will explode as a CCSN.
 
 ### GalIMF
 
