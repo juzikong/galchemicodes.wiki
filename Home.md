@@ -124,7 +124,7 @@ OMEGA ([Côté et al. 2016](https://ui.adsabs.harvard.edu/abs/2016ApJ...824...82
 
 ### Chempy
 
-[Chempy](https://github.com/oliverphilcox/ChempyMulti) ([Rybizki et al. 2017](https://ui.adsabs.harvard.edu/abs/2017A%26A...605A..59R/abstract)) is designed to sample the posterior probability distribution in the full model parameter space and test data-model matches for different nucleosynthetic yield sets.
+**Chempy** ([Rybizki et al. 2017](https://ui.adsabs.harvard.edu/abs/2017A%26A...605A..59R/abstract)) is an [open-source code](https://github.com/oliverphilcox/ChempyMulti) designed to sample the posterior probability distribution in the full model parameter space and test data-model matches for different nucleosynthetic yield sets.
 
 ### GalIMF
 
