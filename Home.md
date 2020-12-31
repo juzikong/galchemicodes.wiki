@@ -41,7 +41,14 @@ The following sections classify the models based on two major differences: _Mixi
 > The most simple and widely applied model is the Galactic mixing-zone model. Its interaction with the intergalactic medium (IGM) (inflow/outflow rule) is prior defined. There are also hydrodynamical-galactic models such as **FIRE** which can run with a chemical evolution code. On the other hand, cosmological models study cosmology with hydrodynamical code do not simulate every single galaxy hydrodynamically but use mixing-zone approximation.
 
 
-Other important properties of the models include:
+Other important properties of a model include:
+
+**Star formation history (SFH)**
+
+The SFH of a galaxy in a _cosmological_ model assuming standard cosmology is often determined by the dark matter merger tree (merger history) along with a baryon--dark-matter density correlation and a SFR--baryon-density relation (i.e. the Kennicutt–Schmidt law).
+
+On the other hand, _galactic_ simulations assume an empirical SFH. This is performed either by assuming the SFH directly or by assuming a baryonic infall history along with the Kennicutt–Schmidt law. Chemical evolution studies of a specific galaxy can apply the SFH determined by observation (e.g. SPS).
+
 
 **Time structure**
 
@@ -71,7 +78,7 @@ Recent developments of the chemical evolution models have started to adopt non-c
 [2020](https://ui.adsabs.harvard.edu/abs/2020arXiv200311029Y/abstract), 
 [Lacchin et al. 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.495.3276L/abstract).
 
-Many chemical evolution models were developed initially for invariant IMF assumption and then modified to adopt a variable IMF. It is not always the case that this paradigm shift is done or explained correctly.
+Most chemical evolution models were developed initially for invariant IMF assumption and then modified to adopt a variable IMF. It is not always the case that this paradigm shift is done or explained correctly.
 
 > Many models assume the single degenerate SNIa scenario where the SNIa rate depends on the number and lifetime of the companion star thus depends on the IMF shape. Therefore, the IMF dependence is encoded in this original formulation and the model can adopt different IMFs effortlessly. However, the calculation using the original single degenerate formulation is complicated and costly. The models usually apply an analytical fit of the SNIa rate result for certain given IMF thus assuming, not in the SNIa formulation or theory but in the implementation of the SNIa formulation in the code, that the IMF is invariant (e.g. [Lia et al. (2002)](https://ui.adsabs.harvard.edu/abs/2002MNRAS.330..821L/abstract)). Another popular SNIa rate formulation is the power-law DTD formulation which does not depend on the IMF shape explicitly in the first place and requires recalibration on the total SNIa number for each new IMF shape as is done by [Yan et al. 2019](https://ui.adsabs.harvard.edu/abs/2019A%26A...629A..93Y/abstract). We urge the researchers to check and explain in more detail on how their galaxy model assuming invariant IMF is transformed into the variable IMF paradigm if this information has not been covered in their previous publications.
 
@@ -99,6 +106,10 @@ Some studies from Matteucci et al. apply IRA (e.g. [Spitoni et al. 2010](https:/
 
 [Matteucci 1994](https://ui.adsabs.harvard.edu/abs/1994A&A...288...57M/abstract) discuss the possible effect of a galaxy-mass-dependent IMF.
 
+
+### Vazdekis et al.
+
+[Vazdekis et al. (1996)](https://ui.adsabs.harvard.edu/abs/1996ApJS..106..307V/abstract) introduces galaxy chemical evolution to their galactic stellar population synthesis (SPS) study ([MILES](http://research.iac.es/proyecto/miles/)). This makes their multi-stellar-population-synthesis more realistic.
 
 
 ### Nomoto, Kobayashi et al.
