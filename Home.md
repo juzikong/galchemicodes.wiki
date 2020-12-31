@@ -66,9 +66,9 @@ Some studies adjust the yields of metal elements or the rate of SNIa in their mo
 
 Different yield tables are compared by, e.g., [Philcox et al. (2018)](https://ui.adsabs.harvard.edu/abs/2018ApJ...861...40P/abstract).
 
-**Variable IMF?**
+**Environment-dependent IMF?**
 
-Recent developments of the chemical evolution models have started to adopt non-canonical variable IMF assumptions. For example, 
+Recent developments of the chemical evolution models have started to adopt non-canonical variable IMFs that depends on the local gas density, mentallicity and/or other properties. For example, 
 [Recchi et al. 2009](https://ui.adsabs.harvard.edu/abs/2009A%26A...499..711R/abstract),
 [Haas & Anders 2010](https://ui.adsabs.harvard.edu/abs/2010A%26A...512A..79H/abstract)
 [Ploeckinger et al. 2014](https://ui.adsabs.harvard.edu/abs/2014MNRAS.437.3980P/abstract)
