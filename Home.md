@@ -130,8 +130,9 @@ OMEGA ([Côté et al. 2016](https://ui.adsabs.harvard.edu/abs/2016ApJ...824...82
 
 ### flexCE
 
-**FlexCE** ([Andrews et al. 2017](https://ui.adsabs.harvard.edu/abs/2017ApJ...835..224A/abstract)) is an [open-source](https://github.com/bretthandrews/flexCE) one-zone chemical evolution code.
+**FlexCE** ([Andrews et al. 2017](https://ui.adsabs.harvard.edu/abs/2017ApJ...835..224A/abstract)) is an [open-source](https://github.com/bretthandrews/flexCE) one-zone chemical evolution code. 
 
+The Andrews et al. 2017 model is evolved for 12 Gyr with time steps every 30 Myr, which corresponds to the lifetime of the longest-lived star that will explode as a CCSN. The computational time is proportional to the number of the timestep.
 
 ### GalIMF
 
@@ -139,7 +140,7 @@ Open-source code. [Repository of GalIMF](https://github.com/Azeret/galIMF)
 
 GalIMF ([Yan et al. 2019](https://ui.adsabs.harvard.edu/abs/2019A%26A...629A..93Y/abstract)) is a single-zone closed-box _galactic_ model developed specifically and self-consistently to test the effect of the variable IMF.
 
-Similar to OMEGA, the computational time of GalIMF is proportional to the square of the number of the timestep (the number of stellar populations with different ages).
+Different from OMEGA or flexCE that assumes an invariant IMF, the computational time of GalIMF is proportional to the square of the number of the timestep (the number of stellar populations with different ages).
 
 > **Time structure:** The yield of a stellar population depends on its metallicity which depends on the yield of each previous stellar population (this is different from the binning simplification [L-GALAXIES](https://github.com/juzikong/galchemicodes/wiki#l-galaxies) and [GAEA](https://github.com/juzikong/galchemicodes/wiki#galaxy-evolution-and-assembly-gaea) applied). Due to the possible significant variation of the galaxy-wide stellar initial mass function (gwIMF), GalIMF applies a timestep of 10 Myr. The total number of timestep depends on the star-formation timescale, can be 100 to 1000, making the code significantly **slower and more accurate** than other models, optimized for galaxies with a short starburst formation history.
 
