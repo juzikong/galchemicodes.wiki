@@ -115,11 +115,12 @@ Some studies from Matteucci et al. apply IRA (e.g. [Spitoni et al. 2010](https:/
 ### Nomoto, Kobayashi et al.
 Private code
 
-### NuPyCEE
+### OMEGA
 
-Open-source code. [Repository of NuPyCEE](https://github.com/NuGrid/NuPyCEE)
+OMEGA (One-zone Model for the Evolution of GAlaxies) is part of the [NuGrid Python chemical evolution environment (NuPyCEE)](http://nugrid.github.io/NuPyCEE/index.html) package and is publicly available online at [the Repository of NuPyCEE](https://github.com/NuGrid/NuPyCEE)
 
-Galactic model, single-zone, comprehensive physics processes (including the mass evolution of galactic dark matter halo)
+OMEGA ([Côté et al. 2017](https://ui.adsabs.harvard.edu/abs/2017ApJ...835..128C/abstract)) is a single-zone _galactic_ model with comprehensive physics processes including the mass evolution of galactic dark matter halo.
+
 
 ### GalIMF
 
