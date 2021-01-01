@@ -113,6 +113,10 @@ Some studies from Matteucci et al. apply IRA (e.g. [Spitoni et al. 2010](https:/
 
 [Vazdekis et al. (1996)](https://ui.adsabs.harvard.edu/abs/1996ApJS..106..307V/abstract) introduces galaxy chemical evolution to their galactic stellar population synthesis (SPS) study ([MILES](http://research.iac.es/proyecto/miles/)). This makes their multi-stellar-population-synthesis more realistic.
 
+### Thomas et al.
+
+[Thomas et al. 1999](https://ui.adsabs.harvard.edu/abs/1999MNRAS.302..537T/abstract) model variable IMF.
+
 
 ### Nomoto, Kobayashi et al.
 Private code
@@ -155,6 +159,11 @@ Different from the models that assume an invariant IMF that can apply a limited 
 
 
 ## Cosmological Mixing-zone models
+
+### Nagashima et al.
+
+[Nagashima et al. 2005](https://ui.adsabs.harvard.edu/abs/2005MNRAS.358.1247N/abstract) incorporate metal enrichment into a semi-analytic galaxy formation model. Their study discusses non-canonical-shaped time-invariant IMF but for simplicity assumes that the same SNIa normalization applies to different IMF.
+
 
 ### L-GALAXIES
 Open-source code, well documented. [Homepage](https://lgalaxiespublicrelease.github.io/)
