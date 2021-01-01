@@ -162,7 +162,7 @@ Different from the models that assume an invariant IMF that can apply a limited 
 
 ### Nagashima et al.
 
-[Nagashima et al. 2005](https://ui.adsabs.harvard.edu/abs/2005MNRAS.358.1247N/abstract) incorporate metal enrichment into a semi-analytic galaxy formation model. Their study discusses non-canonical-shaped time-invariant IMF but for simplicity assumes that the same SNIa normalization applies to different IMF.
+[Nagashima et al. (2005)](https://ui.adsabs.harvard.edu/abs/2005MNRAS.358.1247N/abstract) incorporate metal enrichment into a semi-analytic galaxy formation model. Their study discusses non-canonical-shaped time-invariant IMF but for simplicity assumes that the same SNIa normalization applies to different IMFs.
 
 
 ### L-GALAXIES
