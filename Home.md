@@ -115,7 +115,9 @@ Some studies from Matteucci et al. apply IRA (e.g. [Spitoni et al. 2010](https:/
 
 ### Thomas et al.
 
-[Thomas et al. 1999](https://ui.adsabs.harvard.edu/abs/1999MNRAS.302..537T/abstract) model variable IMF.
+[Thomas et al. 1998](https://ui.adsabs.harvard.edu/abs/1998MNRAS.296..119T/abstract).
+
+[Thomas et al. 1999](https://ui.adsabs.harvard.edu/abs/1999MNRAS.302..537T/abstract) model variable IMF assuming the same SNIa normalization parameter "A".
 
 
 ### Nomoto, Kobayashi et al.
