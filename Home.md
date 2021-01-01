@@ -115,9 +115,9 @@ Some studies from Matteucci et al. apply IRA (e.g. [Spitoni et al. 2010](https:/
 
 ### Thomas et al.
 
-[Thomas et al. 1998](https://ui.adsabs.harvard.edu/abs/1998MNRAS.296..119T/abstract).
+[Thomas et al. (1998)](https://ui.adsabs.harvard.edu/abs/1998MNRAS.296..119T/abstract).
 
-[Thomas et al. 1999](https://ui.adsabs.harvard.edu/abs/1999MNRAS.302..537T/abstract) model variable IMF assuming the same SNIa normalization parameter "A".
+[Thomas et al. (1999)](https://ui.adsabs.harvard.edu/abs/1999MNRAS.302..537T/abstract) discusses variable IMF.
 
 
 ### Nomoto, Kobayashi et al.
@@ -164,7 +164,13 @@ Different from the models that assume an invariant IMF that can apply a limited 
 
 ### Nagashima et al.
 
-[Nagashima et al. (2005)](https://ui.adsabs.harvard.edu/abs/2005MNRAS.358.1247N/abstract) incorporate metal enrichment into a semi-analytic galaxy formation model. Their study discusses non-canonical-shaped time-invariant IMF but for simplicity assumes that the same SNIa normalization applies to different IMFs.
+[Nagashima et al. (2005)](https://ui.adsabs.harvard.edu/abs/2005MNRAS.358.1247N/abstract) incorporate metal enrichment into a semi-analytic galaxy formation model. Their study discusses non-canonical-shaped time-invariant IMF.
+
+### Calura et al.
+
+[Calura & Menci (2009)](https://ui.adsabs.harvard.edu/abs/2009MNRAS.400.1347C/abstract) incorporate metal enrichment (following Matteucci et al.) into a semi-analytic galaxy formation model. Their study discusses a star-formation-dependent IMF.
+
+
 
 
 ### L-GALAXIES
