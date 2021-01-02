@@ -151,7 +151,7 @@ The Andrews et al. 2017 model is evolved for 12 Gyr with time steps every 30 Myr
 
 Open-source code. [Repository of GalIMF](https://github.com/Azeret/galIMF)
 
-GalIMF ([Yan et al. 2019](https://ui.adsabs.harvard.edu/abs/2019A%26A...629A..93Y/abstract)) is a single-zone closed-box _galactic_ model developed specifically and self-consistently to test the effect of the variable IMF.
+GalIMF ([Yan et al. 2019](https://ui.adsabs.harvard.edu/abs/2019A%26A...629A..93Y/abstract)) is a single-zone _galactic_ model developed specifically to test the effect of the variable IMF. Therefore, the model applies the simple closed-box assumption (no galactic in-/out-flow), that is only appropriate for elliptical galaxies with a short star formation timescale (instead of disc galaxies like the MW), to minimus the free input parameters and focus on the discussion of IMF variation.
 
 Different from the models that assume an invariant IMF that can apply a limited number of look-up table for the yield of previous stellar populations, the computational time of GalIMF, involving unlimited or at least a much larger number of possible situations due to the IMF variation, is proportional to the square of the number of the timestep (the number of stellar populations with different ages).
 
