@@ -62,7 +62,7 @@ Most models before about the year 2010 assume the IRA, i.e. they neglect the dep
 
 Some studies adjust the yields of metal elements or the rate of SNIa in their model in order to fit certain observational constraint.
 
-> The correct approach, however, would be to show straightforwardly that the model with assumed assumptions cannot fit the observation then suggest modifications on this fiducial model because the possible option includes but is not restricted to an adjustment on the metal yields.
+> The better approach (e.g. in [Arrigoni et al. 2010](https://ui.adsabs.harvard.edu/abs/2010MNRAS.402..173A/abstract)) would be to show straightforwardly that the model with assumed assumptions cannot fit the observation then suggest modifications on this fiducial model because the possible option includes but is not restricted to an adjustment on the metal yields.
 
 Different yield tables are compared by, e.g., [Philcox et al. (2018)](https://ui.adsabs.harvard.edu/abs/2018ApJ...861...40P/abstract).
 
