@@ -88,7 +88,8 @@ Most chemical evolution models were developed initially for invariant IMF assump
 ## Galactic Mixing-zone models
 
 ### Matteucci et al.
-Private code. Fast and efficient.
+
+Private code.
 
 The time structure is not important for their initial model ([Matteucci & Greggio 1986](https://ui.adsabs.harvard.edu/abs/1986A%26A...154..279M/abstract)) which adopts a stellar formation and evolution (yield) prescription that is independent of the metallicity. The later version of their code adopts metal-dependent element yields ([Matteucci & Tornambe 1987](https://ui.adsabs.harvard.edu/abs/1987A%26A...185...51M/abstract)) but the time structure of this code has not been revealed.
 
@@ -111,9 +112,13 @@ Some studies from Matteucci et al. apply IRA (e.g. [Spitoni et al. 2010](https:/
 
 ### Vazdekis et al.
 
+Private code.
+
 [Vazdekis et al. (1996)](https://ui.adsabs.harvard.edu/abs/1996ApJS..106..307V/abstract) introduces galaxy chemical evolution to their galactic stellar population synthesis (SPS) study ([MILES](http://research.iac.es/proyecto/miles/)). This makes their multi-stellar-population-synthesis more realistic.
 
 ### Thomas et al.
+
+Private code.
 
 [Thomas et al. (1998)](https://ui.adsabs.harvard.edu/abs/1998MNRAS.296..119T/abstract).
 
@@ -121,16 +126,21 @@ Some studies from Matteucci et al. apply IRA (e.g. [Spitoni et al. 2010](https:/
 
 
 ### Nomoto, Kobayashi et al.
-Private code
+
+Private code.
 
 ### Tsujimoto et al.
 
-[Tsujimoto et al. (2010)](https://ui.adsabs.harvard.edu/abs/2010PASJ...62..447T/abstract) and [Bekki & Tsujimoto (2012)](https://ui.adsabs.harvard.edu/abs/2012ApJ...761..180B/abstract) published a simple model descended from Matteucci et al.
+Private code.
+
+[Tsujimoto et al. (2010)](https://ui.adsabs.harvard.edu/abs/2010PASJ...62..447T/abstract) and [Bekki & Tsujimoto (2012)](https://ui.adsabs.harvard.edu/abs/2012ApJ...761..180B/abstract) published a private model descended from Matteucci et al.
 
 [Bekki (2013)](https://ui.adsabs.harvard.edu/abs/2013ApJ...779....9B/abstract) applies Tsujimoto's model to study the bottom-heavy IMF in elliptical galaxies.
 
 
 ### OMEGA
+
+Open-source code.
 
 OMEGA (One-zone Model for the Evolution of GAlaxies) is part of the [NuGrid Python chemical evolution environment (NuPyCEE)](http://nugrid.github.io/NuPyCEE/index.html) package and is publicly available online at [the Repository of NuPyCEE](https://github.com/NuGrid/NuPyCEE)
 
@@ -139,9 +149,13 @@ OMEGA ([Côté et al. 2016](https://ui.adsabs.harvard.edu/abs/2016ApJ...824...82
 
 ### Chempy
 
+Open-source code.
+
 **Chempy** ([Rybizki et al. 2017](https://ui.adsabs.harvard.edu/abs/2017A%26A...605A..59R/abstract)) is an [open-source code](https://github.com/oliverphilcox/ChempyMulti) designed to sample the posterior probability distribution in the full model parameter space and test data-model matches for different nucleosynthetic yield sets.
 
 ### flexCE
+
+Open-source code.
 
 **FlexCE** ([Andrews et al. 2017](https://ui.adsabs.harvard.edu/abs/2017ApJ...835..224A/abstract)) is an [open-source](https://github.com/bretthandrews/flexCE) one-zone chemical evolution code. 
 
@@ -149,9 +163,9 @@ The Andrews et al. 2017 model is evolved for 12 Gyr with time steps every 30 Myr
 
 ### GalIMF
 
-Open-source code. [Repository of GalIMF](https://github.com/Azeret/galIMF)
+Open-source code. 
 
-GalIMF ([Yan et al. 2019](https://ui.adsabs.harvard.edu/abs/2019A%26A...629A..93Y/abstract)) is a single-zone _galactic_ model developed specifically to test the effect of the variable IMF. Therefore, the model applies the simple closed-box assumption (no galactic in-/out-flow), that is only appropriate for elliptical galaxies with a short star formation timescale (instead of disc galaxies like the MW), to minimus the free input parameters and focus on the discussion of IMF variation.
+[GalIMF](https://github.com/Azeret/galIMF) ([Yan et al. 2019](https://ui.adsabs.harvard.edu/abs/2019A%26A...629A..93Y/abstract)) is a single-zone _galactic_ model developed specifically to test the effect of the variable IMF. Therefore, the model applies the simple closed-box assumption (no galactic in-/out-flow), that is only appropriate for elliptical galaxies with a short star formation timescale (instead of disc galaxies like the MW), to minimus the free input parameters and focus on the discussion of IMF variation.
 
 Different from the models that assume an invariant IMF that can apply a limited number of look-up table for the yield of previous stellar populations, the computational time of GalIMF, involving unlimited or at least a much larger number of possible situations due to the IMF variation, is proportional to the square of the number of the timestep (the number of stellar populations with different ages).
 
@@ -164,11 +178,14 @@ Different from the models that assume an invariant IMF that can apply a limited 
 
 ### Nagashima et al.
 
+Private code.
+
 [Nagashima et al. (2005)](https://ui.adsabs.harvard.edu/abs/2005MNRAS.358.1247N/abstract) incorporate metal enrichment into a semi-analytic galaxy formation model. Their study discusses non-canonical-shaped time-invariant IMF.
 
 
 ### Somerville et al.
-Private code
+
+Private code.
 
 Initially applies IRA and tracks only SNII in [Somerville et al. (2008)](https://ui.adsabs.harvard.edu/abs/2008MNRAS.391..481S/abstract)
 while SNIa is tracked in [Arrigoni et al. (2010)](https://ui.adsabs.harvard.edu/abs/2010MNRAS.402..173A/abstract) following the DTD formalism of [Greggio (2005)](https://ui.adsabs.harvard.edu/abs/2005A%26A...441.1055G/abstract) which does not account for the change on SNIa specific rate due to IMF variation.
@@ -176,12 +193,15 @@ while SNIa is tracked in [Arrigoni et al. (2010)](https://ui.adsabs.harvard.edu/
 
 ### Calura et al.
 
+Private code.
+
 [Calura & Menci (2009)](https://ui.adsabs.harvard.edu/abs/2009MNRAS.400.1347C/abstract) incorporate metal enrichment (following Matteucci et al.) into a semi-analytic galaxy formation model. Their study discusses a star-formation-dependent IMF.
 
 
 
 
 ### L-GALAXIES
+
 Open-source code, well documented. [Homepage](https://lgalaxiespublicrelease.github.io/)
 
 Coupled to the [Millennium](https://github.com/juzikong/galchemicodes/wiki#gadget) Simulation. Multi-zone for each galaxy, comprehensive physics processes 
@@ -194,6 +214,7 @@ Reference: ([Yates et al. 2013](https://ui.adsabs.harvard.edu/abs/2013MNRAS.435.
 > **Time structure:** The rebinning of the past SFH of each galaxy in a number of steps smaller than the actual number of time-steps used in the galaxy formation model is extremely valuable in reducing computational cost and is applied in all the cosmological mixing-zone models. However, **one shall not apply this time structure for all galaxies**. For example, the star formation and chemical enrichment of the massive elliptical galaxy is more violent at an earlier time with most of its population formed in the first few Gyr of the Universe. It is known that the element yield (ratio) of massive stars depends sensitively on the stellar initial metallicity (e.g. [Yan et al. 2019](https://ui.adsabs.harvard.edu/abs/2019A%26A...629A..93Y/abstract) their figure 4 lower panel). Therefore, the high-redshift starburst galaxies certainly require a higher time resolution at the high redshift. This is an important point, especially when considering that the stellar IMF is a function of the metallicity and SFR. The time structure of the code can be improved by requiring a minimum number of metallicity bin and IMF shape bin (in addition to the 20 time bins) where stellar populations belong to different metallicity/IMF bins cannot be binned together, therefore, depending on the SFH and chemo-evolution history of each individual galaxies. Such an improvement may be intrinsically difficult (expensive) for chemical evolution codes designed for cosmological simulations because they apply the same time structure for all galaxies which allows the preparation of a look-up table that greatly reduce the computational time for the parallel simulations of many millions of galaxies.
 
 ### GAEA
+
 Private code.
 
 [GAEA](http://adlibitum.oats.inaf.it/delucia/GAEA/) (GAlaxy Evolution and Assembly) features:
@@ -213,7 +234,9 @@ Private code.
 
 ### SHARK
 
-Open-source, SAM of galaxy formation. It applies IRA for the chemical evolution ([Lagos et al. 2018](https://ui.adsabs.harvard.edu/abs/2018MNRAS.481.3573L/abstract)).
+Open-source code. 
+
+SHARK applies IRA for the chemical evolution ([Lagos et al. 2018](https://ui.adsabs.harvard.edu/abs/2018MNRAS.481.3573L/abstract)).
 
 ### Others
 
