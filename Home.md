@@ -56,7 +56,7 @@ Galaxy chemical `evolution is all about time`. Stars with different mass results
 
 **Instantaneous Recycling Approximation (IRA)?**
 
-Most models before about the year 2010 assume the IRA, i.e. they neglect the dependence of stellar lifetimes on stellar mass, and assume that gas recycling and chemical enrichment occur ‘instantaneously’. This approximation has been abandoned in the recent decade.
+Many models before about the year 2010 assume the IRA, i.e. they neglect the dependence of stellar lifetimes on stellar mass, and assume that gas recycling and chemical enrichment occur ‘instantaneously’. Modern model track the yield of SNII, SNIa, and AGB stars where the latter two cannot apply IRA.
 
 **Adjustable metal yield?**
 
