@@ -125,7 +125,7 @@ Private code
 
 ### Tsujimoto et al.
 
-[Tsujimoto et al. (2010)](https://ui.adsabs.harvard.edu/abs/2010PASJ...62..447T/abstract) published a simple model descended from Matteucci et al.
+[Tsujimoto et al. (2010)](https://ui.adsabs.harvard.edu/abs/2010PASJ...62..447T/abstract) and [Bekki & Tsujimoto (2012)](https://ui.adsabs.harvard.edu/abs/2012ApJ...761..180B/abstract) published a simple model descended from Matteucci et al.
 
 [Bekki (2013)](https://ui.adsabs.harvard.edu/abs/2013ApJ...779....9B/abstract) applies Tsujimoto's model to study the bottom-heavy IMF in elliptical galaxies.
 
