@@ -328,6 +328,8 @@ Phantom of Ramses ([Lüghausen et al. 2015](https://ui.adsabs.harvard.edu/abs/20
 
 The [**Horizon-AGN**](https://www.horizon-simulation.org/) simulation _suite_ is a cosmological hydrodynamical simulation of 100 Mpc/h comoving volume with 10243 dark matter particles with the Planck cosmology, performed with RAMSES.
 
+The [NewHorizon](https://new.horizon-simulation.org/) simulation _suite_ ([Dubois et al. 2020](https://ui.adsabs.harvard.edu/abs/2020arXiv200910578D/abstract)).
+
 ### FLASH (TreeAMR)
 
 [FLASH](http://flash.uchicago.edu/) is an open (upon request) radiation MHD simulation code for plasma physics and astrophysics with a wide range of applications such as simulating a supernova explosion.
