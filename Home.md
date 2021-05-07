@@ -124,6 +124,9 @@ Private code.
 
 [Thomas et al. (1999)](https://ui.adsabs.harvard.edu/abs/1999MNRAS.302..537T/abstract) discusses variable IMF.
 
+### Erb
+
+[Erb (2008)](https://ui.adsabs.harvard.edu/abs/2008ApJ...674..151E/abstract) A Model for Star Formation, Gas Flows, and Chemical Evolution in Galaxies at High Redshifts.
 
 ### Nomoto, Kobayashi et al.
 
