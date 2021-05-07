@@ -177,11 +177,6 @@ Different from the models that assume an invariant IMF that can apply a limited 
 > It is inefficient to apply the **GalIMF** code for a simulation assuming time-invariant IMF. On the other hand, **GalIMF** calculate time-variant IMF simulations more accurately.
 
 
-## Galactic Hydrodynamical models
-
-### MACER
-
-[Gan et al. (2019)](https://ui.adsabs.harvard.edu/abs/2019ApJ...875..109G/abstract) add a suite of chemical abundances to the MACER code for the 2-D hydrodynamical evolution of massive elliptical galaxies.
 
 ## Cosmological Mixing-zone models
 
@@ -315,6 +310,10 @@ The chemical evolution is calculated together with the dynamical evolution of th
 
 The chemical evolution can be decoupled from the dynamical evolution of the dark matter halo and cosmology as post-processing (_implementation_) of a _suite_ with a different set of timesteps since the halo merger tree is independent of the chemical evolution. Different _implementation_ on the same _suite_ can give different results depending on the assumed baryonic-law.
 
+
+### MACER
+
+[Gan et al. (2019)](https://ui.adsabs.harvard.edu/abs/2019ApJ...875..109G/abstract) add a suite of chemical abundances to the MACER code for the **2-D** hydrodynamical evolution of massive elliptical galaxies.
 
 
 ### ART (AMR)
