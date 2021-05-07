@@ -174,6 +174,12 @@ Different from the models that assume an invariant IMF that can apply a limited 
 > It is inefficient to apply the **GalIMF** code for a simulation assuming time-invariant IMF. On the other hand, **GalIMF** calculate time-variant IMF simulations more accurately.
 
 
+## Galactic Hydrodynamical models
+
+### MACER
+
+[Gan et al. (2019)](https://ui.adsabs.harvard.edu/abs/2019ApJ...875..109G/abstract) adds a suite of chemical abundances to the MACER code for the 2-D hydrodynamical evolution of massive elliptical galaxies.
+
 ## Cosmological Mixing-zone models
 
 ### Nagashima et al.
