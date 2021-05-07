@@ -178,7 +178,7 @@ Different from the models that assume an invariant IMF that can apply a limited 
 
 ### MACER
 
-[Gan et al. (2019)](https://ui.adsabs.harvard.edu/abs/2019ApJ...875..109G/abstract) adds a suite of chemical abundances to the MACER code for the 2-D hydrodynamical evolution of massive elliptical galaxies.
+[Gan et al. (2019)](https://ui.adsabs.harvard.edu/abs/2019ApJ...875..109G/abstract) add a suite of chemical abundances to the MACER code for the 2-D hydrodynamical evolution of massive elliptical galaxies.
 
 ## Cosmological Mixing-zone models
 
