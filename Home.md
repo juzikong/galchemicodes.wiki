@@ -179,7 +179,7 @@ Different from the models that assume an invariant IMF that can apply a limited 
 
 ### VICE
 
-Versatile Integrator for Chemical Evolution (VICE) focuses on versatility in specifying star formation histories, gas accretion histories, and star formation laws as arbitrary functions of time. Apply instantaneous explosion for the CCSN.
+Versatile Integrator for Chemical Evolution (VICE, [Johnson & Weinberg 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.498.1364J/abstract)) focuses on versatility in specifying star formation histories, gas accretion histories, and star formation laws as arbitrary functions of time. Apply instantaneous explosion for the CCSN.
 
 [VICE website](https://vice-astro.readthedocs.io/en/latest/index.html)
 
