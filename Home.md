@@ -177,6 +177,13 @@ Different from the models that assume an invariant IMF that can apply a limited 
 > It is inefficient to apply the **GalIMF** code for a simulation assuming time-invariant IMF. On the other hand, **GalIMF** calculate time-variant IMF simulations more accurately.
 
 
+### VICE
+
+VICE: Versatile Integrator for Chemical Evolution
+
+[VICE website](https://vice-astro.readthedocs.io/en/latest/index.html)
+
+
 
 ## Cosmological Mixing-zone models
 
